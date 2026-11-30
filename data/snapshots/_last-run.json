@@ -1,5 +1,5 @@
 {
- "at": "2026-11-26T03:37:47.657Z",
+ "at": "2026-11-30T03:35:57.304Z",
  "total": 266,
  "failed": [
   {
@@ -31,6 +31,13 @@
    "method": "playwright"
   },
   {
+   "slug": "replika",
+   "region": "us",
+   "pass": false,
+   "reason": "no $ amounts on page",
+   "method": "playwright"
+  },
+  {
    "slug": "kindroid",
    "region": "us",
    "pass": false,
@@ -39,13 +46,6 @@
   },
   {
    "slug": "talkie",
-   "region": "us",
-   "pass": false,
-   "reason": "no $ amounts on page",
-   "method": "playwright"
-  },
-  {
-   "slug": "replika",
    "region": "us",
    "pass": false,
    "reason": "no $ amounts on page",
