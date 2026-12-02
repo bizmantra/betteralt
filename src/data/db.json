@@ -8613,6 +8613,528 @@
    "notes": {
     "summary": "On Show HN this week (133 points). Imports Word, Scrivener, Google Docs (as .docx), Markdown or a whole Obsidian vault. Each point is tied to your own words, and you can take it up, set it aside or mark it deliberate. Your writing is encrypted, never used to train AI and not read by staff; a private book sends nothing to any AI. Export or delete everything at any time."
    }
+  },
+  {
+   "slug": "autoclip",
+   "name": "AutoClip",
+   "url": "https://zhouxiaoka.github.io/autoclip_intro/",
+   "category": "AI video editing",
+   "description": "Free, open-source alternative to OpusClip: drop in a link, a local video or a live-stream replay and it finds the best moments, follows the speaker, burns in captions, makes covers and exports vertical clips, all on your own computer.",
+   "whoFor": "Podcasters, streamers and creators who want short clips for TikTok, Shorts and Reels without a clipping subscription",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (MIT); no subscription; bring your own AI key or run fully offline with Ollama or LM Studio",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/zhouxiaoka/autoclip",
+    "lastChecked": "2026-12-02",
+    "currency": null,
+    "lastChangedAt": "2026-12-02"
+   },
+   "openSource": {
+    "repo": "https://github.com/zhouxiaoka/autoclip",
+    "stars": 20348,
+    "license": "MIT",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-01",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "runsLocally": true,
+   "firstPublished": "2026-12-02",
+   "contentUpdatedAt": "2026-12-02",
+   "notes": {
+    "summary": "Over 20,000 GitHub stars. Desktop installers for Apple silicon Macs and Windows 10/11 with Python and FFmpeg bundled. Live Replay tab takes recordings from OBS, Twitch, YouTube, Kick and Discord; v1.6 adds an AI Style Cloner that copies a reference Short's captions and motion into a reusable template. Also runs as an MCP server for AI agents. Surfaced in X posts this week as a free OpusClip alternative."
+   }
+  },
+  {
+   "slug": "paca",
+   "name": "Paca",
+   "url": "https://paca-ai.org",
+   "category": "Project management",
+   "description": "Free, self-hosted alternative to Jira, Trello, ClickUp and Monday where AI agents join the team as Scrum teammates: they sit on the board, pick up tasks and help write specs next to people.",
+   "whoFor": "Teams who want a project board their AI agents can work on too, on their own server, with no per-seat fee",
+   "tags": [
+    "free",
+    "open source",
+    "self-hostable"
+   ],
+   "pricing": {
+    "summary": "Free forever and open source (Apache-2.0); every feature, no paid tiers; self-hosted",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/Paca-AI/paca",
+    "lastChecked": "2026-12-02",
+    "currency": null,
+    "lastChangedAt": "2026-12-02"
+   },
+   "openSource": {
+    "repo": "https://github.com/Paca-AI/paca",
+    "stars": 2122,
+    "license": "Apache-2.0",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-01",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-02",
+   "contentUpdatedAt": "2026-12-02",
+   "notes": {
+    "summary": "A non-profit, community-owned project: the README promises no Pro, Team or Enterprise edition and no features moved behind a paywall; sponsors cover infrastructure. Over 2,100 GitHub stars. Agents are assigned to sprints and update task status in real time; a plugin marketplace installs from the UI. Self-hosts on Docker Compose or Kubernetes. Surfaced in X posts this week."
+   }
+  },
+  {
+   "slug": "doop",
+   "name": "Doop",
+   "url": "https://doop.design",
+   "category": "Design",
+   "description": "Open-source, multiplayer design canvas where people and AI agents design together live: Claude Code, Codex, Cursor, ChatGPT or any MCP client draws real HTML frames on the canvas while you watch.",
+   "whoFor": "Designers, founders and product teams who want an agent-driven design canvas on the AI subscription they already pay for",
+   "tags": [
+    "open source",
+    "freemium",
+    "self-hostable"
+   ],
+   "pricing": {
+    "summary": "Doop Cloud free (every feature, unlimited canvases, bring your own agent, no AI credits to buy); Organization $20 per editor/mo; self-hosted Community free (AGPL-3.0); Enterprise licence custom; viewers, commenters and agents free",
+    "fromUsdMonthly": 20,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://doop.design/pricing",
+    "lastChecked": "2026-12-02",
+    "currency": "USD",
+    "lastChangedAt": "2026-12-02",
+    "fromBilling": "monthly"
+   },
+   "openSource": {
+    "repo": "https://github.com/doop-design/doop",
+    "stars": 2462,
+    "license": "AGPL-3.0",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-02",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-02",
+   "contentUpdatedAt": "2026-12-02",
+   "notes": {
+    "summary": "Pitched as the open-source alternative to Paper.design. Has pages, clickable prototypes, live cursors, comments and a built-in Doop Agent that runs on each user's own ChatGPT subscription or API key. Imports Figma, Canva, PSD and websites, and exports or opens a GitHub pull request. Self-hosts with one docker compose command. About 2,500 GitHub stars; surfaced on X this week."
+   }
+  },
+  {
+   "slug": "clipy",
+   "name": "Clipy",
+   "url": "https://clipy.online",
+   "category": "Screen recording",
+   "description": "Open-source, AI-native screen recorder and Loom alternative: record your screen and voice once, and people get a video while Claude Code, Codex or Cursor get the transcript, clicks and key frames they can act on.",
+   "whoFor": "Developers, designers and support teams who send screen recordings to colleagues and want their AI agents to understand them too",
+   "tags": [
+    "open source",
+    "freemium",
+    "self-hostable"
+   ],
+   "pricing": {
+    "summary": "Clipy Local desktop app free (Apache-2.0); hosted: 7-day free trial (no card), Pro $72/yr ($9/mo billed monthly), Teams $72 per seat/yr (only people who record need a seat), Enterprise custom",
+    "fromUsdMonthly": 6,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://clipy.online/pricing",
+    "lastChecked": "2026-12-02",
+    "currency": "USD",
+    "lastChangedAt": "2026-12-02",
+    "fromBilling": "annual"
+   },
+   "openSource": {
+    "repo": "https://github.com/clipy-recorder/clipy",
+    "stars": 1835,
+    "license": "Apache-2.0",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-01",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-02",
+   "contentUpdatedAt": "2026-12-02",
+   "notes": {
+    "summary": "Repo created 22 Nov 2026 and past 1,800 GitHub stars. A Claude Code plugin lets the agent watch a YouTube or Loom link or a local video and answer with timestamps; transcripts are made on your machine. Recordings are saved in AREC, an open Markdown-based format. Can migrate a whole Loom library on Pro. Apps for Mac, Windows, Chrome, iPhone and Android. Also on Product Hunt."
+   }
+  },
+  {
+   "slug": "gomodel",
+   "name": "GoModel",
+   "url": "https://gomodel.enterpilot.io",
+   "category": "AI model access",
+   "description": "Open-source AI gateway written in Go and a LiteLLM alternative: one OpenAI- and Anthropic-compatible API in front of 30+ model providers, with caching, failover, budgets, rate limits and cost tracking.",
+   "whoFor": "Developers and platform teams who route app traffic to several AI providers and want one self-hosted place to control spend and keys",
+   "tags": [
+    "open source",
+    "freemium",
+    "self-hostable"
+   ],
+   "pricing": {
+    "summary": "Free and open source (MIT), with no caps on requests, seats or nodes; GoModel Pro (prompt compression, OIDC SSO, founder support) is priced per company on a call, with a 21-day free trial",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://gomodel.enterpilot.io/pro",
+    "lastChecked": "2026-12-02",
+    "currency": null,
+    "lastChangedAt": "2026-12-02"
+   },
+   "openSource": {
+    "repo": "https://github.com/ENTERPILOT/GoModel",
+    "stars": 1404,
+    "license": "MIT",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-01",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-02",
+   "contentUpdatedAt": "2026-12-02",
+   "notes": {
+    "summary": "On Show HN this week (60 points). The author reports 145K+ Docker pulls and 45+ contributors since its April launch. Runs as one binary with a built-in admin dashboard; providers include OpenAI, Anthropic, Gemini, xAI, DeepSeek, Mistral, OpenRouter, Amazon Bedrock, Azure OpenAI and local Ollama or vLLM. The vendor claims 34x lower latency than LiteLLM in its own published benchmark."
+   }
+  },
+  {
+   "slug": "opengame",
+   "name": "OpenGame",
+   "url": "https://github.com/nexu-io/opengame",
+   "category": "AI agent",
+   "description": "Free, open-source game agent that turns Claude Code, Codex, DeepSeek or another local coding agent into a game studio: start from a prompt or one of 25 playable templates and get code, art, music, voice and trailers.",
+   "whoFor": "Indie developers, marketers and hobbyists who want to build and publish mini-games or playable ads with the coding agent they already use",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (Apache-2.0); bring your own agent and API keys; OpenDesign's hosted model plans are billed separately",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/nexu-io/opengame",
+    "lastChecked": "2026-12-02",
+    "currency": null,
+    "lastChangedAt": "2026-12-02"
+   },
+   "openSource": {
+    "repo": "https://github.com/nexu-io/opengame",
+    "stars": 4644,
+    "license": "Apache-2.0",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-02",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-02",
+   "contentUpdatedAt": "2026-12-02",
+   "notes": {
+    "summary": "By OpenDesign (nexu-io), the team behind OpenMotion. Repo created 25 Nov 2026 and past 4,600 GitHub stars within a week. Works with 22 local agents. Can publish to itch.io, Telegram and Chinese mini-game platforms, or export 9:16 playable ads for networks such as AppLovin, Google Ads, Unity, Meta and TikTok. Includes automated logic checks and headless playtesting."
+   }
+  },
+  {
+   "slug": "kokon",
+   "name": "Kokon",
+   "url": "https://kokon.app",
+   "category": "Image editing",
+   "description": "Free, open-source alternative to Nano Banana and Photoshop's Generative Fill that runs on your own graphics card: brush an area, type the change, get the edit, and your photos never leave your computer.",
+   "whoFor": "Photographers, designers and anyone who edits photos with AI but doesn't want to upload them or pay per edit",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (AGPL-3.0); runs on your own hardware, no account; about 12 GB of models downloaded on first run",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/GabrieleLozupone/kokon",
+    "lastChecked": "2026-12-02",
+    "currency": null,
+    "lastChangedAt": "2026-12-02"
+   },
+   "openSource": {
+    "repo": "https://github.com/GabrieleLozupone/kokon",
+    "stars": 519,
+    "license": "AGPL-3.0",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-11-29",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "runsLocally": true,
+   "firstPublished": "2026-12-02",
+   "contentUpdatedAt": "2026-12-02",
+   "notes": {
+    "summary": "One installer for Windows, Mac and Linux picks an open model for your hardware. Needs an NVIDIA card with 8 GB of VRAM or more (AMD, Intel Arc and Apple silicon with 16 GB are in beta). Version 0.12 splits an image into layers you can move and exports a PSD. Can serve your phone over your own network, with no cloud. Every image is marked as AI-made in its file and with an invisible watermark."
+   }
+  },
+  {
+   "slug": "open-artifact",
+   "name": "Open Artifact",
+   "url": "https://openartifact.net",
+   "category": "AI presentations",
+   "description": "Free, open-source way for any coding agent to make slide decks, UI designs, whiteboards, spreadsheets, dashboards and docs that open in a real local editor, where you can edit, comment and export.",
+   "whoFor": "People who already use Claude Code, Codex, Cursor or Copilot and want them to produce editable decks and documents instead of loose files",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (Apache-2.0); runs on your machine with no account; uses your own agent or API key",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/JimLiu/open-artifact",
+    "lastChecked": "2026-12-02",
+    "currency": null,
+    "lastChangedAt": "2026-12-02"
+   },
+   "openSource": {
+    "repo": "https://github.com/JimLiu/open-artifact",
+    "stars": 872,
+    "license": "Apache-2.0",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-02",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "runsLocally": true,
+   "firstPublished": "2026-12-02",
+   "contentUpdatedAt": "2026-12-02",
+   "notes": {
+    "summary": "By Jim Liu, formerly baoyu-design; the repo was created 17 Nov 2026 and has about 870 GitHub stars. Nine artifact types; slides export to PDF, PPTX, HTML and PNG. A 'Send to agent' button sends your comments back into the agent's session. Everything runs locally with no upload. Surfaced on X and GitHub trending this week."
+   }
+  },
+  {
+   "slug": "open-net-worth",
+   "name": "Open Net Worth",
+   "url": "https://opennetworth.ai",
+   "category": "AI agent",
+   "description": "Free, self-hosted personal finance app with an AI agent that can actually work your books: a multi-currency ledger, budgets and investments it can update, with each change shown for your approval first.",
+   "whoFor": "People who want an AI money manager for any country and currency, with their financial data kept on their own machine",
+   "tags": [
+    "free",
+    "open source",
+    "self-hostable"
+   ],
+   "pricing": {
+    "summary": "Free and open source (AGPL-3.0); self-hosted; bring your Claude Code or Codex subscription, an API key or a local model",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/open-net-worth-ai/open-net-worth",
+    "lastChecked": "2026-12-02",
+    "currency": null,
+    "lastChangedAt": "2026-12-02"
+   },
+   "openSource": {
+    "repo": "https://github.com/open-net-worth-ai/open-net-worth",
+    "stars": 783,
+    "license": "AGPL-3.0",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-01",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-02",
+   "contentUpdatedAt": "2026-12-02",
+   "notes": {
+    "summary": "Positions itself as a self-hosted alternative to Claude and ChatGPT Personal Finance (both US-only through Plaid), Monarch Money and YNAB, with a YNAB import. Every agent tool has a permission level, and approval is the default. Sends daily briefings and Telegram alerts, and can place trades through your broker once you approve. No telemetry. Apps for macOS, Windows and Linux, or Docker. About 780 GitHub stars."
+   }
+  },
+  {
+   "slug": "draftmux",
+   "name": "Draftmux",
+   "url": "https://draftmux.raine.dev",
+   "category": "AI writing assistant",
+   "description": "Free, open-source desktop editor for polishing the text your coding agent writes, such as pull request descriptions, issues and Slack updates, next to a live preview of how it will look.",
+   "whoFor": "Developers who let Claude Code or pi draft their messages and want to edit them comfortably before they go out",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (MIT)",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/raine/draftmux",
+    "lastChecked": "2026-12-02",
+    "currency": null,
+    "lastChangedAt": "2026-12-02"
+   },
+   "openSource": {
+    "repo": "https://github.com/raine/draftmux",
+    "stars": 144,
+    "license": "MIT",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-01",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-02",
+   "contentUpdatedAt": "2026-12-02",
+   "notes": {
+    "summary": "On Show HN this week (200 points). The first draft is written by a fork of your Claude Code or pi session, so it knows the context. Select a passage for rewordings, ask the agent for changes in chat, then tell your original agent 'done' and it uses the text as you left it. Previews for GitHub, Slack, rich text and plain text. Apple silicon Mac, Linux and Windows installers."
+   }
+  },
+  {
+   "slug": "webbrain",
+   "name": "WebBrain",
+   "url": "https://webbrain.one",
+   "category": "AI agent",
+   "description": "Free, open-source browser extension that puts an AI agent beside your tabs: ask about the page, pull out data, or let it click, type and fill forms, using its default model, your own API key or a local model.",
+   "whoFor": "People who want an AI helper in Chrome, Firefox or Edge, including those who want to keep browsing data on their own machine with a local model",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (GPL-3.0-or-later); default WebBrain Compass model needs no API key; or use your own key or a local model",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/webbrain-one/webbrain",
+    "lastChecked": "2026-12-02",
+    "currency": null,
+    "lastChangedAt": "2026-12-02"
+   },
+   "openSource": {
+    "repo": "https://github.com/webbrain-one/webbrain",
+    "stars": 1830,
+    "license": "GPL-3.0-or-later",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-02",
+    "setupDifficulty": null,
+    "licenseNote": "GPL-3.0-or-later (LICENSE file notice, WebBrain 33.0.0 and later); GitHub reports NOASSERTION because of the added notice"
+   },
+   "status": "active",
+   "firstPublished": "2026-12-02",
+   "contentUpdatedAt": "2026-12-02",
+   "notes": {
+    "summary": "On Show HN this week (32 points) as a browser agent for local LLMs; about 1,800 GitHub stars. Works with Ollama, llama.cpp, LM Studio and vLLM, or OpenAI, Claude, Gemini, Grok and others. Three modes: Ask (read-only, the default), Act (clicks, types, fills forms) and Dev. Asks before consequential actions. Listed in the Chrome Web Store, Firefox Add-ons and Edge Add-ons."
+   }
+  },
+  {
+   "slug": "openset-llm",
+   "name": "openset-llm",
+   "url": "https://github.com/opensetlabs/openset-llm",
+   "category": "Local AI",
+   "description": "Free, open-source engine that runs a 27B AI model on an ordinary CPU with 8 GB of RAM and no GPU, with an OpenAI-compatible server and a chat page.",
+   "whoFor": "Developers and tinkerers who want a capable local model on hardware they already own, with no per-token fee",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (MIT); runs on your own computer",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/opensetlabs/openset-llm",
+    "lastChecked": "2026-12-02",
+    "currency": null,
+    "lastChangedAt": "2026-12-02"
+   },
+   "openSource": {
+    "repo": "https://github.com/opensetlabs/openset-llm",
+    "stars": 3095,
+    "license": "MIT",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-11-30",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "runsLocally": true,
+   "firstPublished": "2026-12-02",
+   "contentUpdatedAt": "2026-12-02",
+   "notes": {
+    "summary": "Repo created 13 Nov 2026 and past 3,000 GitHub stars. The authors measure 17-20 tokens a second for one user on an 8-core, 8 GB CPU machine, about 4x the next-fastest engine they tested. One command installs a prebuilt engine and a ~7.3 GB model. Needs Linux or WSL2 on an x86-64 CPU with AVX-512 or AVX2; there is also a container image."
+   }
+  },
+  {
+   "slug": "kwant",
+   "name": "kwant",
+   "url": "https://kwant.si",
+   "category": "AI agent",
+   "description": "Free, self-hosted team of AI bots in one small download: bots share chats, hand work to each other and run on a schedule, risky steps wait for your OK, and a task only counts as done when a check passes.",
+   "whoFor": "People and small teams who want always-on AI helpers for coding, inbox, shop or everyday tasks, on the Claude, Codex or Grok plans they already pay for",
+   "tags": [
+    "free",
+    "open source",
+    "self-hostable"
+   ],
+   "pricing": {
+    "summary": "Free and open source (AGPL-3.0); self-hosted; use your Claude, Codex or Grok CLI or your own API keys",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/alexsergivan/kwant",
+    "lastChecked": "2026-12-02",
+    "currency": null,
+    "lastChangedAt": "2026-12-02"
+   },
+   "openSource": {
+    "repo": "https://github.com/alexsergivan/kwant",
+    "stars": 699,
+    "license": "AGPL-3.0",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-02",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-02",
+   "contentUpdatedAt": "2026-12-02",
+   "notes": {
+    "summary": "A single ~40 MB Rust binary with the web app inside; no telemetry and no sign-up. Desktop app for macOS, with Linux and Windows in beta, a server binary or Docker, and a phone web app. Work appears as cards on a Mission board that turn Verified only when kwant runs the check itself. Ready-made packs for coding, an online shop and an inbox. About 700 GitHub stars; v0.10.3 released 1 Dec."
+   }
+  },
+  {
+   "slug": "pippin",
+   "name": "Pippin",
+   "url": "https://pippin.chat",
+   "category": "AI agent",
+   "description": "Free way to message your coding agents from your phone: tell Claude Code, Codex or Cursor to connect, scan a QR code, and answer its questions or approve steps when you are away from your desk.",
+   "whoFor": "Developers who run long agent tasks and want to approve or reply from their phone without installing an app",
+   "tags": [
+    "free"
+   ],
+   "pricing": {
+    "summary": "Free; no account and no app (runs in the browser)",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://pippin.chat/agents.md",
+    "lastChecked": "2026-12-02",
+    "currency": null,
+    "lastChangedAt": "2026-12-02"
+   },
+   "openSource": null,
+   "status": "active",
+   "firstPublished": "2026-12-02",
+   "contentUpdatedAt": "2026-12-02",
+   "notes": {
+    "summary": "On Show HN this week (53 points). Messages are end-to-end encrypted with AES-256-GCM; the key stays in the part of the link after the #, which browsers never send to the server, so the relay sees only ciphertext. One command (npx -y pippin-chat) connects an agent. On iPhone, add it to the Home Screen for notifications. An agent can also send one question to someone else, such as a client, who answers with a tap."
+   }
   }
  ],
  "anchors": [
@@ -9118,10 +9640,11 @@
     "agentes-chat",
     "rakazo",
     "pibot",
-    "amuse"
+    "amuse",
+    "kwant"
    ],
    "firstPublished": "2026-10-18",
-   "contentUpdatedAt": "2026-11-25",
+   "contentUpdatedAt": "2026-12-02",
    "reviewedBy": "rosh-k"
   },
   {
@@ -9173,10 +9696,11 @@
     "tella",
     "descript",
     "veed",
-    "riverside"
+    "riverside",
+    "clipy"
    ],
    "firstPublished": "2026-10-18",
-   "contentUpdatedAt": "2026-10-18",
+   "contentUpdatedAt": "2026-12-02",
    "reviewedBy": "rosh-k"
   },
   {
@@ -9287,10 +9811,11 @@
     "open-codesign",
     "figcraft",
     "desigma",
-    "sheet"
+    "sheet",
+    "doop"
    ],
    "firstPublished": "2026-10-18",
-   "contentUpdatedAt": "2026-11-04",
+   "contentUpdatedAt": "2026-12-02",
    "reviewedBy": "rosh-k"
   },
   {
@@ -9432,10 +9957,11 @@
     "peakcut",
     "veed",
     "descript",
-    "capcut"
+    "capcut",
+    "autoclip"
    ],
    "firstPublished": "2026-11-25",
-   "contentUpdatedAt": "2026-11-25"
+   "contentUpdatedAt": "2026-12-02"
   }
  ],
  "saas": [
@@ -9487,10 +10013,11 @@
     "adobe-firefly",
     "comfyui",
     "photocraft",
-    "compositor"
+    "compositor",
+    "kokon"
    ],
    "firstPublished": "2026-10-17",
-   "contentUpdatedAt": "2026-10-21",
+   "contentUpdatedAt": "2026-12-02",
    "reviewedBy": "rosh-k"
   },
   {
@@ -9555,10 +10082,11 @@
     "presenton",
     "genoffice",
     "open-codesign",
-    "deckcraft"
+    "deckcraft",
+    "open-artifact"
    ],
    "firstPublished": "2026-10-18",
-   "contentUpdatedAt": "2026-10-28",
+   "contentUpdatedAt": "2026-12-02",
    "reviewedBy": "rosh-k"
   },
   {
@@ -9604,10 +10132,11 @@
     "airtable",
     "itsaplan",
     "kanzo",
-    "tuff"
+    "tuff",
+    "paca"
    ],
    "firstPublished": "2026-10-18",
-   "contentUpdatedAt": "2026-11-25",
+   "contentUpdatedAt": "2026-12-02",
    "reviewedBy": "rosh-k"
   }
  ],

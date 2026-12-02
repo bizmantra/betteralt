@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-11-30T04:00:08.571Z",
+ "generatedAt": "2026-12-02T04:40:52.611Z",
  "maxAgeDays": 14,
- "linkCheck": "266 links checked, 0 dead",
+ "linkCheck": "280 links checked, 0 dead",
  "tools": {
   "chatgpt": {
    "verified": true,
@@ -252,9 +252,10 @@
    "snapshot": "data/snapshots/affine/2026-11-30.txt"
   },
   "mem": {
-   "verified": true,
+   "verified": false,
    "checkedAt": "2026-11-16",
-   "snapshot": "data/snapshots/mem/2026-11-16.txt"
+   "snapshot": "data/snapshots/mem/2026-11-16.txt",
+   "reason": "stale"
   },
   "clickup-brain": {
    "verified": true,
@@ -309,9 +310,10 @@
    "snapshot": "data/snapshots/quillbot/2026-11-30.txt"
   },
   "prowritingaid": {
-   "verified": true,
+   "verified": false,
    "checkedAt": "2026-11-16",
-   "snapshot": "data/snapshots/prowritingaid/2026-11-16.txt"
+   "snapshot": "data/snapshots/prowritingaid/2026-11-16.txt",
+   "reason": "stale"
   },
   "hemingway": {
    "verified": true,
@@ -1276,11 +1278,83 @@
    "verified": true,
    "checkedAt": "2026-11-30",
    "snapshot": "data/snapshots/foolscap/2026-11-30.txt"
+  },
+  "autoclip": {
+   "verified": true,
+   "checkedAt": "2026-12-02",
+   "snapshot": "data/snapshots/autoclip/2026-12-02.txt"
+  },
+  "paca": {
+   "verified": true,
+   "checkedAt": "2026-12-02",
+   "snapshot": "data/snapshots/paca/2026-12-02.txt"
+  },
+  "doop": {
+   "verified": true,
+   "checkedAt": "2026-12-02",
+   "snapshot": "data/snapshots/doop/2026-12-02.txt"
+  },
+  "clipy": {
+   "verified": true,
+   "checkedAt": "2026-12-02",
+   "snapshot": "data/snapshots/clipy/2026-12-02.txt"
+  },
+  "gomodel": {
+   "verified": true,
+   "checkedAt": "2026-12-02",
+   "snapshot": "data/snapshots/gomodel/2026-12-02.txt"
+  },
+  "opengame": {
+   "verified": true,
+   "checkedAt": "2026-12-02",
+   "snapshot": "data/snapshots/opengame/2026-12-02.txt"
+  },
+  "kokon": {
+   "verified": true,
+   "checkedAt": "2026-12-02",
+   "snapshot": "data/snapshots/kokon/2026-12-02.txt"
+  },
+  "open-artifact": {
+   "verified": true,
+   "checkedAt": "2026-12-02",
+   "snapshot": "data/snapshots/open-artifact/2026-12-02.txt"
+  },
+  "open-net-worth": {
+   "verified": true,
+   "checkedAt": "2026-12-02",
+   "snapshot": "data/snapshots/open-net-worth/2026-12-02.txt"
+  },
+  "draftmux": {
+   "verified": true,
+   "checkedAt": "2026-12-02",
+   "snapshot": "data/snapshots/draftmux/2026-12-02.txt"
+  },
+  "webbrain": {
+   "verified": true,
+   "checkedAt": "2026-12-02",
+   "snapshot": "data/snapshots/webbrain/2026-12-02.txt"
+  },
+  "openset-llm": {
+   "verified": true,
+   "checkedAt": "2026-12-02",
+   "snapshot": "data/snapshots/openset-llm/2026-12-02.txt"
+  },
+  "kwant": {
+   "verified": true,
+   "checkedAt": "2026-12-02",
+   "snapshot": "data/snapshots/kwant/2026-12-02.txt"
+  },
+  "pippin": {
+   "verified": true,
+   "checkedAt": "2026-12-02",
+   "snapshot": "data/snapshots/pippin/2026-12-02.txt"
   }
  },
  "dead": [],
  "hard": 0,
  "soft": [
+  "[max-age] mem: newest snapshot 2026-11-16 is older than 14 days → shown as not yet verified",
+  "[max-age] prowritingaid: newest snapshot 2026-11-16 is older than 14 days → shown as not yet verified",
   "[max-age] invideo: newest snapshot 2026-10-29 is older than 14 days → shown as not yet verified",
   "[max-age] pitch: newest snapshot 2026-10-29 is older than 14 days → shown as not yet verified",
   "[max-age] soundraw: newest snapshot 2026-10-29 is older than 14 days → shown as not yet verified"

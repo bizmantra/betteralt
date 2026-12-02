@@ -1,0 +1,106 @@
+[
+ {
+  "archived": false,
+  "created": "2025-07-08T04:51:15Z",
+  "pushed": "2026-12-01T13:41:23Z",
+  "repo": "https://github.com/zhouxiaoka/autoclip",
+  "spdx": "MIT",
+  "stars": 20348
+ },
+ {
+  "archived": false,
+  "created": "2026-03-20T03:35:40Z",
+  "pushed": "2026-12-01T16:57:23Z",
+  "repo": "https://github.com/Paca-AI/paca",
+  "spdx": "Apache-2.0",
+  "stars": 2122
+ },
+ {
+  "archived": false,
+  "created": "2026-08-22T15:40:51Z",
+  "pushed": "2026-12-02T02:10:31Z",
+  "repo": "https://github.com/doop-design/doop",
+  "spdx": "AGPL-3.0",
+  "stars": 2462
+ },
+ {
+  "archived": false,
+  "created": "2025-12-05T21:26:31Z",
+  "pushed": "2026-12-01T23:39:31Z",
+  "repo": "https://github.com/ENTERPILOT/GoModel",
+  "spdx": "MIT",
+  "stars": 1404
+ },
+ {
+  "archived": false,
+  "created": "2026-11-22T16:08:49Z",
+  "pushed": "2026-12-01T15:35:44Z",
+  "repo": "https://github.com/clipy-recorder/clipy",
+  "spdx": "Apache-2.0",
+  "stars": 1835
+ },
+ {
+  "archived": false,
+  "created": "2026-11-25T10:35:45Z",
+  "pushed": "2026-12-02T04:34:01Z",
+  "repo": "https://github.com/nexu-io/opengame",
+  "spdx": "Apache-2.0",
+  "stars": 4644
+ },
+ {
+  "archived": false,
+  "created": "2026-10-08T20:33:25Z",
+  "pushed": "2026-11-29T12:08:44Z",
+  "repo": "https://github.com/GabrieleLozupone/kokon",
+  "spdx": "AGPL-3.0",
+  "stars": 519
+ },
+ {
+  "archived": false,
+  "created": "2026-11-17T02:25:25Z",
+  "pushed": "2026-12-02T02:39:27Z",
+  "repo": "https://github.com/JimLiu/open-artifact",
+  "spdx": "Apache-2.0",
+  "stars": 872
+ },
+ {
+  "archived": false,
+  "created": "2026-10-15T14:27:55Z",
+  "pushed": "2026-12-01T21:31:36Z",
+  "repo": "https://github.com/open-net-worth-ai/open-net-worth",
+  "spdx": "AGPL-3.0",
+  "stars": 783
+ },
+ {
+  "archived": false,
+  "created": "2026-11-10T17:41:31Z",
+  "pushed": "2026-12-01T20:49:25Z",
+  "repo": "https://github.com/raine/draftmux",
+  "spdx": "MIT",
+  "stars": 144
+ },
+ {
+  "archived": false,
+  "created": "2026-04-06T15:17:01Z",
+  "pushed": "2026-12-02T04:37:20Z",
+  "repo": "https://github.com/webbrain-one/webbrain",
+  "spdx": "NOASSERTION",
+  "stars": 1830
+ },
+ {
+  "archived": false,
+  "created": "2026-11-13T12:45:59Z",
+  "pushed": "2026-11-30T13:38:27Z",
+  "repo": "https://github.com/opensetlabs/openset-llm",
+  "spdx": "MIT",
+  "stars": 3095
+ },
+ {
+  "archived": false,
+  "created": "2026-10-22T18:41:24Z",
+  "pushed": "2026-12-02T04:29:51Z",
+  "repo": "https://github.com/alexsergivan/kwant",
+  "spdx": "AGPL-3.0",
+  "stars": 699
+ }
+]
