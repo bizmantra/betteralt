@@ -1,4 +1,4 @@
-# Gate report 2026-12-02T04:40:52.611Z
+# Gate report 2026-12-03T03:56:58.032Z
 
 - tools: 265, verified after gate: 248
 - links: 280 links checked, 0 dead

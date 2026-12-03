@@ -1,0 +1,381 @@
+#SNAPSHOT {"url":"https://rerun.build/pricing","finalUrl":"https://rerun.build/pricing","fetchedAt":"2026-12-03T03:35:37.214Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"efa76a9a48be98924c2f91b1104e12c65027e08e3f0ded95bb7c2c3063dfbd46"}
+Pricing | Rerun 
+ Rerun is now open source under AGPL-3.0
+ Star us on GitHub 
+ Rerun
+ Features
+ Use cases
+ Industries
+ White label
+ Pricing
+ Resources
+ Open web app
+ Download app
+ Pricing
+ $29/month. Every Coworker included.
+ One plan with unlimited Coworkers and seats, your own machine in the cloud and Rerun credits every month. Try it free for 5 days.
+ Start a 5-day trial for $0
+ Start a 5-day trial for $0
+ Download app
+ Download on the App Store
+ Monthly
+ Yearly 
+-21%
+ Free trial
+ Put your first Coworkers to work and see what they do.
+ :host{display:inline-block;direction:ltr;white-space:nowrap;line-height:1}span{display:inline-block}:host([data-will-change]) span{will-change:transform}.number,.digit{padding:round(nearest, calc(var(--number-flow-mask-height, 0.25em) / 2), 1px) 0}.symbol{white-space:pre} $
+ 0
+ :where(number-flow-react){line-height:1}number-flow-react > span{font-kerning:none;display:inline-block;padding:calc(round(nearest, calc(var(--number-flow-mask-height, 0.25em) / 2), 1px) * 2) 0} $0
+ for 5 days, then Pro
+ Start your free trial
+ Included
+ 3 Coworkers at once
+ Invite your whole team for free
+ Bring your own AI 
+ Desktop and mobile app 
+ 3,000+ apps, MCP and API
+ SSO
+ SLA
+ Pro
+Recommended
+ Every Coworker your business needs, working every day.
+ :host{display:inline-block;direction:ltr;white-space:nowrap;line-height:1}span{display:inline-block}:host([data-will-change]) span{will-change:transform}.number,.digit{padding:round(nearest, calc(var(--number-flow-mask-height, 0.25em) / 2), 1px) 0}.symbol{white-space:pre} $
+ 2
+ 9
+ :where(number-flow-react){line-height:1}number-flow-react > span{font-kerning:none;display:inline-block;padding:calc(round(nearest, calc(var(--number-flow-mask-height, 0.25em) / 2), 1px) * 2) 0} $29
+ per month, billed monthly
+ Get started
+ Get started
+ Included
+ Unlimited Coworkers
+ Invite your whole team for free
+ Bring your own AI 
+ Desktop and mobile app 
+ 3,000+ apps, MCP and API
+ SSO
+ SLA
+ Add-ons
+ LinkedIn
+ +$9
+/month
+ Full access to your account, just like you.
+ WhatsApp
+ +$9
+/month
+ Full access to your account, just like you.
+ Enterprise
+ For organizations with their own requirements.
+Everything in Pro
+Custom infrastructure
+Dedicated support
+SSO
+SLA
+ Contact sales
+ What are Rerun credits?
+ Data you would usually pay a dedicated tool for, built into Rerun and paid per use. No more subscription to each one: your Coworker looks up what the job needs, and pays only for that.
+ Leads
+ Prospects with their work emails, phone numbers and company data.
+ Instead of FullEnrich, Clay
+ SEO
+ Search volumes, keyword ideas and backlinks, Google results and local businesses.
+ Instead of Semrush, Ahrefs
+ Social
+ Public profiles and posts on LinkedIn, TikTok, Instagram, X, YouTube, Facebook and Reddit.
+ Instead of a scraping tool
+ Pro includes 500 credits a month, and 1,000 more cost $10. Your Coworker shows the cost and asks before it spends.
+ Comparison
+ Why people switch to Rerun.
+ Claude takes on the tasks you hand it, on Claude models. Rerun runs your recurring work with a team of agents, on any model, your Claude plan included.
+ Compare Rerun with
+ Claude Cowork 
+ Ease of use
+ You brief each task and its schedule yourself.
+ Install an agent for each job, and it runs on its own from day one.
+ Get the job done
+ A task that needs a folder or an app on your computer only runs while it is on.
+ Keeps working when you’re away: Autopilot answers your agents within your rules.
+ Agent teamwork
+ One assistant takes on every task.
+ A team of specialists that talk to each other, with each task routed to the right one.
+ Collaboration
+ Each teammate works with their own Claude, from $20 a seat.
+ Invite your whole team at no extra cost: everyone sees the agents at work and can answer them.
+ Business
+ A general assistant for everything, from code to slide decks.
+ Built for business: 110+ agents for sales, inbox, invoices and reporting, and experts to build yours.
+ Flexibility
+ Claude models only.
+ Any model per agent, your Claude plan included.
+ Pricing
+ A plan per person: $20 on Pro, $25 a seat on Team, each with usage limits.
+ $29 a month for unlimited agents and a secured machine, and they can run on your Claude plan.
+ Claude Cowork vs Rerun, compared on ease of use, get the job done, agent teamwork, collaboration, business, flexibility, pricing 
+ Claude Cowork
+ Claude’s agent for tasks, now built into Claude
+ Rerun
+ Your AI team
+ Ease of use
+ You brief each task and its schedule yourself.
+ Install an agent for each job, and it runs on its own from day one.
+ Get the job done
+ A task that needs a folder or an app on your computer only runs while it is on.
+ Keeps working when you’re away: Autopilot answers your agents within your rules.
+ Agent teamwork
+ One assistant takes on every task.
+ A team of specialists that talk to each other, with each task routed to the right one.
+ Collaboration
+ Each teammate works with their own Claude, from $20 a seat.
+ Invite your whole team at no extra cost: everyone sees the agents at work and can answer them.
+ Business
+ A general assistant for everything, from code to slide decks.
+ Built for business: 110+ agents for sales, inbox, invoices and reporting, and experts to build yours.
+ Flexibility
+ Claude models only.
+ Any model per agent, your Claude plan included.
+ Pricing
+ A plan per person: $20 on Pro, $25 a seat on Team, each with usage limits.
+ $29 a month for unlimited agents and a secured machine, and they can run on your Claude plan.
+ Read the full Rerun vs Claude Cowork comparison 
+ Also compared
+ Rerun vs Manus
+ Rerun vs Grok Bot
+ Rerun vs Paperclip
+ Rerun vs Hermes Agent
+ Rerun vs OpenClaw
+ Rerun vs Zapier
+ Rerun vs Make
+ Rerun vs n8n
+ Rerun vs Lindy
+ Rerun vs Twin
+ Rerun vs Dust
+ Rerun vs Squad
+ Customers
+ Their 
+Coworkers
+ are already at work.
+ Real workspaces, in their own words.
+ Lucas Gonzalez
+ Founder at Vizion
+ Every page is reviewed three times before it reaches me. What I read is already clean. 
+ Numa Gonzalez
+ Founder at Passrel
+ 235 leads in two days, all scored. I set it up once in July and it has been running since. 
+ Jérôme Knops
+ Co-Founder at Edenio
+ I run my clients’ automations from one workspace now. Mine too: 17 LinkedIn posts a week and an article a day. 
+ Preslyn Muzola
+ Founder at LeadsField
+ We went from zero to 71 audited leads in a day. Honestly, the auditor agent is stricter than I am. 
+ Lucas Gonzalez
+ Founder at Vizion
+ Every page is reviewed three times before it reaches me. What I read is already clean. 
+ Lucas Gonzalez
+ Founder at Vizion
+ Every page is reviewed three times before it reaches me. What I read is already clean. 
+ Numa Gonzalez
+ Founder at Passrel
+ 235 leads in two days, all scored. I set it up once in July and it has been running since. 
+ Jérôme Knops
+ Co-Founder at Edenio
+ I run my clients’ automations from one workspace now. Mine too: 17 LinkedIn posts a week and an article a day. 
+ Preslyn Muzola
+ Founder at LeadsField
+ We went from zero to 71 audited leads in a day. Honestly, the auditor agent is stricter than I am. 
+ Lucas Gonzalez
+ Founder at Vizion
+ Every page is reviewed three times before it reaches me. What I read is already clean. 
+ Jérôme Knops
+ Co-Founder at Edenio
+ I run my clients’ automations from one workspace now. Mine too: 17 LinkedIn posts a week and an article a day. 
+ Preslyn Muzola
+ Founder at LeadsField
+ We went from zero to 71 audited leads in a day. Honestly, the auditor agent is stricter than I am. 
+ Lucas Gonzalez
+ Founder at Vizion
+ Every page is reviewed three times before it reaches me. What I read is already clean. 
+ Numa Gonzalez
+ Founder at Passrel
+ 235 leads in two days, all scored. I set it up once in July and it has been running since. 
+ Questions
+ Frequently asked questions
+.
+ Everything people ask about the bill. If yours is not in there, the founders are right below.
+ Do I pay credits to use Rerun? 
+ No. The plan covers Rerun itself: your Coworkers, their apps, memory, skills, routines and every run. Credits only pay for the Rerun models and paid data. A Coworker on your own Claude or ChatGPT plan or API key spends none.
+ What happens when I run out of credits? 
+ Coworkers on your own AI keep working. The ones on the Rerun models, and paid data, wait until the next month&#x27;s 500 credits or a pack of 1,000 for $10, which never expires.
+ Do credits roll over? 
+ The monthly credits of Pro reset each month, so what is left does not carry over. Credits from a pack never expire, and neither do the trial credits: what is left of them carries over when Pro starts.
+ Do I pay per Coworker or per seat? 
+ No. Pro has unlimited Coworkers and unlimited seats. Only the trial runs a limited number of Coworkers at once.
+ Is there a free trial? 
+ Yes, 5 days with 3 Coworkers running at once and 350 credits. A card starts the trial and $0 is charged today. Cancel before day 5 and you pay nothing.
+ Are LinkedIn and WhatsApp included? 
+ They are paid apps: LinkedIn Pro at $9 a month per account and WhatsApp Pro at $9 a month per number, on the same invoice as your plan. Every other app of the library is included.
+ Are templates included? 
+ The templates of the library are included, except those whose creator set a price: those are billed apart from your plan, and their page says so.
+ Do you charge per task or per run? 
+ No. Your Coworkers can run every hour of every day for the same price. Runs are never counted.
+ Can I cancel anytime? 
+ Yes, from Billing. Your Coworkers keep running until the end of the period you paid for, then the workspace is saved for 90 days in case you come back.
+ Are taxes included in the price? 
+ Prices are shown excluding tax. VAT or sales tax, when it applies to your country, is added at checkout. Add your VAT number or tax ID in Billing for your invoices.
+ Clément Janssens
+ Co-founder
+ Théo Louro
+ Co-founder
+ Still have a question? Ask the founders.
+ There are two of us, and we build Rerun ourselves. Email us, or come ask in the Discord.
+ Email the founders
+ Download Rerun
+ Your Coworkers on your computer and in your pocket. Plug in ChatGPT, Claude or OpenCode once, follow them from anywhere.
+ Download app
+ macOS
+ macOS 13+ · Apple Silicon and Intel
+ Apple Silicon
+ Intel
+ Windows
+ Windows 10+ · x64 and Arm
+ x64
+ Arm
+ Linux
+ x64 · AppImage
+ AppImage
+ iPhone
+ Your Coworkers in your pocket
+ Download on the App Store
+ Android
+ Your Coworkers in your pocket
+ Get it on Google Play
+ Rerun
+ Rerun
+ Rerun
+ Run your work on coworkers. Build them, watch them work, and keep your eyes on everything.
+ Star
+ Features
+ Your Coworkers
+ Coworkers
+ Chief of Staff
+ Coworkers work together
+ Second brain
+ How they work
+ Computer use
+ Your own computer
+ 3,000+ tools
+ Lead & SEO data
+ Everywhere
+ Desktop app
+ Mobile app
+ Runs 24/7, in Europe
+ You stay in control
+ Human in the loop
+ Bring your own AI
+ Security
+ Workspaces & team
+ Use cases
+ Find leads
+ Track sales
+ Run your ads
+ Watch competitors
+ Create content
+ Post on social media
+ Reply to customers
+ Triage your inbox
+ Prepare your meetings
+ Track your orders
+ Chase invoices
+ Screen candidates
+ Industries
+ Agency
+ Freelance
+ E-commerce
+ Real estate
+ Startup
+ SaaS
+ Legal & compliance
+ Recruiting & HR
+ Creators & media
+ Consulting & coaching
+ Accounting & finance
+ Marketing team
+ Sales team
+ Hospitality
+ Local business
+ Solutions
+ Agencies
+ E-commerce
+ SaaS
+ Sales
+ Recruiting
+ Real estate
+ Legal & compliance
+ Creators
+ Productivity
+ Other
+ Compare
+ Rerun vs Claude Cowork
+ Rerun vs Manus
+ Rerun vs Grok Bot
+ Rerun vs Paperclip
+ Rerun vs Hermes Agent
+ Rerun vs OpenClaw
+ Rerun vs Zapier
+ Rerun vs Make
+ Rerun vs n8n
+ Rerun vs Lindy
+ Rerun vs Twin
+ Rerun vs Dust
+ Rerun vs Squad
+ Guides
+ AI employees
+ AI agents for small business
+ AI employee cost
+ No-code AI agent builders
+ n8n alternatives
+ Personal AI agents
+ Hermes alternatives
+ Resources
+ About
+ Docs
+ GitHub
+ Pricing
+ White label
+ Support
+ Templates
+ Compare
+ Blog
+ Find an expert
+ Become an expert
+ What&#x27;s new
+ Brand kit
+ Community
+ Affiliate Program
+ Partner badge
+ Legal
+ Terms of Service
+ Refund Policy
+ Acceptable Use
+ Creator Terms
+ White Label Terms
+ Privacy Policy
+ Cookie Policy
+ DPA
+ Cookie settings
+ © 2026 Rerun by Reunit SA. All rights reserved.
+ English
+ Français
+ Español
+ Português
+ Deutsch
+ Türkçe
+ العربية
+ 简体中文
+ 繁體中文 (台灣)
+ עברית
+ 한국어
+ Română
+ Українська
+ Nederlands
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://rerun.build/pricing#plan","name":"Rerun","description":"One Rerun plan from $29 a month: unlimited agents, unlimited seats, your own private machine, every app and unlimited runs. Free 5-day trial.","url":"https://rerun.build/pricing","image":"https://app.rerun.build/og/brand/pricing","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","priceCurrency":"USD","url":"https://rerun.build/pricing","availability":"https://schema.org/InStock","priceSpecification":{"@type":"UnitPriceSpecification","price":"29.00","priceCurrency":"USD","billingDuration":1,"billingIncrement":1,"unitCode":"MON","referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"MON"}}},"publisher":{"@type":"Organization","@id":"https://rerun.build#organization","name":"Rerun","legalName":"Reunit SA","alternateName":["Rerun AI","rerun.build"],"url":"https://rerun.build","logo":{"@type":"ImageObject","url":"https://rerun.build/logo.png","width":512,"height":512},"sameAs":["https://x.com/rerun_build","https://www.linkedin.com/company/rerunai","https://discord.gg/cJUUgdTg5p","https://www.producthunt.com/products/rerun-2"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://rerun.build"},{"@type":"ListItem","position":2,"name":"Pricing","item":"https://rerun.build/pricing"}]},{"@type":"FAQPage","@id":"https://rerun.build/pricing#faq","mainEntity":[{"@type":"Question","name":"Do I pay credits to use Rerun?","acceptedAnswer":{"@type":"Answer","text":"No. The plan covers Rerun itself: your Coworkers, their apps, memory, skills, routines and every run. Credits only pay for the Rerun models and paid data. A Coworker on your own Claude or ChatGPT plan or API key spends none."}},{"@type":"Question","name":"What happens when I run out of credits?","acceptedAnswer":{"@type":"Answer","text":"Coworkers on your own AI keep working. The ones on the Rerun models, and paid data, wait until the next month's 500 credits or a pack of 1,000 for $10, which never expires."}},{"@type":"Question","name":"Do credits roll over?","acceptedAnswer":{"@type":"Answer","text":"The monthly credits of Pro reset each month, so what is left does not carry over. Credits from a pack never expire, and neither do the trial credits: what is left of them carries over when Pro starts."}},{"@type":"Question","name":"Do I pay per Coworker or per seat?","acceptedAnswer":{"@type":"Answer","text":"No. Pro has unlimited Coworkers and unlimited seats. Only the trial runs a limited number of Coworkers at once."}},{"@type":"Question","name":"Is there a free trial?","acceptedAnswer":{"@type":"Answer","text":"Yes, 5 days with 3 Coworkers running at once and 350 credits. A card starts the trial and $0 is charged today. Cancel before day 5 and you pay nothing."}},{"@type":"Question","name":"Are LinkedIn and WhatsApp included?","acceptedAnswer":{"@type":"Answer","text":"They are paid apps: LinkedIn Pro at $9 a month per account and WhatsApp Pro at $9 a month per number, on the same invoice as your plan. Every other app of the library is included."}},{"@type":"Question","name":"Are templates included?","acceptedAnswer":{"@type":"Answer","text":"The templates of the library are included, except those whose creator set a price: those are billed apart from your plan, and their page says so."}},{"@type":"Question","name":"Do you charge per task or per run?","acceptedAnswer":{"@type":"Answer","text":"No. Your Coworkers can run every hour of every day for the same price. Runs are never counted."}},{"@type":"Question","name":"Can I cancel anytime?","acceptedAnswer":{"@type":"Answer","text":"Yes, from Billing. Your Coworkers keep running until the end of the period you paid for, then the workspace is saved for 90 days in case you come back."}},{"@type":"Question","name":"Are taxes included in the price?","acceptedAnswer":{"@type":"Answer","text":"Prices are shown excluding tax. VAT or sales tax, when it applies to your country, is added at checkout. Add your VAT number or tax ID in Billing for your invoices."}}]}]}

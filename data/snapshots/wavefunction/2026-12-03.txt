@@ -1,0 +1,229 @@
+#SNAPSHOT {"url":"https://www.wavefunction.si","finalUrl":"https://www.wavefunction.si/","fetchedAt":"2026-12-03T03:35:32.075Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"91818293ebf2311bcb420c287316d3d121c334804c609f6fc19702f7a0b8e5c4"}
+Wavefunction | Open-source coding agent for macOS and Linux 
+ Wavefunction
+ Why Wavefunction
+ How it works
+ Models
+ Privacy
+ Docs
+ Blog
+ Star
+ Download
+ Fast, minimal and private. 
+ Open-source agent built for parallel work. 
+ A desktop coding agent for macOS and Linux. Open‑source down to the prompt. 
+ Support for local models and ZDR. Zero telemetry. 
+ Download for macOS
+ Star on GitHub
+ Free and MIT licensed. Use local models, your own API keys or a ChatGPT sign-in.
+ Replay
+ Why Wavefunction
+ 0 1
+ Agent apps keep growing
+ Coding agents are turning into super apps, adding more with every release. Wavefunction goes the other way: less is more, simpler is better, and building comes first.
+ 0 2
+ Free to choose
+ Pick any model and switch whenever you like. Run models locally or require zero data retention. You’re never tied to one provider’s plans or limits.
+ 0 3
+ Open source, on the desktop
+ Most open-source agents shine in the terminal. Wavefunction is built to be a great desktop app: minimal, considered and fast, and open source down to the prompt.
+ Optimized for parallel workflows
+ Keep the conversation going. Give it a task, then another, and another. Wavefunction splits the work across subagents, steers them as your plans change, and brings their work together.
+ New project
+ Projects
+ Acme
+ Billing dashboard
+ Billing API
+ Dashboard UI
+ Integration tests
+ Usage chart
+ Update the docs
+ Settings
+ Billing dashboard
+ Build a billing dashboard.
+ Starting three subagents for the API, interface, and tests, each in its own worktree.
+ Also add a usage chart.
+ On it. A fourth subagent takes the chart; the rest keep moving.
+ Use Stripe for the invoices.
+ Passed to Billing API. It’s adjusting without starting over.
+ All four tasks are ready to review.
+ Ask anything, anytime 
+ Replay
+ The conversation keeps flowing
+ Send the next task while the last one runs. Each new piece of work that can run on its own gets a subagent, and nothing waits its turn.
+ Parallel without collisions
+ Every chat starts on its own branch, and subagents that could touch the same files each get a worktree. Wavefunction reviews their changes and brings them together.
+ Steer while it works
+ Change your mind mid-task. Your message reaches the subagent already on it, so it adjusts without starting over.
+ Fork or rewind
+ Start a new chat from any message, or put the code and the conversation back to how they were.
+ Less is more
+ One agent. A conversation. More room to focus on your code.
+ Other apps : an interface crowded with tabs, sidebars, editor panels, and a terminal.
+ Wavefunction : a simple project sidebar with room for the conversation and composer.
+ Fewer sidebars. Fewer tabs.
+ Simple, clean, minimal interface. The conversation stays at the center.
+ Your browser, always
+ No built-in browser. Links open in your default browser, with the setup you already use.
+ Just a coding agent
+ No dots, bots, built-in apps of all kinds, or a million extra features. Just the tools to get things done.
+ Computer use in a container
+ Your own computer stays under your control. When the agent needs a desktop, it uses its own, in a local Docker container.
+ Computer use that leaves your computer alone
+ Other agents take over your mouse, keyboard and screen to get things done. Wavefunction gets a desktop of its own, so you keep working while it clicks. Watch it, or take control at any time.
+ Isolated desktop
+ 10:42
+ billing.example.com/invoices
+ Mar 2026
+ $1,240
+ Feb 2026
+ $1,180
+ Jan 2026
+ $1,215
+ Download report
+ Report-March.pdf
+ Downloads
+ Looking at the screen
+ Take control
+ Your computer stays yours
+ It never moves your pointer, types on your keyboard or records your screen. Its desktop is a local Docker container with its own browser and files, and a file reaches your computer only when the agent hands it over, to a folder you allowed.
+ Secure sign-ins
+ When a site needs your login, you sign in privately. The agent pauses and never sees what you type, and the chat stays signed in for next time.
+ Files in and out
+ Downloads come to your computer in the folder you choose, and files you add are ready to upload.
+ Needs Docker Desktop, or Docker Engine on Linux, and a model that can read images.
+ Scheduled tasks that remember the last run
+ Ask a chat to do something every few minutes, every morning or once next week. Wavefunction turns it into a routine: a chat of its own that gets the same instruction on schedule.
+ Review merged pull requests
+ On weekdays at 09:00
+Running
+ Check for flaky tests
+ Every 2 hours
+ Update dependencies
+ On the 1st of each month at 10:00
+ Tidy up stale branches
+ At weekends at 08:00
+ Set up in plain words
+ Say “every weekday at 9, review yesterday’s merged pull requests.” The routine gets the model and access of the chat you asked, and you can change its instruction or schedule in its settings.
+ Picks up where it left off
+ Every run lands in the same chat, so it knows what it found last time.
+ Reports where you want
+ Send each finished run to another chat, which picks it up from there.
+ Bring your own model
+ Sign in with ChatGPT, use your own API keys, or run models on your own computer. Pick a model for each chat and switch whenever you like.
+ ChatGPT
+ Sign in with Plus or Pro
+ Anthropic
+ API key
+ Google Gemini
+ API key
+ OpenAI
+ API key
+ OpenRouter
+ API key
+ Vercel AI Gateway
+ API key
+ Ollama
+ On your computer or your server
+ OpenAI-compatible
+ LM Studio and other servers
+ Secure and private
+ Zero telemetry: Wavefunction sends no usage data, analytics or crash reports. Use local models or require zero data retention from your provider.
+ Local models
+ Your provider
+ ZDR 
+ Zero telemetry
+ Open source, down to the prompt
+ Interested in contributing? We welcome new contributors.
+ Star on GitHub
+ stoyan-stoyanov
+ /
+ wavefunction
+ Code
+ Issues
+ Pull requests
+ main ▾
+ <>
+ Code ▾
+ wavefunction
+ .agents
+ backend
+ frontend
+ skills
+ src-tauri
+ AGENTS.md
+ LICENSE
+ README.md
+ About
+ MIT license
+ Readme
+ Track every token and every dollar
+ Track token usage, cache usage, and provider-reported costs in one place. See what you use, what you spend, and how it changes over time.
+ Connectors and skills
+ MCP connectors
+ 70+ ready-made connectors, plus any MCP server you add.
+ acme-dashboard/
+ AGENTS.md
+ .agents/skills/
+ release/SKILL.md
+ migrations/SKILL.md
+ src/
+ package.json
+ Skills and instructions
+ It follows your AGENTS.md and loads SKILL.md skills from .agents, .codex and .opencode folders.
+ Make it look the way you like
+ Designs restyle the whole app. Pick a built-in one, like Nostalgia or Retro, or ask the agent to make one for you.
+ Contribute and support
+ Wavefunction is built in the open. Run it from source in a few minutes, with no account or model needed.
+ Star on GitHub
+ Contributing guide
+ $
+ git clone https://github.com/stoyan-stoyanov/wavefunction
+ $
+ cd wavefunction
+ $
+ npm run setup
+ # packages and the Python environment
+ $
+ npm run dev:fixture
+ # the app in your browser, no account needed
+ Fix or build something
+ Browse the issues on GitHub, and read the contributing guide for how to send a change.
+ Issues
+ Contributing guide
+ Test it on your setup
+ Run it on your Linux distribution or macOS version, or with your local models in Ollama or LM Studio, and tell us what breaks.
+ Report a bug
+ Star it on GitHub
+ Stars help other developers find Wavefunction.
+ Star on GitHub
+ Spread the word
+ Tell a friend, or share it where developers talk about coding agents.
+ Share on X
+ Frequently asked questions
+ Is Wavefunction free? Yes. Wavefunction is free and open source under the MIT license. You bring your own models or provider account; any model usage charges come from your provider.
+ Which models can I use? Sign in with ChatGPT, use an API key from OpenAI, Anthropic, Google Gemini, OpenRouter or Vercel AI Gateway, or run models locally through Ollama, LM Studio or another OpenAI-compatible server. Choose the model that fits each conversation.
+ Is it truly private? Yes. Wavefunction collects nothing: no telemetry, no usage data, no analytics and no crash reports. Your conversations and settings stay on your computer. What leaves it goes only to the models, connectors and websites you use, and to GitHub to check for updates. Use a local model through Ollama or LM Studio to keep inference on your computer too, or a provider with zero data retention.
+ How does parallel work happen? Describe what you want in one conversation. Wavefunction can split work across subagents, take follow-up instructions while they run, and bring their work back together. You can keep talking as the work moves forward.
+ Can I use my existing tools and instructions? Yes. Connect your tools through the built-in connector catalogue or add an MCP server. Wavefunction also reads your AGENTS.md instructions and loads SKILL.md skills, so it can work with the setup you already use.
+ Which platforms are supported? Wavefunction runs on macOS and Linux. On a Mac with Apple Silicon, download the app, connect a model, and start a conversation. On x86-64 Linux, install the AppImage or the .deb from the latest release, or build it from source on other architectures; Linux support is experimental.
+ Try Wavefunction today
+ Free and open source for macOS and Linux.
+ Download for macOS
+ Star on GitHub
+ Wavefunction
+ Docs
+ Blog
+ GitHub
+ MIT License
+ Security
+ Your download has started
+ Open the Wavefunction DMG in your Downloads.
+ Drag Wavefunction to Applications.
+ Open it and connect a model.
+ Stars help other developers find Wavefunction.
+ Star on GitHub
+ Close
+
+#JSONLD (structured data published on the page, verbatim)
+[{"@context":"https://schema.org","@type":"WebSite","name":"Wavefunction","url":"https://www.wavefunction.si"},{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Wavefunction","description":"A minimal, open-source coding agent for macOS and Linux. Keep chatting while it works on several tasks at once, with any model, including local ones.","url":"https://www.wavefunction.si","downloadUrl":"https://www.wavefunction.si/download","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Linux","license":"https://github.com/stoyan-stoyanov/wavefunction/blob/main/LICENSE","sameAs":"https://github.com/stoyan-stoyanov/wavefunction","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}]

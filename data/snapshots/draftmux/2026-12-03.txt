@@ -1,0 +1,400 @@
+#SNAPSHOT {"url":"https://github.com/raine/draftmux","finalUrl":"https://github.com/raine/draftmux","fetchedAt":"2026-12-03T03:35:47.021Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"7a6c1484150a0dba7b12552a67252d839914f5293864b86c93bc9813f56dcbc2"}
+GitHub - raine/draftmux: Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Team
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ raine
+ draftmux
+ Repository navigation
+ Code
+ Issues
+ 6
+  ( 6 )
+ Discussions
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ draftmux
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 11
+  ( 11
+)
+ Star 172
+  ( 172
+)
+ You must be signed in to star a repository
+ About
+ Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview
+ draftmux.raine.dev
+ Resources
+ Readme
+ MIT license
+ Activity
+ Stars
+ 172 stars
+ Watchers
+ 0 watching
+ Forks
+ 11 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 421 Commits
+ 421 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .github/
+ workflows
+ .github/
+ workflows
+ crates
+ crates
+ hooks
+ hooks
+ linux
+ linux
+ macos
+ macos
+ pi-extension
+ pi-extension
+ scripts
+ scripts
+ skills/
+ draftmux
+ skills/
+ draftmux
+ tools
+ tools
+ website
+ website
+ windows
+ windows
+ .gitignore
+ .gitignore
+ .workmux.yaml
+ .workmux.yaml
+ AGENTS.md
+ AGENTS.md
+ CHANGELOG.md
+ CHANGELOG.md
+ Cargo.lock
+ Cargo.lock
+ Cargo.toml
+ Cargo.toml
+ LICENSE
+ LICENSE
+ README.md
+ README.md
+ checkle.toml
+ checkle.toml
+ install.ps1
+ install.ps1
+ install.sh
+ install.sh
+ justfile
+ justfile
+ rust-toolchain.toml
+ rust-toolchain.toml
+ View all files
+ Repository files navigation
+ README
+ MIT license
+ More items
+ Draftmux
+ Polish the text your coding agent writes before it goes out.
+ Your agent knows the context, so it should be the one writing the PR description,
+the issue or the Slack update. But refining that message inside an agent
+harness sucks.
+ Draftmux is an editor built for iterating on a message with an agent. Hand the
+message off from Claude Code or pi, and it opens next to a live preview of how
+it will look on GitHub, in Slack or wherever it's going. Edit it by hand,
+rewrite a selection with one click, or ask an agent forked from your session
+for changes in chat. When it's ready, tell your original agent it's done,
+and it uses the text exactly as you left it.
+ draftmux-readme-4k.mp4
+ Features
+ Starts from your conversation. The first draft is written by a fork of
+your pi or Claude Code session, so it already knows what you've been working
+on.
+ An agent that edits with you. Ask for changes in chat, to the whole draft
+or only the passages you've selected. On pi, your skills come along.
+ A preview of the destination. See the draft as it will look on GitHub, in
+Slack, as rich text or as plain text while you write.
+ Alternatives for any passage. Select text for rewordings, a shorter or
+tighter version, or your own actions. They load in the background while you
+keep writing, for as many passages as you like.
+ Sentence completion. The agent finishes the sentence you've started,
+inline, or offers a few ways to go on.
+ Back to your agent in one line. Say "done, file the issue" and your agent
+uses the text exactly as you left it. Or copy it formatted for the target.
+ Works on files. Open a README or any Markdown file as a draft, polish it
+the same way and save it back.
+ Or start from scratch. ⌘N opens a blank draft with an agent of its own
+for a Slack update or an email that doesn't come from a coding session.
+ ⌘/ or the ? at the bottom of the sidebar opens Help, which lists the
+keyboard shortcuts.
+ Install
+ curl -fsSL https://raw.githubusercontent.com/raine/draftmux/main/install.sh |
+ sh 
+ This installs the latest release and links the draftmux command in
+ ~/.local/bin ; make sure that directory is on your PATH. On Linux, run it
+again to update. On Windows, use PowerShell instead:
+ irm https: //
+ raw.githubusercontent.com
+ /
+raine /
+draftmux /
+main /
+install.ps1 |
+ iex 
+ macOS
+ Requires an Apple silicon Mac with macOS 11 or later. The script installs
+ Draftmux.app in /Applications . With Homebrew, instead:
+ brew install --cask raine/draftmux/draftmux 
+ Draftmux keeps itself up to date either way.
+ To install from the disk image instead, download the .dmg from the
+ latest release
+ and drag
+Draftmux into Applications. The disk image doesn't install the draftmux 
+command that the Pi and Claude Code skills run: open Draftmux from
+Applications and choose Draftmux › Install Command Line Tool… , which the
+first launch also offers. It links the command into /usr/local/bin , which
+is on the PATH by default, and asks for an administrator password when that
+folder isn't writable.
+ Linux
+ Runs on x86_64 and arm64 with glibc 2.35 or later, such as Ubuntu 22.04 or
+Debian 12 and newer. The script installs the app in ~/.local/lib/draftmux ,
+and Draftmux keeps itself up to date there.
+ Windows
+ Runs on x64 Windows 10 version 1803 or later. The script installs the app in
+ %LOCALAPPDATA%\Programs\Draftmux , adds draftmux to your PATH and creates a
+Start Menu shortcut. Draftmux tells you when a new version is out; run the
+script again to update.
+ Run the script in your own PowerShell window, not an agent's shell: an install
+from a packaged app such as Claude's desktop app isn't visible outside it.
+Then restart your terminal and any apps you run agents in, so they find
+ draftmux .
+ Claude Code drafts need Claude Code's native installer, not the npm package.
+API keys are read from the environment Draftmux starts in, not your PowerShell
+profile.
+ Agents
+ Drafts are written by pi
+ or Claude Code
+2.1.293 or later.
+ Editing, previews, copying and Markdown formatting of GitHub and rich-text
+drafts work without either.
+ Quick start
+ Install the agent skill for Claude Code and pi:
+ draftmux skill install 
+ In an agent session, hand the message off: /draftmux PR description in
+Claude Code, or /skill:draftmux PR description in pi.
+ Polish the draft in Draftmux.
+ Back in the same session, say what to do with it, for example
+ done, open the PR . From another session, run /draftmux done, open the PR .
+ Choosing the agent
+ A draft runs on the agent of the session it came from: pi sessions continue on
+pi and Claude Code sessions on Claude Code. To draft Claude Code sessions on pi
+instead, converted from the transcript, set Backend to pi in Settings, globally
+or for one directory. For a single draft, ask the skill
+( /draftmux PR description, on pi ) or pass --backend pi or
+ --backend claude to draftmux open . A draft stays on the agent it was
+created with.
+ How it works with pi
+ Each draft gets its own pi session, forked from your pi session or converted
+from a Claude Code transcript. Your original session is untouched.
+ Draftmux drives pi through its RPC mode ( pi --mode rpc ), one process per
+draft, with your own config ( ~/.pi/agent or another profile), so your
+logins, models and skills apply.
+ A bundled extension, passed with -e , limits edits to the draft file and
+tells the agent the target. Nothing is installed into your pi.
+ Selection actions run in a throwaway fork of the draft's session with tools
+blocked.
+ The original agent reads the finished draft with draftmux show .
+ How it works with Claude Code
+ The draft continues your conversation in its own Claude Code session. Your
+original session is untouched.
+ Claude Code may read files but edit only the draft. It runs without your
+Claude Code hooks, MCP servers or other settings, except the env and
+ apiKeyHelper in your user settings.json , so a gateway or API key you log
+in with keeps working. It keeps the CLAUDE.md files and .claude/rules 
+your session loaded, read fresh each time the draft's agent starts.
+ CLAUDE.local.md isn't loaded.
+ New drafts use the session's model unless Settings sets a Claude Code
+drafting model such as sonnet . The model chip changes a draft's model, and
+the draft keeps the choice.
+ Selection actions run in a throwaway copy of the conversation with no tools.
+They use the draft's model unless Settings sets a Claude Code selection
+model.
+ If Draftmux can't run Claude Code, open reports an error instead of
+switching to pi.
+ Configuration
+ Settings opens with ⌘, and saves plain JSON to ~/.config/draftmux , which you
+can also edit by hand. Changes apply without a restart. To add your own
+selection actions:
+ "selection_actions"
+: [
+ { "name"
+: "
+More formal "
+, "prompt"
+: "
+Rewrite in a more formal tone. "
+ }
+] 
+ A draft can start with YAML frontmatter for fields kept apart from the body,
+such as title for PRs and issues or subject , to and cc for emails.
+ Troubleshooting
+ Errors and crash reports go to draftmux.log in
+ ~/Library/Application Support/Draftmux on macOS, ~/.local/share/Draftmux 
+on Linux and ~\.local\share\Draftmux on Windows. Once the log passes 1 MB,
+the app moves it to draftmux.log.1 on its next start.
+ draftmux commands start the app and reach it through a local socket, so
+they need to run outside an agent's shell sandbox. If a command reports that
+it can't connect to draftmux.sock , quit Draftmux and run the command again
+from a shell without a sandbox.
+ Development
+ Needs the Rust toolchain in rust-toolchain.toml , plus full Xcode on macOS.
+ cargo run -- app 
+ This uses your real drafts. On macOS, just dev-app builds and opens a separate
+ Draftmux Dev.app with its own data directory.
+ License
+ MIT. See LICENSE
+.
+ About
+ Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview
+ draftmux.raine.dev
+ Resources
+ Readme
+ MIT license
+ Activity
+ Stars
+ 172 stars
+ Watchers
+ 0 watching
+ Forks
+ 11 
+ forks
+ Report repository
+ Releases
+ Packages
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

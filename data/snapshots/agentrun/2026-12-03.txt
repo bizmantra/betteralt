@@ -1,0 +1,812 @@
+#SNAPSHOT {"url":"https://agentrun.ai/","finalUrl":"https://agentrun.ai/","fetchedAt":"2026-12-03T03:35:39.777Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"838a025e6d9a21cb03853f002c02952eb8869e5ee85304eaab395467d77bb143"}
+AgentRun: Deploy and run your AI agents | agent.run() 
+ Skip to content
+ Platform 
+ Any Harness
+ Any Model
+ Any Compute
+ Self-improving layer
+ Durability & compute
+ Control plane
+ GitHub
+ Docs
+ Agents
+ Blog
+ Changelog
+ Sign in
+ Get started
+ AGENT.RUN() / GET STARTED
+ ×
+ Set up AgentRun
+with your agent.
+ Follow the AgentRun quickstart with your coding agent. Open the prompt in an app, or copy it into your terminal agent.
+ Copy instructions
+ Download Markdown
+ # Set up AgentRun
+Read https://raw.githubusercontent.com/Parcha-ai/agentrun/main/docs/SKILL.md and follow it to set up AgentRun for me. Ask me where AgentRun should run before you install or deploy anything.
+ OSS setup skill
+ Read the source
+ The open-source platform
+ for all your agents.
+ Deploy your Claude, Codex, Pi, OpenCode and Cursor agents to production in minutes.
+ Pick the best harness, model and compute for every task. AgentRun manages, scales and optimizes your agents.
+ Get started
+ Explore AgentRun Cloud →
+ › agent run
+ 5 
+ Acme team
+ Mission Control
+ API playground
+ Agents
+ Skills
+ Agent Dojo
+ Runs
+ Swarms
+ Loops
+ Marketplace
+ Settings
+ Mission Control
+ Agents
+ 24 
+ Running
+ 3 
+ Needs attention
+ 5 
+ Total spend
+ $2,486 
+ Activity & usage
+ 7 days
+ 30 days
+ Run activity
+ Run history 
+ 42,000 runs started
+ Daily runs, stacked by agent.
+ Top agents
+ Invoice reviewer 17,000
+ Support triage 14,000
+ Supplier research 11,000
+ Completed 41,992 
+ Needs attention 5 
+ In progress 3 
+ Token usage
+ 43,700,000 tokens reported
+ Daily usage, stacked by model.
+ Tokens by model
+ Claude Sonnet 22,100,000
+ GPT 12,600,000
+ Gemini 9,000,000
+ Compute hours
+ hours
+ 1,842 compute hours
+ Daily usage, stacked by provider.
+ Hours by provider
+ Daytona 864
+ Modal 612
+ E2B 366
+ Running
+ 3
+ Review supplier invoices Invoice reviewer 
+ Running
+ Nov 5 
+ Triage customer requests Support triage 
+ Running
+ Nov 5 
+ Research a new supplier Supplier research 
+ Running
+ Nov 5 
+ Needs attention
+ 5
+ Approve a supplier invoice Invoice reviewer 
+ Needs approval
+ Nov 5 
+ Review a customer request Support triage 
+ Needs input
+ Nov 5 
+ 3 more runs need attention
+ Recent results
+ Run history 
+ Review the latest supplier documents Supplier research 
+ Completed
+ Nov 4 
+ Backed by
+ Y
+ Y Combinator
+ See AgentRun in action.
+ THE PLATFORM IN 30 SECONDS
+ Watch the AgentRun platform film.
+ 01
+ ANY HARNESS
+ Pick the best harness for the job.
+ Build with Claude Code, Codex, Pi or OpenCode. Start runs from your app, on a schedule or when an event arrives. AgentRun keeps the results, files and history in one place.
+ { }
+ Keep your agent’s files.
+ Version your instructions, skills and workflows alongside your code.
+ ↗
+ Choose your providers.
+ Use your own model keys, tools and servers. Change them as your needs change.
+ </>
+ Run it yourself.
+ The platform is open source under Apache-2.0. Your deployment stays yours.
+ Connect Claude Code or Codex →
+ Pi
+ Claude Code
+ Codex
+ OpenCode
+ Create and run an agent
+ TypeScript
+ Python
+ research.ts
+ Copy full example
+ const agent = await client.agents.create({
+ definition: {
+ name: "Research assistant",
+ instructions: "Research requests. Cite sources.",
+ harness: "pi",
+ learning: true,
+ tools: ["web_search", "web_fetch"],
+ },
+});
+await client.runs.start(agent.agent_id, {
+ input: { content: "Research acme.com" },
+ max_cost_usd: 1,
+}); 
+ Install with npm i @parcha/agentrun-client .
+ Install with pip install parcha-agentrun .
+ Set AGENTRUN_BASE_URL and AGENTRUN_API_KEY for your deployment.
+ The same client manages every run.
+ 02
+ ANY MODEL
+ Get more intelligence
+ for every dollar.
+ Match model capability to the task. Use a smaller model for routine work and a more capable one when it counts. Choose through your provider or OpenRouter, using your own keys.
+ Choose your models →
+ Your agent Your keys
+ Claude
+ GPT
+ Gemini
+ Particle-1
+ Direct providers
+ OpenRouter
+ Compatible gateways
+ Model availability follows your harness and provider. 
+ 03
+ ANY COMPUTE
+ The right sandbox
+ for every agent.
+ Pick a sandbox for your agent’s code, files and tools. Switch providers with one update, keeping your agent’s instructions and workflows.
+ Change your agent’s compute
+ TypeScript SDK
+ change-compute.ts
+ await client.agents.update(agent.agent_id, {
+ definition: {
+ ...definition,
+ computer: {
+ kind: "sandbox",
+ provider: "docker",
+ },
+ },
+}, { "If-Match": etag }); 
+ Copy full example
+ Connect your compute
+ Set up your compute →
+ Daytona
+ Render
+ Agent37
+ Modal
+ Orgo
+ Groundbox
+ Docker
+ E2B
+ Morph
+ Cloudflare
+ Fly Machines
+ Phone harness
+ Browserbase
+ Kernel
+ Local Chrome
+ boxd
+ 04
+ LEARNING
+ Use fewer tokens with every run.
+ AgentRun turns repeated steps into saved skills and tested workflows. Later runs reuse those steps instead of spending tokens planning the same work again.
+ Turn repeated work into a workflow.
+ Tested steps. Less repeated reasoning.
+ Saved workflow. Ready for the next run.
+ AgentRun workflow UI
+ SEC training · Oct 2026
+ Find the repeated steps.
+ The agent reviews its work and proposes steps it can save.
+ Check them first.
+ Proposed skills and workflows are checked before the agent reuses them.
+ Do less work next time.
+ Later runs reuse accepted steps instead of planning them again.
+ Learning stays with the agent that learned it.
+ Explore self-improvement →
+ Learning documentation →
+ 05
+ SAVED PROGRESS
+ Continue after
+ an interruption.
+ Keep the conversation, files and completed tool results when a run is interrupted. Restart with that saved history instead of sending the task and context all over again.
+ Keep the conversation
+ Your agent can continue with the instructions and context it already had.
+ Keep the work
+ Files and completed tool results stay with the run.
+ Continue the run
+ After a restart, AgentRun reopens the saved state so work can continue.
+ Continue a stopped run
+ TypeScript client
+ import { AgentRun } from "@parcha/agentrun-client";
+const client = new AgentRun();
+// A stopped run keeps its conversation and files.
+await client.runs.message("your-run-id", {
+ content: "Continue with the saved context.",
+});
+const run = await client.runs.wait("your-run-id");
+console.log(run.status, run.result); 
+ New turn. Same conversation and files.
+ Copy code
+ Continue from saved history.
+ What recovery preserves 
+ Crash recovery resumes an unfinished turn from recorded state. The example above shows a deliberate stop: a follow-up starts a new turn with the saved conversation and files. Cancelled runs cannot continue.
+ The data directory must survive the restart. Recovery reuses recorded results for the same tool call. A newly requested tool call has a new key and may repeat an external action. Use idempotency keys or reconciliation for external actions.
+ Explore durable agents →
+ Sandbox setup →
+ Recovery docs →
+ 06
+ RUN HISTORY
+ See what every
+ agent did.
+ See what each agent tried, what its tools returned and where it got stuck. Open a run to review the work, track time and cost, and find the step that needs attention.
+ THE RUN, STEP BY STEP
+ Follow the work.
+ Step by step.
+ See model requests and tool calls in one timeline. Find the slow or failed step and open its details.
+ DEV TOOLS / CALL TIMELINE EXAMPLE RUN
+ TOKENS, CACHE & COST
+ See what each
+ request cost.
+ Check token use and recorded cost for each model request. See how much input was reused from the cache and how much output the model generated.
+ REQUEST DETAILS / TOKEN BREAKDOWN EXAMPLE RUN
+ TOOL INPUTS & OUTPUTS
+ Find what
+ went wrong.
+ Open a failed tool call to see what the agent sent, what came back and how long it took. Secrets are removed from the preview.
+ CALL DETAILS / RESULT PREVIEW EXAMPLE RUN
+ Explore the control plane →
+ AGENTRUN CLOUD
+ One place for
+ your team’s agents.
+ Give your team a shared place to run agents. Manage access, keep costs in view, and follow the work from start to finish.
+ Explore AgentRun Cloud →
+ Shared agents
+ Bring your team’s agents into one workspace. Let others use the agents you build.
+ Access & permissions
+ Choose who can use each agent and access its data. Keep control as your team grows.
+ Budgets & usage
+ Set limits for runs and track spending across your agents. See where the tokens go.
+ Run history & files
+ Inspect each run’s steps, tool calls and results. Open the files behind the work.
+ Versioned agents
+ Keep a history of your agent’s instructions and configuration. Know which version ran.
+ Reusable workflows
+ Keep proven skills and workflows with your agents, so later runs repeat less work.
+ TEMPLATES
+ Start from a template.
+ Find your next agent in the marketplace. Start with a ready-made template, then make it your own.
+ Browse templates →
+ Engineering
+ Code review
+ Reviews a pull request against your CODEREVIEW.md with eight independent reviewers. Every finding quotes its line.
+ Explore template ↗
+ Sales
+ Inbound lead researcher
+ Researches each new lead, scores it against your ideal customer profile and posts the brief to your CRM or Slack.
+ Explore template ↗
+ Compliance
+ KYB due diligence
+ Checks who owns and runs a company, screens it against the sanctions lists and gives a cited verdict.
+ Explore template ↗
+ Marketing
+ Market monitor
+ Every Monday, a short digest of what changed at the companies you watch, each item dated and linked.
+ Explore template ↗
+ Engineering
+ Release notes
+ Turns the pull requests merged since your last release into draft release notes for a person to edit.
+ Explore template ↗
+ Sales
+ Competitive battlecard
+ A sourced battlecard on one competitor that a seller can use in a deal.
+ Explore template ↗
+ Research
+ Company research brief
+ A sourced, dated brief on one company before a sales call, renewal or investment.
+ Explore template ↗
+ Finance
+ Deal flow digest
+ Every Monday, the funding rounds, acquisitions and exits in one sector, each linked to its source.
+ Explore template ↗
+ Sales
+ Deal hygiene
+ Once a week, posts the open HubSpot deals that went quiet, have no next step or are past their close date.
+ Explore template ↗
+ Engineering
+ Dependency health check
+ A dated health check on one package before you adopt it, from its registry, repository and advisories.
+ Explore template ↗
+ Finance
+ Earnings brief
+ What each ticker you watch reported since the last run, set against a named consensus.
+ Explore template ↗
+ Finance
+ Failed payments
+ Posts a Slack alert for each failed Stripe payment with who, how much, why and the next step.
+ Explore template ↗
+ Research
+ Hiring signals
+ Every Monday, the new roles and leadership moves at the companies you track, and what they suggest.
+ Explore template ↗
+ Engineering
+ Issue triage
+ Labels each new GitHub issue, links likely duplicates and asks the author for what&#x27;s missing.
+ Explore template ↗
+ Engineering
+ Linear sprint check
+ Twice a week, posts which issues in your Linear cycle are slipping and what was added since it started.
+ Explore template ↗
+ Engineering
+ Linear triage
+ Labels each new Linear issue, links likely duplicates and asks for what&#x27;s missing.
+ Explore template ↗
+ Research
+ Literature review
+ A cited review of the open research on one question. It opens every paper it cites and checks for retractions.
+ Explore template ↗
+ Research
+ Market sizing and map
+ Sizes a market top-down and bottom-up, with every number sourced or marked as an assumption.
+ Explore template ↗
+ Sales
+ Meeting prep brief
+ A one-page brief on the person you&#x27;re meeting and their organization, from public sources.
+ Explore template ↗
+ Engineering
+ Open-source project tracker
+ A weekly health check of the open-source projects you depend on or compete with.
+ Explore template ↗
+ Sales
+ Pipeline goal
+ Posts in Slack the first time your open HubSpot pipeline passes the goal you set.
+ Explore template ↗
+ Engineering
+ Release shipped
+ Posts a short note to Slack when you publish a GitHub release, and thanks the people who built it.
+ Explore template ↗
+ Finance
+ Revenue goal
+ Posts in Slack the first time this period&#x27;s Stripe revenue passes your goal.
+ Explore template ↗
+ Marketing
+ Search visibility tracker
+ Every Monday, where your domain ranks for the queries you track and what moved since last week.
+ Explore template ↗
+ Engineering
+ Stale PR digest
+ Once a week, posts the pull requests in one repository that have waited too long, and on whom.
+ Explore template ↗
+ Sales
+ Open tender finder
+ Every Monday, the open public tenders that match what you sell, each checked on the buyer&#x27;s own notice.
+ Explore template ↗
+ Marketing
+ User voice monitor
+ Every Monday, the themes users raise about your product in reviews and forums, with linked quotes.
+ Explore template ↗
+ Engineering
+ Vendor outage watch
+ A weekly brief on the outages at the vendors you depend on, read from their own status pages.
+ Explore template ↗
+ Security
+ Stack vulnerability digest
+ Every morning, the new CVEs and security releases that hit the software you list, and what to do about each.
+ Explore template ↗
+ Marketing
+ Website change tracker
+ Watches the pages you name and reports the changes that matter, with the old and new text.
+ Explore template ↗
+ Personal
+ Morning brief
+ Each weekday morning, one plan for your day in Slack, built from your calendar, mail and channels.
+ Explore template ↗
+ Personal
+ Calendar brief
+ Your next few days of meetings in Slack each morning, with the clashes and what to prepare.
+ Explore template ↗
+ Operations
+ Team catch-up
+ A short Slack post on the decisions, unanswered requests and blockers in your team&#x27;s channels.
+ Explore template ↗
+ Sales
+ Follow-up drafter
+ Writes your next reply as a Gmail draft when an email lands in a label you pick.
+ Explore template ↗
+ Sales
+ Meeting follow-up
+ Saves a follow-up email draft for each outside meeting that ended today.
+ Explore template ↗
+ Operations
+ Support inbox digest
+ Once a week, posts the themes in your support mail to Slack, ranked by how many threads raised them.
+ Explore template ↗
+ Sales
+ Outreach opener
+ Researches a person and their company, then saves a short first email to them as a Gmail draft.
+ Explore template ↗
+ Engineering
+ Platform change log
+ A weekly list of breaking changes, deprecations and price changes in the platforms you build on.
+ Explore template ↗
+ Compliance
+ Terms change watch
+ Sends a clause-by-clause redline when a vendor changes its terms or privacy policy.
+ Explore template ↗
+ Compliance
+ Enforcement digest
+ A weekly digest of the fines and enforcement actions your regulators took against firms like yours.
+ Explore template ↗
+ Marketing
+ Brand mentions
+ A daily list of new public mentions of your company, and which ones need an answer.
+ Explore template ↗
+ Compliance
+ Regulatory tracker
+ A weekly brief on new and proposed rules in the area of law you track, with their key dates.
+ Explore template ↗
+ Compliance
+ Sanctions list update
+ A weekly update on sanctions list changes, checked against the names you hold.
+ Explore template ↗
+ Operations
+ Product recall watch
+ A weekly check of recalls and safety notices for the products and makers you care about.
+ Explore template ↗
+ Marketing
+ Competitor content tracker
+ Every Monday, what your competitors published that week and the topics nobody covered.
+ Explore template ↗
+ Marketing
+ Weekly content ideas
+ Every Monday, four or five content ideas, each tied to something that happened that week.
+ Explore template ↗
+ Personal
+ Job opening watch
+ Every weekday morning, the new job postings that match your role, location and must-haves.
+ Explore template ↗
+ Research
+ Research field weekly
+ Every Monday, the week&#x27;s notable papers, datasets and deadlines in one research field.
+ Explore template ↗
+ Operations
+ Supplier finder
+ Describe what you need to buy and get a ranked shortlist of manufacturers that make it.
+ Explore template ↗
+ Sales
+ Buyer evidence pack
+ Public proof for each objection a skeptical buyer may raise, every row dated and linked.
+ Explore template ↗
+ Research
+ Grant and open call finder
+ Finds the grants, fellowships and open calls you can still apply to, ranked by fit and deadline.
+ Explore template ↗
+ Marketing
+ SEO audit
+ Checks your site and up to five keywords, then hands back a ranked list of fixes.
+ Explore template ↗
+ Sales
+ Lead list builder
+ A list of companies that match your ideal customer, with up to two people at each.
+ Explore template ↗
+ Research
+ Market entry assessment
+ Whether to enter one new country or segment, with a go, conditional go or no-go call.
+ Explore template ↗
+ Finance
+ Investment memo first draft
+ A cited first-draft investment memo on one company, for you to edit before committee.
+ Explore template ↗
+ Research
+ Industry primer
+ A sourced primer on one industry in one region, enough to talk about it tomorrow.
+ Explore template ↗
+ Marketing
+ Industry events calendar
+ A dated calendar of the conferences and deadlines in your industry that are worth your time.
+ Explore template ↗
+ Marketing
+ Audience research
+ Who buys what you sell, what they struggle with and where to reach them, each point cited.
+ Explore template ↗
+ Compliance
+ Country risk check
+ A sourced risk profile of one country before you pay, onboard or operate there.
+ Explore template ↗
+ Research
+ Product teardown
+ A teardown of one product from its public pages, docs and reviews.
+ Explore template ↗
+ Marketing
+ Positioning review
+ How your positioning holds up against named competitors, with sharper options to try.
+ Explore template ↗
+ Personal
+ Inbox assistant
+ Sorts each new email, drafts your replies to the ones that need you, and leaves you a digest every evening.
+ Explore template ↗
+ Engineering
+ PR alert
+ Tells you about each new pull request on a public GitHub repo: who sent it, what it touches and what to watch.
+ Explore template ↗
+ Research
+ Web researcher (free to run)
+ Answers one question from the open web: a short answer, each finding with its link, and where sources disagree.
+ Explore template ↗
+ Engineering
+ Upgrade watch
+ Every Monday, says whether upgrading a project you depend on is safe for what you use from it, each break quoted from its release notes.
+ Explore template ↗
+ Marketing
+ Review pulse
+ Every Monday, G2, Capterra and Trustpilot reviews of you and up to three rivals, in themes with quotes. Uses monid, billed per call.
+ Explore template ↗
+ Research
+ Funding radar
+ Every Monday, the new funding rounds in your sectors: amount, who led, what the company does, with links. Uses monid, billed per round.
+ Explore template ↗
+ Finance
+ Insider moves
+ Every Monday, insider buys and sells on your watchlist, big buys flagged, each with its SEC filing. Not investment advice. Uses monid.
+ Explore template ↗
+ Engineering
+ CI failure explainer
+ On public repos, explains each failed GitHub Actions run on its pull request: the failing step, likely cause, file and line, flaky or not.
+ Explore template ↗
+ Engineering
+ PR first look
+ One comment on each new pull request: what it changes in three lines, risky spots by file and line, missing tests, questions for the author.
+ Explore template ↗
+ Engineering
+ GitHub morning brief
+ A weekday 8:00 brief on one GitHub repository: what merged, what waits on review and for how long, failing checks and new issues.
+ Explore template ↗
+ Sales
+ Meeting prep
+ Before a meeting with outside guests, a Slack brief: who they are, their company, your last email with them and the prep the invite asks.
+ Explore template ↗
+ Sales
+ Sheet row enricher
+ A new sheet row naming a company gets its blank cells filled (site, size, what it does, HQ), each with a source. Filled cells stay as is.
+ Explore template ↗
+ Personal
+ Meeting slot reply
+ When an email asks to meet, a Gmail draft offering three free slots from your calendar, inside working hours. Never sends, never books.
+ Explore template ↗
+ Sales
+ Trials ending
+ Every morning, Stripe trials ending soon go to Slack, with a Gmail draft to each customer for you to review. No trial is nudged twice.
+ Explore template ↗
+ Finance
+ Disputes and cancellations
+ Every morning, new Stripe disputes (most urgent first, evidence due date) and cancellations (tenure, MRR lost) in one Slack post.
+ Explore template ↗
+ Engineering
+ Page to JSON (free to run)
+ Give it a URL and a JSON Schema; it returns typed JSON from that page, each value with its source text, each missing one null with why.
+ Explore template ↗
+ Research
+ Field monitor (free to run)
+ A weekly report on what changed in one topic, each change dated and cited to the page that says it, with what it could not check.
+ Explore template ↗
+ Marketing
+ AI search visibility check (free to run)
+ Can AI search reach and name your site? Checks AI crawlers&#x27; access, your llms.txt and buyer searches, then lists what to fix first.
+ Explore template ↗
+ Engineering
+ Docs answerer (free to run)
+ Answers a question from one product&#x27;s own docs, each point linked to the page that says it, and says plainly what the docs don&#x27;t cover.
+ Explore template ↗
+ Marketing
+ Quick image
+ Makes one picture from a description with FLUX.1 on fal and saves it in the run&#x27;s files. fal is billed to you.
+ Explore template ↗
+ Marketing
+ Social card for a link
+ Reads a page and makes a 16:9 share card with its headline, on Ideogram 3 through fal. fal is billed to you.
+ Explore template ↗
+ Marketing
+ Narrated snippet
+ Turns a short text into a voiceover with ElevenLabs v3 through fal. fal is billed to you.
+ Explore template ↗
+ Marketing
+ Launch video
+ Turns a product or release page into a 30 or 45 second launch video with voiceover, music and captions. fal is billed to you.
+ Explore template ↗
+ Marketing
+ Brand kit from your homepage
+ A starter kit for your own brand: palette, fonts, voice, logo concepts, hero images and a promo clip. fal is billed to you.
+ Explore template ↗
+ Marketing
+ Localize a video
+ Dubs a narrated video into up to five languages in its own voice, with captions. Only for a voice you own. fal is billed to you.
+ Explore template ↗
+ Marketing
+ Release film
+ Turns a GitHub release into a 30 second film with voiceover, music, captions and a share card. fal is billed to you.
+ Explore template ↗
+ Marketing
+ Explainer video
+ Turns a doc into a 30 to 60 second talking-head explainer by a made-up presenter, with captions. fal is billed to you.
+ Explore template ↗
+ Marketing
+ News show
+ A 90 second daily news show on your beat: three new stories, a fictional AI anchor, captions. fal is billed to you.
+ Explore template ↗
+ Marketing
+ Music video
+ Cuts a music video to your song&#x27;s beat, with lyric captions, stills and clips. For songs you own or license. fal is billed to you.
+ Explore template ↗
+ Finance
+ Weekly revenue film
+ A 45-second film each week of last week&#x27;s Stripe revenue, net of refunds and fees, per currency, against the week before.
+ Explore template ↗
+ Marketing
+ Product photo shoot
+ Turns one photo of your product into lifestyle shots, the best three remade in four ad sizes. fal is billed to you.
+ Explore template ↗
+ Ready-made agents. Yours to adapt.
+ ←
+ →
+ WHY WE BUILT IT
+ Agents should get better at the work they repeat.
+ AgentRun came from three years of building agents in production. We kept seeing the same gap: capable models, expensive repetition and too little visibility when real work scaled.
+ 01 / THREE YEARS IN THE LOOP
+ We learned by running the work.
+ We moved from brittle demos to static workflows to agents that could handle the messy middle. The useful lessons came from keeping real jobs moving after the demo ended.
+ 02 / THE BILL IS FEEDBACK
+ Claude token bills made repetition impossible to ignore.
+ When the same planning happens again and again, a frontier model turns every repeat into a new line item. AgentRun captures proven steps, checks them and saves the model for the exceptions.
+ 03 / BUILT FOR REAL VOLUME
+ Enterprise scale changes the product.
+ Our customers run hundreds of thousands of jobs. That makes durable execution, budgets, recovery and an audit trail part of the product, not polish added later.
+ Read the field notes from the team behind AgentRun.
+ Read the thread on X ↗
+ Introducing Grep ↗
+ Claude in a box ↗
+ PLATFORM COMPARISON
+ Why AgentRun?
+ Choose your harness. Own your infrastructure. Turn repeated work into reusable skills and tested workflows.
+ Included
+ Not offered
+ Partial / different scope
+ Not documented
+ Scroll to compare platforms →
+ What you get
+ Open source AgentRun
+ Anthropic Claude Managed Agents
+ OpenAI Agents API
+ Google Cloud Gemini Enterprise Agent Platform
+ Open source & self-hostable Full platform, including the console
+ Apache 2.0
+ Managed service
+ Managed service
+ Managed service
+ One API across harnesses Choose how your agents run
+ Pi · Claude Code
+Codex · OpenCode
+ Claude only
+ Codex only
+ Custom integration
+ Learns skills & workflows From completed runs
+ Built-in, evaluated learning
+ Memory learning
+Preview
+ Not documented
+ Skill optimization
+Experimental
+ Durable execution Recover interrupted work
+ Built-in recovery
+ Durable sessions
+ Durable sessions
+ Opt-in resume
+ Run multiple agents Manage concurrent work
+ Shared API & console
+ Agent teams
+ Parallel subagents
+ Multi-agent workflows
+ Compares the named platforms.
+ Checked November 7, 2026 
+ 07
+ DEPLOYMENT
+ Open source.
+Or hosted for you.
+ Learning, recovery, and the console are all open source. Run AgentRun with your own API keys, or choose a hosted deployment.
+ Self-hosted
+ Run AgentRun on your machine or server. Bring your own model API keys and keep control of your agents and data.
+ Self-learning and reusable workflows
+ Run history and recovery
+ Agent management console
+ Set up AgentRun
+ Free under Apache-2.0 · View on GitHub
+ Cloud
+ Choose hosted AgentRun from the team at Grep. Build and run your agents while we manage the infrastructure.
+ Hosted AgentRun deployment
+ No server to maintain
+ Start in the Cloud console
+ Get started
+ Infrastructure managed by the Grep team.
+ Enterprise
+ Work with the Grep team to plan an AgentRun deployment around your infrastructure, access requirements, and support needs.
+ Deployment planning
+ Security and access review
+ Team onboarding and support
+ Talk to sales
+ Discuss your requirements with our team.
+ Built by the team behind Grep AI
+, whose platform powers business process agents at Worldpay, IG.com, Citizens, and Airwallex. Self-host AgentRun with your own keys, or let us host it on AgentRun Cloud.
+ FAQ
+ Frequently asked questions
+ How to bring your agents, put them to work and keep track of what they do.
+ What is AgentRun? 
+ AgentRun is an open-source platform for deploying and running AI agents. Give an agent its instructions, tools and model, then start runs from your app, a schedule or an event. The console shows what each agent did, what it cost and whether it needs your attention.
+ Run your first agent
+ Can I use an agent I’ve already built? 
+ AgentRun supports Pi, Claude Code, Codex and OpenCode. Bring your agent’s instructions and configure the model, tools and runtime it needs. Native Claude Code and Codex connections are also available in the development build; their source machine must stay online. Moving an agent’s definition does not automatically move its dependencies, sign-ins or past runs.
+ Agent setup and native connections
+ How do I start a run? 
+ Start a run in the console or call the API from your app. Add a schedule or event trigger to start runs automatically—for example, a nightly report or a review when a pull request opens. You choose the agent, give it the tools it needs and set a spending limit.
+ Agents and runs
+ · Schedules and triggers
+ Where can I deploy it? 
+ Use AgentRun Cloud, or run the open-source platform on your own machine or server. The console, run history, recovery and learning are included under the Apache-2.0 license. When you self-host, you manage the infrastructure and pay the model and tool providers you use.
+ Deployment options
+ · AgentRun Cloud
+ Can I choose the model for each agent? 
+ Yes. Configure each agent with a model supported by its runtime, using your provider, OpenRouter or a compatible model gateway. You can use different models for different jobs. Available models and sign-in options depend on the runtime and provider you choose.
+ Models and API keys
+ What happens if a run is interrupted? 
+ AgentRun records the conversation, files and completed tool results. If its data store survives the interruption, it can recover an unfinished run after a restart. You can also continue a deliberately stopped run with a new message and its saved history. Cancelled runs cannot continue, and external actions still need protection against duplicate writes.
+ Recovery and saved progress
+ How do agents reuse what they’ve learned? 
+ With learning enabled, an agent reviews its runs and proposes notes, skills and workflows for repeated steps. Proposals are checked before later runs can reuse them. This updates the agent’s saved knowledge and procedures, not the model’s weights.
+ Reusing steps can reduce repeated planning and token use. The launch post reported a 90% cost reduction for one compliance workload. Savings depend on the task, and learning has its own cost.
+ How learning works
+ · Launch cost example
+ Open-source AI agent management from Parcha Labs, makers of GREP.ai.
+ Built by
+ AgentRun
+ Self-improving layer
+ Durability & compute
+ Control plane
+ AgentRun Cloud
+ Developers
+ Documentation
+ Run your first agent
+ Examples
+ Guides
+ Changelog
+ Templates
+ GitHub
+ Company
+ Grep AI
+ About Grep
+ Blog
+ FAQ
+ Contact sales
+ © 2026 Parcha Labs, Inc.
+ Privacy
+ Terms of service
+ Open-source license
+ Cookie settings
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://agentrun.ai/#parcha-labs","name":"Parcha Labs","sameAs":"https://github.com/Parcha-ai"},{"@type":"WebSite","@id":"https://agentrun.ai/#website","name":"AgentRun","url":"https://agentrun.ai/","publisher":{"@id":"https://agentrun.ai/#parcha-labs"}},{"@type":"SoftwareApplication","@id":"https://agentrun.ai/#software","name":"AgentRun","url":"https://agentrun.ai/","sameAs":"https://github.com/Parcha-ai/agentrun","description":"Open-source orchestration, self-improvement, fault tolerance and a control plane for all your agents. Deploy Claude, Codex, Pi, OpenCode or Cursor in minutes.","applicationCategory":"DeveloperApplication","author":{"@id":"https://agentrun.ai/#parcha-labs"},"downloadUrl":"https://agentrun.ai/docs/quickstart"}]}

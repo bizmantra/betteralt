@@ -1,0 +1,258 @@
+#SNAPSHOT {"url":"https://clipy.online/pricing","finalUrl":"https://clipy.online/pricing","fetchedAt":"2026-12-03T03:35:44.885Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"a7f8d0ff0c5ffab5c347323ba157481d9e97a56dd9ebd95b9b797f4e51a055a2"}
+Holiday sale
+ Pro Annual $49 first year
+ Clipy Pro Annual is $49 for the first year, then $72. Ends soon.
+ Get the deal
+ c
+lipy
+ Videos
+ Download
+ Docs
+ Learn
+ Blogs
+ Tools
+ Start recording
+ PRICING
+ Simple pricing for people and their agents.
+ Start free for seven days. AI summaries, transcripts and agent context are on every plan.
+ The Holiday sale is live: get Pro Annual for $49 instead of $72
+ $49 for your first year, then $72 a year. That is 55% off paying monthly (12 x $9 = $108). Applied at checkout for you, no code needed. Ends soon.
+ Monthly
+ Annual Save up to 55%
+ Free
+ Try Clipy for seven days, no card needed.
+ $0
+ for 7 days
+ No card, no automatic charge.
+ Start recording
+ Your recordings stay yours after the trial.
+ Includes:
+ 7-day free trial
+ No card needed
+ AI summaries, transcripts and key moments
+ Agent context, MCP server and CLI for agents
+ No length cap per recording
+ Share links, embeds and view counts
+ Screenshots, knowledge base and clipboard history
+ Pro
+ Most popular
+ No recording limits, 4K and full Loom migration.
+ $4.08
+ /mo
+ was $6
+ $49.00 first year, Holiday sale
+ Checking price…
+ Checking your annual price…
+ Everything in Free, plus:
+ Unlimited recordings
+ Record in 4K
+ Migrate your whole Loom library
+ Call-to-action button and end screen on your videos
+ Viewer analytics: how much people watched, where they stopped, and which signed-in viewers watched
+ Downloads from Merge Video, Reverse Video and MP3 to MP4 (tool limits apply)
+ Every new feature first
+ Priority support
+ Cancel anytime, 14-day refund
+ Teams
+ A space for your company. Pay only for people who record.
+ $6
+ per seat / mo
+ $72 per seat, billed yearly.
+ Seats
+ 3
+ Total
+ $216 per year
+ Start a team
+ Change the seat count or cancel anytime.
+ Pro for every seat, plus:
+ Colleagues on your company Google domain can join
+ Recordings stay private until shared with the team
+ Viewers are free. Only recorders need a seat.
+ New recorders get a seat, up to a limit you set
+ One bill, managed by the workspace owner
+ Enterprise
+ For large rollouts with migration and procurement needs.
+ Custom
+ Volume pricing for your org.
+ Talk to us
+ Tell us about your team and rollout.
+ Everything in Teams, plus:
+ SAML SSO for your whole organization
+ SCIM provisioning
+ Signed BAA
+ SOC 2 Type II audited, report under NDA
+ ISO 27001 certified (certificate on request) and HIPAA compliant
+ Offboarding transfer, retention holds and policies
+ Workspace export and audit log
+ 99.99% uptime SLA
+ Volume discounts
+ Assisted Loom library migration
+ Dedicated onboarding
+ Named support contact, 4-hour urgent response
+ Security and procurement review
+ Loom charges $24/user/mo
+ for its AI plan. Clipy includes AI on every plan. 14-day refund on any Pro charge.
+ Included on every plan
+ Screenshots and knowledge-base search are included on every plan, and clipboard history needs no plan at all. See the clipboard manager
+, the screenshot tool
+ and the free video tools
+.
+ No signup wall for viewers
+ No cap on how long a single recording runs
+ AI titles, summaries, transcripts and key moments
+ Agent context your agents can read, on every share link
+ MCP server and CLI for Claude Code, Codex and Cursor
+ Ask-the-video Q&A and search inside your recordings
+ Embeds, instant share links and view counts
+ Clipboard history in the Mac and Windows apps, no plan needed
+ Screenshots with an 18-tool markup editor
+ Knowledge base of imported YouTube, Loom and local videos, with search
+ Questions
+ What do I get with Clipy Pro? Pro includes downloads from Merge Video, Reverse Video and MP3 to MP4, subject to each tool’s file size and processing limits. Selected visitors receive two free downloads per tool every 24 hours before Pro is required. Pro also unlocks whole-library Loom migration, viewer analytics that show how much people watched and which signed-in viewers watched, and the call-to-action button and end screen on your videos. Pro also carries priority support and new features first. It is the same plan on either billing cycle: $9 a month, or a $72 annual list price, which works out to $6 a month and is 33% less than paying monthly. Eligible countries see their lower annual price above and at checkout.
+ What is free, exactly? Clipy is free to start with a 7-day free trial, no card needed, with no cap on how long any single recording runs. The trial includes AI titles, summaries, transcripts and key moments, agent context on every share link, the MCP server and CLI for Claude Code, Codex and Cursor, ask-the-video Q&A, search inside your recordings, view counts, embeds, MP4 download, instant share links, and five Loom imports. No signup is needed to watch.
+ Do I pay extra for the clipboard manager or screenshots? No. Screenshots and knowledge-base search are included on every plan, and clipboard history needs no plan at all: it comes with the Mac and Windows apps (Shift+Cmd+V or Ctrl+Shift+V). Screenshots get the 18-tool markup editor on every plan, and the free video tools need no signup.
+ Do I need a credit card for the 7-day free trial? No. You sign in and record. Your 7-day free trial starts at signup. No card is collected and you will not be charged automatically. Upgrade to Pro to keep recording when the trial ends or you reach its recording allowance.
+ Does deleting recordings free up my allowance? No. The 7-day free trial has a recording allowance, and it is counted as you record, not as you store, so deleting a recording leaves it as it was. It is a one-time allowance for the trial rather than a monthly quota.
+ What happens to my recordings when my 7-day free trial ends? Nothing happens to them. Every recording you have already made stays playable, shareable and downloadable, permanently, and we never retroactively watermark or lock anything. What stops is making new ones: recording after the trial, or past its allowance, requires Pro. This is the opposite of how Loom handles its free cap, where recordings past the limit stop being playable.
+ Is there a free trial? Yes. Every non-Pro account has a 7-day free trial from its original signup date, no card needed. When you need 4K or whole-library Loom migration, upgrade to Pro and it is charged straight away. If it is not what you wanted, the 14-day refund below covers you.
+ Can I get a refund? Yes. Email support@clipy.online
+ within 14 days of any Pro charge, monthly or annual, and we refund it in full. You do not have to give a reason and there is no retention call. Outside 14 days we do not refund unused time on the period you are in, and cancelling always stops the next renewal.
+ Do you adjust pricing for my country? Yes. Pro Annual is 30% off in lower-income countries and selected markets where dollar pricing is disproportionate, using the World Bank&#x27;s income classification as the baseline. If you are eligible, the discount shows up on the pricing page and is applied for you at checkout, with nothing to ask for. It applies to the annual plan only.
+ What happens when I cancel? Monthly and Annual plans stop renewing, but Pro stays active through the end of the period you already paid for. You can cancel or update your payment method from the billing portal.
+ What happens to my recordings if I stop paying? Nothing. Every recording you made stays in your library, stays playable, and stays downloadable after you cancel. We do not watermark old videos, lock them, or delete them. Pro capabilities and additional paid tool downloads stop; your content does not.
+ What happens if a renewal payment fails? Clipy keeps Pro active during a grace period while Polar retries the charge. Update your card from the billing portal to keep Pro going.
+ Will my price change after I subscribe? Not retroactively. A published price change affects new purchases and future renewals only, and we email existing subscribers before the first renewal at a new rate. Recordings you have already made stay playable and downloadable on any plan.
+ How does Teams pricing work? Teams is Pro bought per seat by a shared workspace: $9 a seat a month, or $72 a seat a year. Once the owner turns on company access, colleagues signed in with your company Google account can join, straight away or after an admin approves them, and only people who record need a seat. Every workspace has owner, admin and member roles, and the owner manages members, seats and billing in one place. Recordings stay private to whoever made them until they share them with the team (on Enterprise, a removed or deprovisioned member&#x27;s recordings move to an owner or admin), and everyone in the workspace can watch, search and read what is shared for free. Once the workspace pays for seats, a new person who records gets one automatically, up to a limit the owner sets, and the owner can turn that off entirely. Regional pricing applies to Pro Annual, not to seats.
+ What is included with Enterprise? Enterprise adds SAML single sign-on for your whole organization through Microsoft Entra ID, Google Workspace, Okta or any other SAML or OIDC provider, SCIM provisioning, a signed BAA, a 99.99% uptime SLA, and volume discounts. Recordings made in a company workspace belong to the company: when someone is removed or deprovisioned they transfer to an owner or admin, owners and admins can reassign them at any time, a retention hold keeps every recording a member deletes, and a retention policy deletes them on your schedule. Enterprise support has a named contact and a first reply within four business hours for urgent issues; Teams get a first reply within 24 hours. Clipy is SOC 2 Type II audited, ISO 27001 certified and HIPAA compliant, and Enterprise customers and teams evaluating Enterprise can request the SOC 2 report under NDA. Enterprise also includes assisted Loom migration, dedicated onboarding, priority support, and a security and procurement review.
+ What should I know about plan details? Three things. One: the 7-day free trial runs from signup, and its recording allowance is one-time rather than monthly. Two: recordings are delivered at up to 4K, which is 2160p (3840×2160). A 4K recording stays 4K; only a larger source, such as a 5K display, is scaled down to 4K. Encoder details and real sample files are on /quality. Three: file size is uncapped. Merge Video, Reverse Video and MP3 to MP4 give selected visitors two free downloads per tool every 24 hours. Further downloads require Pro; the allowance is shown before conversion. Each tool keeps its stated file size and processing limits.
+ Can I use it commercially? Absolutely. Product demos, training, support replies, team messages are all fine.
+ c
+lipy
+ The agent-readable screen recorder. People watch the video; Claude Code, Codex, and Cursor get the context they need to act. Free to start, no sign-up to watch.
+ Search Clipy Search
+ Explore
+ Home
+ Blogs
+ How to use Clipy
+ Features
+ FAQ
+ About
+ Affiliate programme
+ Pricing
+ Support
+ Contact
+ Mic & webcam test
+ Show 3 more
+ Products
+ App Store (iPhone and iPad)
+ Google Play (Android)
+ Install on Chrome Web Store
+ Download for Mac
+ Free clipboard manager
+ Screenshot tool
+ Desktop release history
+ Slack App
+ Integrations: Jira, Linear, Asana, Notion
+ For developers
+ For AI agents
+ Documentation
+ Clipy agent skill
+ MCP server (advanced)
+ Loom alternatives
+ Show 7 more
+ For AI agents
+ For agents
+ Let AI watch videos
+ Open source (Clipy Local)
+ Watch videos docs
+ Use cases
+ YouTube video → agent context
+ Learn
+ AREC format spec
+ Glossary
+ Set up your AI agent
+ Agent integration guide
+ Agent skill
+ CLI docs
+ MCP server
+ AREC format
+ Claude Code screen recording
+ For Cursor
+ Show 9 more
+ Screen recorders
+ Online screen recorder
+ Browser screen recorder
+ Bug report recorder
+ AI bug report generator
+ Screen recorder with console logs
+ QA screen recorder
+ CLI screen recorder
+ Automated screen recorder
+ Headless browser recorder
+ AI screen recorder
+ Screen recorder for Mac
+ Speech to text
+ Screen recorder for Windows
+ Chrome screen recorder
+ Google Meet recorder
+ Game Bar alternative
+ Screen recorder for teams
+ Loom alternative for small teams
+ Screen recorder for startups
+ Async video for remote teams
+ Async standup tool
+ Screen recorder for agencies
+ Loom pricing calculator
+ Loom alternative
+ Loom alternative for developers
+ OBS alternative
+ Cap vs Clipy
+ Jam vs Clipy
+ Wispr Flow vs Clipy
+ Best for AI coding agents
+ Migrate from Loom
+ Watch in 30s (AI summary)
+ What recipients see
+ Recording quality
+ Show 26 more
+ Trust & status
+ Trust & Data
+ Status
+ Changelog
+ Brand Kit
+ Privacy Policy
+ Terms of Service
+ Sitemap
+ Contact
+ support@clipy.online
+ Feature request? Bug? Fixed in 24h.
+ Free tools
+ Browse all 91 tools →
+ Popular
+ Loom Video Downloader
+ Merge Videos
+ Video to MP4 Converter
+ Reverse Video
+ MP3 to MP4 Converter
+ Resize / Aspect Ratio
+ GIF to MP4 Converter
+ Slow Motion Video Maker
+ Video Speed Controller
+ Compress Audio
+ Mute Video
+ Normalize Video Audio
+ Browse by category
+ Record 10
+ Convert 24
+ Edit 28
+ Extract 12
+ Share 3
+ Download 2
+ Test 12
+ © 2026 Clipy. All rights reserved.
+ Language English Português (Brasil) Español 简体中文 日本語 हिन्दी 
+ Pricing: Free, Pro, Teams & Enterprise | Clipy
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@type":"Product","@id":"https://clipy.online/pricing#pro","name":"Clipy Pro","description":"Clipy is the AI-native screen recorder. Clipy Pro is billed monthly or yearly, and every account starts with a 7-day free trial, no card needed.","url":"https://clipy.online/pricing","image":"https://clipy.online/og/light-v1/pricing.png","brand":{"@type":"Brand","name":"Clipy"},"manufacturer":{"@id":"https://clipy.online/#organization"},"offers":[{"@type":"Offer","name":"Clipy Pro Monthly","price":"9.00","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://clipy.online/pricing","priceSpecification":[{"@type":"UnitPriceSpecification","price":"9.00","priceCurrency":"USD","billingDuration":"P1M"}]},{"@type":"Offer","name":"Clipy Pro Annual","price":"49.00","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://clipy.online/pricing","priceValidUntil":"2027-01-02","priceSpecification":[{"@type":"UnitPriceSpecification","price":"49.00","priceCurrency":"USD","billingDuration":"P1Y"},{"@type":"UnitPriceSpecification","priceType":"https://schema.org/ListPrice","price":"72.00","priceCurrency":"USD","billingDuration":"P1Y"}]}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Clipy","item":"https://clipy.online"},{"@type":"ListItem","position":2,"name":"Pricing","item":"https://clipy.online/pricing"}]}
