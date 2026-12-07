@@ -1,0 +1,178 @@
+#SNAPSHOT {"url":"https://gomodel.enterpilot.io/pro","finalUrl":"https://gomodel.enterpilot.io/pro/","fetchedAt":"2026-12-07T03:31:50.926Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"868af90b90a5c283605def13b7bc4383698ab256b41d783a9231a677f360d3fc"}
+GoModel Pro - Prompt Compression, OIDC SSO, and Founder Support GoModel
+ Docs
+ GitHub
+Discord
+ Pro
+ Get Started
+ Contact
+ Product 
+ Why GoModel
+ How It Works
+ Features
+ Providers
+ Roadmap
+ Trust Center
+ FAQ
+ Compare 
+ GoModel vs LiteLLM
+ GoModel vs Bifrost
+ GoModel vs Portkey
+ GoModel vs TensorZero
+ GoModel vs Agentgateway
+ GoModel vs OmniRoute
+ GoModel vs OpenClaw
+ GoModel vs vLLM
+ GoModel vs OpenRouter
+ Gateway Benchmark &nearr;
+ Docs
+ GitHub
+ GoModel PRO
+ The core stays free - Pro is how it stays sustainable.
+ Read the Pro docs
+ Early offer
+ One license per company. Nothing counted.
+ Pricing is set on a short discovery call. Tell us how you run GoModel - traffic, teams, and the features you need - and get a quote that fits your deployment.
+ Book a 30-minute discovery call
+ With the founder who wrote the code, not a sales team.
+ Or try it free for 21 days - no credit card required
+ Unlimited requests, seats, nodes, environments, and providers. The license is per company and validated offline, so it works air-gapped.
+ 21-day free trial. Run every Pro feature on your own traffic before you pay anything.
+ Founder-level support (early offer only) - direct access to the person who wrote the code.
+ Your license key arrives by email within 24 hours - sent by a real human.
+ Every Pro feature shipped during your term is included - see the roadmap
+.
+ Renew and your price is locked.
+ We will be proud to place your logo on our website - if you would like it there.
+ Pro is licensed under the Commercial License Agreement
+.
+ Free versus Pro
+ Almost every row below is identical, and that is the point. The open-source gateway is not a demo of the paid one.
+ Capability
+ GoModel (MIT)
+ GoModel Pro
+ The gateway itself
+ Providers, model aliases, virtual models
+ All of them
+ All of them
+ OpenAI and Anthropic compatible endpoints
+ Included
+ Included
+ Caching, failover, load balancing
+ Included
+ Included
+ Budgets, rate limits, per-user API keys
+ Included
+ Included
+ Audit logs, usage and cost tracking
+ Included
+ Included
+ Admin dashboard, MCP gateway, guardrails
+ Included
+ Included
+ OpenTelemetry traces and metrics
+ Included
+ Included
+ Requests, seats, nodes, environments
+ Uncapped
+ Uncapped
+ License
+ MIT, forever
+ Commercial, on top of the same MIT core
+ What the license adds
+ Prompt compression
+ Not included
+ 2-20% fewer input tokens on agentic traffic
+ OIDC single sign-on
+ API keys only
+ Authorization Code + PKCE, group-gated, audited
+ Per-child quota templates
+ One shared subtree budget
+ One rule, an independent budget per child path
+ Intelligent routing
+ Round robin and cheapest-cost
+ Easy/hard tiering + adaptive selection (beta)
+ Egress proxy pools
+ One proxy per provider
+ Health-checked pools, failover, rules across providers (beta)
+ Support
+ Discord and GitHub issues
+ Founder-level support (early offer)
+ Without a license the Pro binary starts as the open-source gateway and keeps serving traffic. Three features are the exception: single sign-on, egress proxy pools, and per-child quota templates. If you explicitly enable one and the license does not cover it, startup fails rather than quietly dropping a login boundary, sending traffic from the wrong IP, or changing how limits are enforced.
+ What the license actually turns on
+ The full list is in the table above. Intelligent routing and egress proxy pools are in beta; routing is described further down, without the marketing voice.
+ Prompt compression
+ Saves you between 2-20% of input tokens on agentic traffic. Nothing is summarized, nothing is dropped, and prompt caches keep hitting.
+ Documentation
+ OIDC single sign-on
+ Okta, Entra ID, Google, Auth0, or Cognito in front of the dashboard. Deploy the gateway org-wide instead of key-by-key.
+ Documentation
+ Egress proxy pools
+ A fixed egress IP that survives a proxy outage. Named pools of HTTP or SOCKS5 proxies with health checks, failover, and rules that cover a whole fleet of providers. Beta.
+ Documentation
+ Founder-level support (early offer)
+ Direct access to the person who wrote the code.
+ About that 2-20% number
+ Compression removes 2% to 20% of input tokens depending on the traffic: long agent sessions that replay files and tool output sit at the top, short chat at the bottom. Requests below the thresholds pass through unchanged.
+ Short, non-repetitive chat
+ 2%
+ Average across 12 public agent transcripts
+ 8%
+ Long agentic sessions
+ 20%
+ 119-request coding session (measured)
+ 24.5%
+ Input tokens removed, by traffic shape. Output tokens are untouched.
+ Seven days of one customer's production traffic, straight from the dashboard: $45.17 saved on a $268.63 bill. Every rewrite is visible in response headers, audit revisions, metrics, and the dashboard's own savings figure. To see the number on your own traffic first, there is the 21-day free trial.
+ Beta
+ Intelligent routing
+ A deterministic tier router scores each request on signals like reasoning parameters, code fences, and context size, then sends it to an easy or hard model tier. An adaptive selector picks the healthiest, cheapest target inside that tier from live latency and error data. Every verdict is explainable in response headers and the audit trail.
+ Included in the license and working, but beta: routing state is per node rather than shared across a cluster, and streaming latency is measured to stream establishment. Turn it on first for a workload where a wrong tier is cheap.
+ Routing documentation
+ What Pro deliberately is not
+ Not metered
+ Nothing counts your requests, seats, nodes, or spend. License validation is an offline signature check - it works air-gapped.
+ Not a hostage situation
+ Stop paying and the binary keeps running as the open-source gateway, with every feature it has today. Switch off SSO, egress pools, and per-child quota templates before the next restart.
+ Not an enterprise sales motion
+ One 30-minute call with the founder sets the price. No sales team, no demo sequence, no procurement maze.
+ Still deciding?
+ Run the open-source gateway first - it is a single binary and it takes a minute. Or put Pro on your own traffic for 21 days, free and without a credit card, and see what compression saves.
+ Book a discovery call
+ Start a free 21-day trial
+ Read the Pro docs
+ Book a call
+ About
+ GoModel is the open-source AI gateway by enterpilot, Inc.: one OpenAI- and Anthropic-compatible endpoint for 41 providers, with aliases, caching, failover, budgets, audit logs, and usage tracking.
+ Links
+ Documentation
+ GitHub
+ Issues
+ Features
+ Providers
+ Roadmap
+ GoModel Pro
+ Releases
+ Contact
+ Compare
+ GoModel vs LiteLLM
+ GoModel vs Bifrost
+ GoModel vs Portkey
+ GoModel vs TensorZero
+ GoModel vs Agentgateway
+ GoModel vs OmniRoute
+ GoModel vs OpenClaw
+ GoModel vs vLLM
+ GoModel vs OpenRouter
+ Community
+ Discord
+ X
+ LinkedIn
+ Trust Center
+ Privacy Policy
+ Pro License Agreement
+&copy; 2025&ndash;2026 enterpilot, Inc. GoModel is an open-source LLM gateway and API aggregator under the MIT License.
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"GoModel","item":"https://gomodel.enterpilot.io/"},{"@type":"ListItem","position":2,"name":"GoModel Pro","item":"https://gomodel.enterpilot.io/pro"}]}
+{"@context":"https://schema.org","@type":"Product","name":"GoModel Pro","description":"Commercial distribution of the GoModel open-source AI gateway, adding prompt compression, OIDC single sign-on, egress proxy pools, per-child quota templates, and intelligent routing.","brand":{"@type":"Brand","name":"GoModel"},"url":"https://gomodel.enterpilot.io/pro"}

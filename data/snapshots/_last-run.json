@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T03:35:56.180Z",
+ "at": "2026-12-07T03:32:04.943Z",
  "total": 280,
  "failed": [
   {
@@ -24,14 +24,14 @@
    "method": "playwright"
   },
   {
-   "slug": "capcut",
+   "slug": "pipedream",
    "region": "us",
    "pass": false,
-   "reason": "no $ amounts on page",
+   "reason": "too short (217 chars, http 503)",
    "method": "playwright"
   },
   {
-   "slug": "kindroid",
+   "slug": "capcut",
    "region": "us",
    "pass": false,
    "reason": "no $ amounts on page",
@@ -52,6 +52,13 @@
    "method": "playwright"
   },
   {
+   "slug": "kindroid",
+   "region": "us",
+   "pass": false,
+   "reason": "no $ amounts on page",
+   "method": "playwright"
+  },
+  {
    "slug": "gorgias",
    "region": "us",
    "pass": false,
@@ -63,6 +70,13 @@
    "region": "us",
    "pass": false,
    "reason": "too short (128 chars, http 403)",
+   "method": "playwright"
+  },
+  {
+   "slug": "pippin",
+   "region": "us",
+   "pass": false,
+   "reason": "too short (21 chars, http 404)",
    "method": "playwright"
   }
  ]

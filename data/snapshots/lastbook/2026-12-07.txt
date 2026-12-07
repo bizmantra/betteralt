@@ -1,0 +1,362 @@
+#SNAPSHOT {"url":"https://lastbook.org/","finalUrl":"https://lastbook.org/","fetchedAt":"2026-12-07T03:31:45.954Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"2facf73591f1d4639ffd2fd69729be4510de1006a9c0bba5371571b4610123c5"}
+Lastbook — Everything you need to survive and rebuild society. 
+ Skip to content
+ Lastbook
+ Download
+ Community
+ GitHub ↗
+ Lastbook
+ Everything you need to survive and rebuild society. Built by the users.
+ Free, local, offline and private.
+ Download for 
+Mac
+ Download for 
+Windows
+ Download for 
+Linux
+ Help build Lastbook We're building Lastbook together. We need you.
+ →
+ Built together.
+ Every day, we ship a new build with work from the community.
+ Find a way to help →
+ All releases 
+ 1.1.27 · Latest 
+ 1.1.26 
+ 1.1.25 
+ 1.1.24 
+ 1.1.23 
+ 1.1.22 
+ 1.1.21 
+ 1.1.20 
+ 1.1.19 
+ 1.1.18 
+ 1.1.17 
+ 1.1.16 
+ 1.1.13 
+ 1.1.12 
+ 1.1.11 
+ Latest release notes
+ ↗
+ ←
+ →
+ More relevant guide search results
+ By @STAirye ↗
+ 1.1.27
+ Encyclopedias stay available when one article fails
+ By @domfahey ↗
+ 1.1.27
+ Find antenna and frequency resources
+ By @tdevries60 ↗
+ 1.1.27
+ Appearance in your selected language
+ By @qbattersby ↗
+ 1.1.27
+ Manual search handles punctuation
+ By @domfahey ↗
+ 1.1.27
+ Keep the answer in view when Chat finishes
+ By @STAirye ↗
+ 1.1.26
+ Find more spellings of German emergency meeting points
+ By @seshat1789 ↗
+ 1.1.26
+ Find more German street addresses offline
+ By @seshat1789 ↗
+ 1.1.26
+ Clearer Guides on can openers and CO alarms
+ By @vb12341 ↗
+ 1.1.26
+ Keep indexing working on more library filesystems
+ By @jonocodes ↗
+ 1.1.26
+ One app file list for both Ubuntu installers
+ By @jonocodes ↗
+ 1.1.25
+ Build named-place search indexes from map extracts
+ By @pilkster ↗
+ 1.1.25
+ Test Ontario address search with synthetic data
+ By @Brock47 ↗
+ 1.1.25
+ Compare local AI models on CPU
+ By @STAirye ↗
+ 1.1.25
+ Research sourced emergency numbers for Bolivia
+ By @gabtorr ↗
+ 1.1.25
+ Search manuals while video results load
+ By @jeprecated ↗
+ 1.1.24
+ Return to your place in Guides
+ By @jeprecated ↗
+ 1.1.24
+ Keep matching sources when Chat stops
+ By @jeprecated ↗
+ 1.1.24
+ Keep 3D maps sharp when the window resizes
+ By @HEOJUNFO ↗
+ 1.1.24
+ More Dutch in Setup and Settings
+ By @sodamos ↗
+ 1.1.24
+ Navigate Lastbook more easily with a keyboard
+ By @jeprecated ↗
+ 1.1.23
+ Read sharper pages and keep your place
+ By @jeprecated ↗
+ 1.1.23
+ Search across every installed encyclopedia
+ By @domfahey ↗
+ 1.1.23
+ Read saved-page captions without repeats
+ By @Vmnebula ↗
+ 1.1.23
+ Clearer Vietnamese in the Contribute screen
+ By @dung997tb ↗
+ 1.1.23
+ Pick up where you left off on the offline map
+ By @jeprecated ↗
+ 1.1.22
+ Read long Chat sources in a stable layout
+ By @D33pfield ↗
+ 1.1.22
+ Use Setup and Settings in Vietnamese
+ By @dung997tb ↗
+ 1.1.22
+ Catch incomplete library copies before they start
+ By @gnqgpsr495-ui ↗
+ 1.1.21
+ Repair an invalid library file list
+ By @gnqgpsr495-ui ↗
+ 1.1.21
+ Use Lastbook in Dutch
+ By @sodamos ↗
+ 1.1.21
+ Resume videos and find them more easily
+ By @jeprecated ↗
+ 1.1.21
+ Choose System, Light, or Dark appearance
+ By @qbattersby ↗
+ 1.1.20
+ Switch away from Maps and Videos faster
+ By @jeprecated ↗
+ 1.1.20
+ Open the Videos library faster
+ By @jeprecated ↗
+ 1.1.20
+ Read cleaner video excerpts in Chat
+ By @Vmnebula ↗
+ 1.1.20
+ Cancel and retry library setup reliably
+ By @domfahey ↗
+ 1.1.19
+ Install from a library file you already have
+ By @domfahey ↗
+ 1.1.19
+ Restore missing video captions to search
+ By @Vmnebula ↗
+ 1.1.19
+ Find the right guide for ambiguous searches
+ By @vb12341 ↗
+ 1.1.19
+ Recover interrupted library switches
+ By @domfahey ↗
+ 1.1.18
+ Set up Lastbook without a local map
+ By @Razsoriginal ↗
+ 1.1.18
+ Updated PDF reader on Mac
+ By @zkr99 ↗
+ 1.1.18
+ Keep the page you opened most recently
+ By @domfahey ↗
+ 1.1.18
+ Update Lastbook from your Mac
+ By @wonderdawg ↗
+ 1.1.17
+ Contribute from the desktop sidebar
+ By @wonderdawg ↗
+ 1.1.17
+ Mark videos as watched
+ By @shahzad-eth ↗
+ 1.1.17
+ Filter Chat sources by type
+ By @nskpaun ↗
+ 1.1.17
+ Simplified Chinese in Lastbook
+ By @LXD-8 ↗
+ 1.1.16
+ Turn PDF pages with arrow keys
+ By @gnqgpsr495-ui ↗
+ 1.1.16
+ See which library files are only in iCloud
+ By @gnqgpsr495-ui ↗
+ 1.1.16
+ Keep download progress when the file still matches
+ By @ModeEric ↗
+ 1.1.16
+ A simpler first screen for Chat
+ By Ryzord Solutions ↗
+ 1.1.13
+ Search offline encyclopedias from Chat
+ By @nexdotworks ↗
+ 1.1.13
+ Mac Setup counts space like Finder
+ By Matt Gennings ↗
+ 1.1.13
+ Chat reads tables row by row
+ By Airye ↗
+ 1.1.13
+ “Not breathing” finds urgent help first
+ By @sarzgit ↗
+ 1.1.13
+ Find guides for AEDs and heart attacks
+ By Jon Komet ↗
+ 1.1.13
+ “loadshedding”
+ Guide search understands Pakistani terms
+ By @ahmedasad89-design ↗
+ 1.1.13
+ Find the freezing and house fire guides
+ By Seb the Canadian ↗
+ 1.1.13
+ Cleaner video transcripts that keep numbers
+ By @TheTradoor ↗
+ 1.1.13
+ Address search handles Ct and NE
+ By @vb12341 ↗
+ 1.1.13
+ Linux detects shared memory on Apple silicon
+ By @joshuaswarren ↗
+ 1.1.13
+ See where Lastbook looks for your files
+ By Johnathan Bevers ↗
+ 1.1.13
+ Videos at your own pace
+ By Mohammad Ali Sayyed ↗
+ 1.1.12
+ Guides one click away
+ By Gonzalo Fuentes ↗
+ 1.1.12
+ Readable tables in Chat
+ By Ryzord Solutions ↗
+ 1.1.12
+ Better downloads for big libraries
+ By @alexlanghart ↗
+ 1.1.12
+ “hydro is out”
+ Guide search recognizes Canadian terms
+ By Seb the Canadian ↗
+ 1.1.12
+ Setup waits out busy servers
+ By @verata-veritatis ↗
+ 1.1.12
+ Search addresses with ZIP+4
+ By @A-Corner ↗
+ 1.1.12
+ Keep your map through Repair
+ By Gonzalo Fuentes ↗
+ 1.1.12
+ Find warnings written in capitals
+ By @Lutif ↗
+ 1.1.12
+ Settings and About in the sidebar
+ By Ryzord Solutions ↗
+ 1.1.11
+ © OpenStreetMap contributors
+ Find a dentist offline
+ By @okburkard1 ↗
+ 1.1.11
+ Guides for hurricanes, tornadoes and thunderstorms
+ By @wgl444 ↗
+ 1.1.11
+ Apartment and high-rise guides
+ By Conner ↗
+ 1.1.11
+ Search recognizes “torch” and “rubbish”
+ By Johnathan Bevers ↗
+ 1.1.11
+ Guide search recognizes terms used in India
+ By @deepanshu-chauhan-delphic ↗
+ 1.1.11
+ A heat exhaustion video in First Aid
+ By @sarzgit ↗
+ 1.1.11
+ Videos explain why a format can’t play
+ By Johnathan Bevers ↗
+ 1.1.11
+ Stay up to date
+ New releases and what the community built.
+ Email address 
+ Subscribe
+ Unsubscribe anytime. Privacy
+ Free, local, private.
+ AI
+ Free. Local. Private.
+ Gemma 4 26B A4B
+ Maps
+ Free. Local. Private.
+ 258,000+ searchable places
+ W Water
+ + Medical
+ F Fire stations
+ ⌂ Shelters
+ Videos
+ Free. Local. Private.
+ 2,324 videos
+ First aid & health
+ Wounds, illness and emergency care.
+ Safe drinking water
+ Find, filter, treat and store water.
+ Food & preservation
+ Grow, prepare and preserve your food.
+ Critical repairs
+ Tools, equipment and shelter repairs.
+ Power & energy
+ Generators, solar and electrical basics.
+ Emergency preparedness
+ Plan for outages, disasters and evacuation.
+ Questions
+ Will it run on my computer? 
+ On a Mac, you need Apple Silicon (M1 or newer) and macOS 14 Sonoma or newer. Intel Macs are not supported. To check: Apple menu > About This Mac . Chip should say Apple M1 or later (M2, M3 and so on), and macOS should be 14 or higher.
+ On Windows, you need Windows 10 or 11, 64-bit. To check: Settings > System > About . System type should say 64-bit.
+ Lastbook doesn’t run on phones or tablets.
+ How much space do I need? 
+ Choose Small (7.7 GB), Medium (67.5 GB), or All (about 388 GB). Local AI adds about 17 GB. Your selected state map and address index add more, with sizes shown in setup. Mac setup checks free space before downloading.
+ Does it need the internet? 
+ Internet is needed to download the app, library and optional AI. Once setup finishes, reading, maps, videos and AI work offline.
+ What is Chat? 
+ Chat uses the optional local Gemma model to answer questions from your library and link to its sources. It is available in the Mac, Windows and Linux apps.
+ Is the medical information checked? 
+ It comes from published guides, such as Hesperian, the World Health Organization and the Red Cross. Lastbook itself is not clinically reviewed, and it doesn’t replace trained care. In an emergency, call 911 if you can.
+ Is there a bigger library? 
+ Yes. Small (7.7 GB) and Medium (67.5 GB) are available. All (about 388 GB) is also available. Mac setup shows the available choices.
+ Something else? 
+ Email [email protected]
+.
+ Set it up now, while you have internet and power.
+ Then it’s ready when you need it. Free for Mac, Windows and Linux.
+ Download for Mac
+ Download for Windows
+ Download for Linux
+ Mac 1.1.17 · 29.2 MB · Windows 1.1.17 · 105 MB · Linux 1.1.17 · 30.1 MB
+ Buying guide
+ Practical gear for first aid, water, food and repairs.
+ Purchases through our affiliate links help support Lastbook. Shopping is optional, and the app is free.
+ Explore the buying guide
+ Stay up to date
+ New releases and what the community built.
+ Email address 
+ Subscribe
+ Unsubscribe anytime. Privacy
+ Not clinically reviewed. Lastbook doesn’t replace trained care. In an emergency, call 911 if you can.
+ Community
+ Download
+ What’s in the library
+ Buying guide
+ Privacy
+ Credits and licences
+ Check your download
+ [email protected]
+ Follow us on Twitter
+ Lastbook · 13 November 2026 · This site has no cookies and no tracking. Third-party licences are listed in Credits.

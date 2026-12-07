@@ -1,0 +1,275 @@
+#SNAPSHOT {"url":"https://github.com/DeepanshuMishraa/sheet","finalUrl":"https://github.com/DeepanshuMishraa/sheet","fetchedAt":"2026-12-07T03:31:36.653Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"2e17186942b12baaec033168a67bdb76113b2df2a16a1800fabe866771c1e6de"}
+GitHub - DeepanshuMishraa/sheet: A local-first infinite canvas for UI design — one your agent can edit. Desktop app, MCP-native. · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ DeepanshuMishraa
+ sheet
+ Repository navigation
+ Code
+ Pull requests
+ 1
+  ( 1 )
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ sheet
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 12
+  ( 12
+)
+ Star 150
+  ( 150
+)
+ You must be signed in to star a repository
+ About
+ A local-first infinite canvas for UI design — one your agent can edit. Desktop app, MCP-native.
+ sheet.dipxsy.app
+ Resources
+ Readme
+ MIT license
+ Activity
+ Stars
+ 150 stars
+ Watchers
+ 1 watching
+ Forks
+ 12 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 122 Commits
+ 122 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .github/
+ workflows
+ .github/
+ workflows
+ apps
+ apps
+ assets
+ assets
+ skills/
+ sheet-design-guide
+ skills/
+ sheet-design-guide
+ .gitignore
+ .gitignore
+ AGENTS.md
+ AGENTS.md
+ CLAUDE.md
+ CLAUDE.md
+ LICENSE
+ LICENSE
+ README.md
+ README.md
+ readme-banner.png
+ readme-banner.png
+ View all files
+ Repository files navigation
+ README
+ MIT license
+ More items
+ Sheet
+ A local-first infinite canvas for UI design — one your agent can edit.
+ Arrange structured UI nodes on a canvas. Connect Claude, Codex, Cursor, or
+opencode over MCP and they mutate the same document through typed transactions.
+ Agent-native — 34 MCP tools over the same engine the editor uses
+ Local-first — one SQLite file, one loopback server, no accounts
+ Versioned — history, plus isolated drafts you can merge back
+ One-way export — HTML, JSON, PNG, JPG
+ Quick start
+ Needs Rust (the toolchain is pinned in apps/native/rust-toolchain.toml ).
+ cd
+ apps/native
+cargo run -p sheet #
+ the app; starts the MCP server on 127.0.0.1:4100
+cargo run -p sheet-server --bin sheet-mcp #
+ the MCP server alone
+cargo run -p sheet-server --bin sheet-mcp -- --stdio #
+ MCP over stdio
+cargo build --release -p sheet -p sheet-server #
+ release binaries
+cargo test
+ --workspace #
+ every crate's tests
+ Point an MCP client at http://127.0.0.1:4100/mcp . Settings › Agents in the
+app writes the config for Claude Code, Codex, Cursor, opencode and others.
+ Design guide skill
+ Teaches an agent to use the canvas tools well. Add -g to install globally.
+ npx skills add https://github.com/DeepanshuMishraa/sheet/tree/main/skills/sheet-design-guide 
+ Layout
+ Path
+ Role
+ apps/native/apps/sheet 
+ The Rune app: design browser, editor, settings
+ apps/native/crates/sheet-model 
+ Web document, typed transactions with inverses, merge, export
+ apps/native/crates/sheet-css 
+ CSS values, selectors, cascade, computed styles
+ apps/native/crates/sheet-layout 
+ CSS layout on Taffy, inline text
+ apps/native/crates/sheet-render 
+ Painting, thumbnails, offscreen PNG/JPG captures
+ apps/native/crates/sheet-db 
+ SQLite schema, designs, branches, versions, comments, assets
+ apps/native/crates/sheet-server 
+ MCP (HTTP and stdio), presence, assets, hand-off links
+ apps/native/crates/sheet-icons 
+ Hugeicons and Lucide
+ apps/native/crates/sheet-shaders 
+ Paper shaders on the GPU
+ apps/native/crates/sheet-setup 
+ Agent config installer
+ apps/site 
+ The website
+ See AGENTS.md
+ and apps/native/README.md
+.
+ Stack: Rust · Rune
+ · Taffy · wgpu · SQLite
+ Credits
+ The original Tauri prototype began as a fork of Loora
+by Lasse Vestergaard. The current desktop app is a Rust rewrite built on Rune.
+ License
+ Sheet is available under the MIT License
+. Bundled third-party
+components and assets are covered by their own licenses.
+ About
+ A local-first infinite canvas for UI design — one your agent can edit. Desktop app, MCP-native.
+ sheet.dipxsy.app
+ Resources
+ Readme
+ MIT license
+ Activity
+ Stars
+ 150 stars
+ Watchers
+ 1 watching
+ Forks
+ 12 
+ forks
+ Report repository
+ Releases
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

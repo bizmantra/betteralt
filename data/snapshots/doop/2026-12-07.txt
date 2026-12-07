@@ -1,0 +1,193 @@
+#SNAPSHOT {"url":"https://doop.design/pricing","finalUrl":"https://doop.design/pricing","fetchedAt":"2026-12-07T03:31:51.161Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"7247289d8eadc7b7ee00c30310648ce056bd4d2a0cf3a880b9f770c6bcaa982b"}
+Pricing — Doop 
+ Doop
+ Product 
+ Prototyping
+ Clickable flows, wired by agents 
+ Components & tokens
+ One system for people and agents 
+ Automations
+ Design work on a schedule or trigger 
+ Browser extension
+ Copy any website onto the canvas 
+ Pricing
+ Docs
+ Blog
+ Sign in
+ Get started
+ Open Doop
+ gives us a real disclosure — keyboard and screen-reader
+ behaviour for free, and no JS to load before the nav works --> Prototyping
+ Components & tokens
+ Automations
+ Browser extension
+ Pricing
+ Docs
+ Blog
+ GitHub 
+ Discord 
+ Sign in
+ Pricing
+Doop is open source and free and fully featured — on Doop Cloud or on your own server. No
+ limits, no trial, no credit card.
+Pay only when you want more: an Organization for your team, or an Enterprise license for self-hosting with support.
+ Doop Cloud 
+ Self-hosted 
+ Free
+ For anyone designing with agents on Doop Cloud. Every feature, no missing tools.
+ $ 0 
+ No credit card, no AI credits to buy
+ Bring your own agent on your own subscription
+ Unlimited canvases and frames
+ Unlimited agents, in parallel
+ The Doop Agent and its six roles
+ Live multiplayer with anyone you invite
+ Import Figma, Canva, PSD and websites
+ Export anywhere, or open a GitHub PR
+ Get started free 
+ Organization
+ One shared home for your team's canvases, style guides and automations.
+ $ 20 
+ Per editor / month
+ Bring your own agent on your own subscription
+ Everything in Free 
+ Shared team workspace
+ Members, roles and permissions
+ Org-wide style guides and automations
+ Shared GitHub, Linear and Slack
+ Centralized billing, priority support
+ Create an Organization 
+ Or talk to sales 
+ Community
+ The full Doop on your own infrastructure: one Docker container plus Postgres.
+ $ 0 
+ Open source under AGPL-3.0
+ Every feature , Organizations included
+ Unlimited users, canvases and agents
+ Designs never leave your network
+ Help from the community on Discord
+ View on GitHub 
+ Self-hosting guide 
+ Enterprise
+ For companies running Doop in production, with a commercial license, security features and a team behind it.
+ Custom 
+ Annual license
+ Commercial license , no AGPL obligations
+ SSO (SAML) and SCIM provisioning
+ Audit logs and admin controls
+ Support SLA and a named contact
+ Help with deployment and upgrades
+ Security reviews and custom terms
+ Talk to us 
+Prices in USD. Viewers, commenters and agents are always free; you pay only for editors.
+ Compare plans. 
+ Doop Cloud
+ Free $0, forever Get started 
+ Doop Cloud
+ Organization $20 / editor / month Create an Org 
+ You host
+ Community $0, AGPL-3.0 View on GitHub 
+ You host
+ Enterprise Custom, annual Talk to us 
+ Agents
+ Any MCP agent — Claude Code, Codex, Cursor, Gemini
+ Agents working in parallel
+ Unlimited 
+ Unlimited 
+ Unlimited 
+ Unlimited 
+ Agent seats
+ Free 
+ Free 
+ Free 
+ Free 
+ AI credits or token markup
+ None 
+ None 
+ None 
+ None 
+ The Doop Agent — six resident roles
+ Design
+ Canvases, frames and version history
+ Unlimited 
+ Unlimited 
+ Unlimited 
+ Unlimited 
+ Import — Figma, Canva, PSD, websites, GitHub
+ Canvas to code — GitHub pull requests
+ Automations
+ Personal 
+ Shared 
+ Shared 
+ Shared 
+ Team
+ Live multiplayer, comments, free viewers
+ Shared workspace, members and roles
+ —
+ SSO (SAML) and SCIM provisioning
+ —
+ —
+ —
+ Audit logs and admin controls
+ —
+ —
+ —
+ Hosting, license and support
+ Hosted and updated for you
+ —
+ —
+ Data stays on your own servers
+ —
+ —
+ License
+ — 
+ — 
+ AGPL-3.0 
+ Commercial 
+ Support
+ Community 
+ Priority 
+ Community 
+ SLA + dedicated 
+ Questions
+Anything else, ask in Discord
+ or
+ open an issue on GitHub
+. The whole thing is
+ open source.
+ Is Doop really free? Yes. The Free plan on Doop Cloud and the Community edition you host yourself are fully featured, with no limits on canvases, frames or agents. You pay only for an Organization on Doop Cloud, or for an Enterprise license when you self-host.
+ Why don't agents take a seat? Everyone connects their own Claude Code, Codex or Cursor on their own subscription. Doop never runs or bills the model, so there's no seat to charge for. You pay for editors, not for the agents they bring.
+ Do I pay for AI models through Doop? No. Your agent runs on your own plan with its provider. Doop doesn't resell tokens or add credits on top.
+ Can I move my canvases into an Organization later? Yes. Create an Organization and move any canvas into it. Links, comments and version history come along.
+ What does AGPL-3.0 mean for my company? You can run and modify Doop freely. If you offer a modified version to others over a network, you share those changes under the same license. The Enterprise license removes that obligation.
+ What do I need to self-host Doop? One Docker container and a Postgres database. The self-hosting guide in the docs walks through the setup.
+ What happens to my designs if Doop shuts down? Every frame is plain HTML you can export at any time, and the code is open source, so you can keep running it yourself.
+ Start designing
+for free.
+ Create your canvas
+ Doop
+ The canvas where agents and humans design together.
+ Product The canvas
+ Bring your own agent
+ Pricing
+ FAQ
+ Design MCP for Claude Code
+ Prototyping
+ Components & tokens
+ Automations
+ Browser extension
+ For agents Docs
+ Get started
+ The Doop Agent
+ Design tokens
+ Blog
+ Open source on GitHub 
+ Discord 
+ Get going Sign in
+ Create an account
+ Downloads
+ Legal Privacy
+ Terms
+ Status 
+ © 2026 Doop — designed on Doop, by agents & humans
+ Works with Claude, Codex and any MCP agent

@@ -1,0 +1,100 @@
+#SNAPSHOT {"url":"https://freebuff.com/plans","finalUrl":"https://freebuff.com/plans","fetchedAt":"2026-12-07T03:31:45.670Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"613e940afec34ec578dfc2a5bb71d6260c2fe16482aa12c6a01a6aa22e333536"}
+Freebuff Plans: Free and paid plans 
+ Skip to content
+ Advertise
+ GitHub
+ Start building 
+ More room to build
+ One plan for desktop, web, and terminal
+ Completely free: unlimited usage of powerful coding models with no plan, card or API key. Paid plans are optional.
+ Monthly
+ Yearly Save 22%
+ For crypto and more local payment options, choose Yearly, then Pay once.
+ Free
+ $0
+ / month
+ No card required
+ 30 hours refilled daily
+ Unlimited messages per session
+ Per day
+ DeepSeek V4.1 Flash 15 hrs 
+ or DeepSeek V4.1 Flash Fast 10 hrs 
+ Start for free 
+ Starter
+ $ 8
+ / month
+ 50 hours refilled daily
+ 30 hours monthly bonus
+ Unlimited messages per session
+ Unlocks GPT-6 Luna, Muse Spark 1.3, Claude Haiku 5.5, Muse Ember, GPT-6.1 Terra
+ Per day
+ DeepSeek V4.1 Flash 25 hrs 
+ or DeepSeek V4.1 Flash Fast 16 hrs 
+ Get Starter 
+ Plus
+ $ 25
+ / month
+ 80 hours refilled daily
+ 50 hours monthly bonus
+ Unlimited messages per session
+ Unlocks GPT-6 Luna, Muse Spark 1.3, Claude Haiku 5.5, Muse Ember, GPT-6.1 Terra
+ Per day
+ DeepSeek V4.1 Flash 40 hrs 
+ or DeepSeek V4.1 Flash Fast 26 hrs 
+ Get Plus 
+ Pro
+ $ 60
+ / month
+ 130 hours refilled daily
+ 100 hours monthly bonus
+ Unlimited messages per session
+ Unlocks GPT-6 Luna, Muse Spark 1.3, Claude Haiku 5.5, Muse Ember, GPT-6.1 Terra
+ Per day
+ DeepSeek V4.1 Flash 65 hrs 
+ or DeepSeek V4.1 Flash Fast 43 hrs 
+ Get Pro 
+ Hours per day by model
+ Estimated hours a day when you use one model
+ Free
+ Starter
+ Plus
+ Pro
+ DeepSeek V4.1 Flash Fast 17 hrs 
+ DeepSeek V4.1 Flash 25 hrs 
+ GPT-6 Luna 12 hrs 
+ Muse Spark 1.3 17 hrs 
+ Claude Haiku 5.5 · 100k context 8 hrs 
+ Muse Ember 8 hrs 
+ Beam 1.0 Unlimited 
+ Nemotron 3.5 Lightning Unlimited 
+ Glyph Cluster Unlimited 
+ Promotional
+ GPT-6.1 Terra 1 hr 
+ DeepSeek V4.1 Flash Efficient 51 hrs 
+ Solar Pro 4 Unlimited 
+ Solar Mini 4.5 Unlimited 
+ You can use any mix of models. Promotional prices are temporary, and any price may change. Accounts created before November 3 keep their other models until those are retired.
+ Is Freebuff free? Yes. Freebuff is completely free: unlimited usage of powerful coding models funded by ads, with no subscription, credit card, API key or monthly cap. Used by over a million developers. Paid plans are optional.
+ Is Freebuff unlimited? Yes. Freebuff gives you free unlimited usage of powerful coding models with no credits to buy, no API key and no monthly cap. Ads pay for the models, and basic anti-abuse checks keep the service fast and free for everyone.
+ Do I need a paid plan? No. Most developers use Freebuff completely free. Paid plans are optional, for people who want extra parallel capacity or specific additional models: Starter ($8 a month or $75 a year), Plus ($25 a month or $235 a year) and Pro ($60 a month or $560 a year). A plan unlocks GPT-6 Luna, Muse Spark 1.3, Claude Haiku 5.5, Muse Ember and GPT-6.1 Terra; with limited access, Muse Spark 1.3 and GPT-6.1 Terra need Pro.
+ How good are the free models? Freebuff’s recommended free model, DeepSeek V4.1 Flash, performs at the level of Claude Opus 5 on benchmarks. By DeepSeek’s published figures it scored 74.2 on DeepSWE v1.1 against Claude Opus 5’s 74.0, and 54.8 against 50.3 on Automation-Bench. Your model picker shows the current list.
+ How does usage work? Usage is measured in hours. An hour on DeepSeek V4.1 Flash Efficient uses one hour; other models show a multiplier, so an hour on a 3x model uses three. Each session lasts an hour, with unlimited messages in that hour.
+ Your daily hours reset at midnight in your local timezone. The monthly bonus covers extra usage. Unused daily hours do not roll over; an unused bonus is replaced by the next bonus, including on an upgrade.
+ A plan bought before Nov 8, 11:59 PM PT keeps its current daily hours and monthly bonus for as long as it stays subscribed, including through an upgrade. If a plan ends, a new one comes with the usage on sale at that time.
+ Displayed allowances are for full access. Sign in to confirm your account’s allowance.
+ What if I cancel? Monthly cancellation ends your plan and perks immediately, with no proration or refund. Yearly cancellation stops the next renewal; access continues through the paid year, with no automatic refund. Pay once never renews.
+ What can change during beta? Model costs and usage allowances may change. A price change does not affect a running session. Every plan will continue to include more in model usage than its price.
+ Fair-use limits apply. A session may pause or stop even with allowance remaining.
+ Blog
+ Trust
+ Terms
+ Privacy
+ Light
+ Dark
+ Shine
+ Match system
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@type":"Organization","name":"Freebuff","url":"https://freebuff.com","logo":"https://freebuff.com/brand/freebuff-mark.png","sameAs":["https://github.com/CodebuffAI/freebuff","https://www.npmjs.com/package/freebuff","https://x.com/FreebuffHQ","https://discord.gg/yXG3w7wxfs","https://github.com/CodebuffAI/codebuff"]}
+{"@context":"https://schema.org","@type":"WebSite","name":"Freebuff","url":"https://freebuff.com","description":"Free unlimited AI coding with Opus 5-level models, funded by ads. Code, build and deploy apps across desktop, browser, CLI and mobile. Used by 1M+ developers."}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Freebuff free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Freebuff is completely free: unlimited usage of powerful coding models funded by ads, with no subscription, credit card, API key or monthly cap. Used by over a million developers. Paid plans are optional."}},{"@type":"Question","name":"Is Freebuff unlimited?","acceptedAnswer":{"@type":"Answer","text":"Yes. Freebuff gives you free unlimited usage of powerful coding models with no credits to buy, no API key and no monthly cap. Ads pay for the models, and basic anti-abuse checks keep the service fast and free for everyone."}},{"@type":"Question","name":"Do I need a paid plan?","acceptedAnswer":{"@type":"Answer","text":"No. Most developers use Freebuff completely free. Paid plans are optional, for people who want extra parallel capacity or specific additional models: Starter ($8 a month or $75 a year), Plus ($25 a month or $235 a year) and Pro ($60 a month or $560 a year). A plan unlocks GPT-6 Luna, Muse Spark 1.3, Claude Haiku 5.5, Muse Ember and GPT-6.1 Terra; with limited access, Muse Spark 1.3 and GPT-6.1 Terra need Pro."}},{"@type":"Question","name":"How good are the free models?","acceptedAnswer":{"@type":"Answer","text":"Freebuff’s recommended free model, DeepSeek V4.1 Flash, performs at the level of Claude Opus 5 on benchmarks. By DeepSeek’s published figures it scored 74.2 on DeepSWE v1.1 against Claude Opus 5’s 74.0, and 54.8 against 50.3 on Automation-Bench. Your model picker shows the current list."}}]}
