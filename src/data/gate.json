@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-07T03:47:02.817Z",
+ "generatedAt": "2026-12-09T04:35:34.652Z",
  "maxAgeDays": 14,
- "linkCheck": "280 links checked, 1 dead",
+ "linkCheck": "293 links checked, 1 dead",
  "tools": {
   "chatgpt": {
    "verified": true,
@@ -1349,6 +1349,71 @@
    "checkedAt": "2026-12-03",
    "snapshot": "data/snapshots/pippin/2026-12-03.txt",
    "reason": "dead-link"
+  },
+  "openwork": {
+   "verified": true,
+   "checkedAt": "2026-12-09",
+   "snapshot": "data/snapshots/openwork/2026-12-09.txt"
+  },
+  "keystone": {
+   "verified": true,
+   "checkedAt": "2026-12-09",
+   "snapshot": "data/snapshots/keystone/2026-12-09.txt"
+  },
+  "zword": {
+   "verified": true,
+   "checkedAt": "2026-12-09",
+   "snapshot": "data/snapshots/zword/2026-12-09.txt"
+  },
+  "openaeo": {
+   "verified": true,
+   "checkedAt": "2026-12-09",
+   "snapshot": "data/snapshots/openaeo/2026-12-09.txt"
+  },
+  "wacrm": {
+   "verified": true,
+   "checkedAt": "2026-12-09",
+   "snapshot": "data/snapshots/wacrm/2026-12-09.txt"
+  },
+  "sculta": {
+   "verified": true,
+   "checkedAt": "2026-12-09",
+   "snapshot": "data/snapshots/sculta/2026-12-09.txt"
+  },
+  "magic-patterns": {
+   "verified": true,
+   "checkedAt": "2026-12-09",
+   "snapshot": "data/snapshots/magic-patterns/2026-12-09.txt"
+  },
+  "frostbyte": {
+   "verified": true,
+   "checkedAt": "2026-12-09",
+   "snapshot": "data/snapshots/frostbyte/2026-12-09.txt"
+  },
+  "clara": {
+   "verified": true,
+   "checkedAt": "2026-12-09",
+   "snapshot": "data/snapshots/clara/2026-12-09.txt"
+  },
+  "offlaneai": {
+   "verified": true,
+   "checkedAt": "2026-12-09",
+   "snapshot": "data/snapshots/offlaneai/2026-12-09.txt"
+  },
+  "editroom": {
+   "verified": true,
+   "checkedAt": "2026-12-09",
+   "snapshot": "data/snapshots/editroom/2026-12-09.txt"
+  },
+  "guitarist-tools": {
+   "verified": true,
+   "checkedAt": "2026-12-09",
+   "snapshot": "data/snapshots/guitarist-tools/2026-12-09.txt"
+  },
+  "minimail": {
+   "verified": true,
+   "checkedAt": "2026-12-09",
+   "snapshot": "data/snapshots/minimail/2026-12-09.txt"
   }
  },
  "dead": [

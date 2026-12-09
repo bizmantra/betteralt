@@ -1,0 +1,102 @@
+[
+ {
+  "archived": false,
+  "created": "2026-01-14T01:39:31Z",
+  "defaultBranch": "dev",
+  "lastCommit": "2026-12-09T02:02:14Z",
+  "pushed": "2026-12-09T04:14:02Z",
+  "repo": "https://github.com/different-ai/openwork",
+  "spdx": "NOASSERTION",
+  "stars": 24735
+ },
+ {
+  "archived": false,
+  "created": "2026-12-01T19:40:17Z",
+  "defaultBranch": "main",
+  "lastCommit": "2026-12-09T03:31:33Z",
+  "pushed": "2026-12-09T03:55:29Z",
+  "repo": "https://github.com/seeARMS/keystone",
+  "spdx": "Apache-2.0",
+  "stars": 1384
+ },
+ {
+  "archived": false,
+  "created": "2026-12-07T06:58:03Z",
+  "defaultBranch": "main",
+  "lastCommit": "2026-12-07T14:08:51Z",
+  "pushed": "2026-12-07T14:08:52Z",
+  "repo": "https://github.com/sai2fast/zword",
+  "spdx": "Apache-2.0",
+  "stars": 1418
+ },
+ {
+  "archived": false,
+  "created": "2026-11-29T19:24:32Z",
+  "defaultBranch": "main",
+  "lastCommit": "2026-12-01T08:18:23Z",
+  "pushed": "2026-12-01T08:18:23Z",
+  "repo": "https://github.com/wespreadjam/openaeo",
+  "spdx": "MIT",
+  "stars": 1227
+ },
+ {
+  "archived": false,
+  "created": "2026-04-16T14:04:40Z",
+  "defaultBranch": "main",
+  "lastCommit": "2026-12-04T13:25:10Z",
+  "pushed": "2026-12-07T10:34:32Z",
+  "repo": "https://github.com/ArnasDon/wacrm",
+  "spdx": "MIT",
+  "stars": 3943
+ },
+ {
+  "archived": false,
+  "created": "2026-12-02T18:09:07Z",
+  "defaultBranch": "main",
+  "lastCommit": "2026-12-08T19:55:59Z",
+  "pushed": "2026-12-08T22:08:35Z",
+  "repo": "https://github.com/wrong-nebula/sculta",
+  "spdx": "GPL-3.0",
+  "stars": 14199
+ },
+ {
+  "archived": false,
+  "created": "2026-11-26T23:46:06Z",
+  "defaultBranch": "main",
+  "lastCommit": "2026-12-08T01:55:44Z",
+  "pushed": "2026-12-08T07:02:13Z",
+  "repo": "https://github.com/sherwinvishesh/clara",
+  "spdx": "Apache-2.0",
+  "stars": 999
+ },
+ {
+  "archived": false,
+  "created": "2026-11-16T03:14:43Z",
+  "defaultBranch": "main",
+  "lastCommit": "2026-12-08T04:36:07Z",
+  "pushed": "2026-12-08T04:36:09Z",
+  "repo": "https://github.com/robbietilton/Editroom",
+  "spdx": "MIT",
+  "stars": 2274
+ },
+ {
+  "archived": false,
+  "created": "2026-04-27T00:27:41Z",
+  "defaultBranch": "main",
+  "lastCommit": "2026-12-09T03:30:40Z",
+  "pushed": "2026-12-09T03:32:00Z",
+  "repo": "https://github.com/Guitarist-Tools/guitarist.tools",
+  "spdx": "MIT",
+  "stars": 213
+ },
+ {
+  "archived": false,
+  "created": "2026-12-04T09:37:48Z",
+  "defaultBranch": "main",
+  "lastCommit": "2026-12-08T13:55:00Z",
+  "pushed": "2026-12-08T13:56:14Z",
+  "repo": "https://github.com/riseandignite/minimail",
+  "spdx": "MIT",
+  "stars": 46
+ }
+]

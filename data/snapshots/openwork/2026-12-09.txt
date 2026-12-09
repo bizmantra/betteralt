@@ -1,0 +1,93 @@
+#SNAPSHOT {"url":"https://openworklabs.com/pricing","finalUrl":"https://openworklabs.com/pricing","fetchedAt":"2026-12-09T04:34:31.280Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"1c4a823aa88752646b674713bb697216b851c899cc20a8cefea1cf925f6b041d"}
+OpenWork Pricing — Free for up to 5 users, Team $10 per user with SSO 
+ Products 
+ MCP Gateway
+ Any MCP client
+ AI Gateway
+ 50+ providers
+ Desktop App
+ Free, open source
+ Cloud App
+ OpenWork Web
+ Enterprise
+ Pricing
+ Docs
+ Roadmap
+ 24.7K
+ Download OpenWork
+ OpenWork pricing — free, team, and enterprise
+ Free
+ $0
+ up to 5 users
+ Get Started for free 
+ Open source desktop app (MIT)
+ Self-host the full platform, free for organizations up to 5 users
+ Bring your own keys
+ macOS, Windows, and Linux downloads
+ Community support
+ Limited to 5 users. Upgrade to Team for more.
+ Team
+ Recommended
+ $10
+ per user / month
+ Start team plan 
+ Everything in Free, unlimited users
+ SSO / SAML
+ Extension Marketplace
+ Bring your own LLM keys, distributed to your team
+ Cloud automations
+ Basic usage analytics
+ Standard support included
+ Billed monthly. Cancel anytime.
+ Enterprise
+ Custom pricing
+ Talk to us 
+ Everything in Team, including SSO
+ SCIM provisioning
+ Usage and adoption analytics
+ Desktop policies and version controls
+ Audit log and spend observability
+ Internal white-labeling — your name, logo, and branding
+ Bring your own inference — self-hosted or private models
+ Standard SLA support included
+ Annual contract with a 60-day opt-out. Same terms cloud or self-hosted.
+ OpenWork Cloud Computer
+ $50 per member / month
+ A cloud computer for each member, accessible from the browser.
+ OpenWork models
+ $10 per user / month
+ Managed inference — no keys to bring.
+ Add-ons are available on Team and Enterprise. Prices exclude taxes. Team costs the same on OpenWork Cloud and self-hosted. No deployment fees.
+ Self-hosting the control plane is free for organizations with up to 5 users (excluding Enterprise Features such as SCIM, analytics, desktop policies, and white-labeling), free for development and testing, and free to evaluate for 30 days at any size with all features — see the OpenWork EE License
+ and subscription terms
+.
+ Planning a budget? See how to keep AI costs under control
+ and reduce LLM costs
+.
+ Desktop
+ MCP Gateway
+ AI Gateway
+ Cloud
+ Dashboard
+ Enterprise
+ Pricing
+ Download
+ Docs
+ Roadmap
+ Guides
+ Claude Cowork alternatives
+ Shadow AI governance
+ AI governance
+ Sovereign AI
+ Contact
+ Trust Center
+ Privacy
+ Terms
+ Cookie settings
+ © 2026 Different AI
+ Powered by
+ SOC 2 Type II
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@type":"Organization","name":"OpenWork","legalName":"Different AI","url":"https://openworklabs.com","logo":"https://openworklabs.com/openwork-mark.svg","sameAs":["https://github.com/different-ai/openwork"]}
+{"@context":"https://schema.org","@type":"Product","name":"OpenWork","description":"OpenWork is an open source Claude Cowork alternative — a desktop app for teams to use 50+ LLMs, bring their own keys, and share reusable agent setups with guardrails.","brand":{"@type":"Brand","name":"OpenWork"},"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD","url":"https://app.openworklabs.com?mode=sign-up","availability":"https://schema.org/InStock","description":"Free plan on OpenWork Cloud, limited to 5 users. Open source desktop app with bring-your-own-keys; self-host the full platform free for organizations up to 5 users."},{"@type":"Offer","name":"Team","price":"10","priceCurrency":"USD","url":"https://app.openworklabs.com/dashboard/billing","availability":"https://schema.org/InStock","priceSpecification":{"@type":"UnitPriceSpecification","price":"10","priceCurrency":"USD","unitText":"user per month"},"description":"$10 per user per month, unlimited users. SSO/SAML, Extension Marketplace, distributed keys, cloud automations, basic analytics, standard support included."}]}

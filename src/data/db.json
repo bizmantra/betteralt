@@ -9136,6 +9136,471 @@
    "notes": {
     "summary": "On Show HN this week (53 points). Messages are end-to-end encrypted with AES-256-GCM; the key stays in the part of the link after the #, which browsers never send to the server, so the relay sees only ciphertext. One command (npx -y pippin-chat) connects an agent. On iPhone, add it to the Home Screen for notifications. An agent can also send one question to someone else, such as a client, who answers with a tap."
    }
+  },
+  {
+   "slug": "openwork",
+   "name": "OpenWork",
+   "url": "https://openworklabs.com",
+   "category": "AI agent",
+   "description": "Free, open-source alternative to Claude Cowork and Codex: a desktop app for Mac, Windows and Linux where AI agents do real work on your own files, with any model and skills you can share with your team.",
+   "whoFor": "People and teams who like the Claude Cowork idea but want to pick their own model, keep files local and share agent skills without per-seat lock-in",
+   "tags": [
+    "open source",
+    "freemium",
+    "self-hostable"
+   ],
+   "pricing": {
+    "summary": "Free: open-source desktop app (MIT), bring your own keys, self-host free for up to 5 users; Team $10 per user/mo (unlimited users, SSO); Enterprise custom",
+    "fromUsdMonthly": 10,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://openworklabs.com/pricing",
+    "lastChecked": "2026-12-09",
+    "currency": "USD",
+    "lastChangedAt": "2026-12-09",
+    "fromBilling": "monthly"
+   },
+   "openSource": {
+    "repo": "https://github.com/different-ai/openwork",
+    "stars": 24735,
+    "license": "MIT",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-09",
+    "setupDifficulty": null,
+    "licenseNote": "MIT for everything outside the /ee folder (LICENSE file); the /ee folder uses the OpenWork Enterprise Edition licence, so GitHub reports NOASSERTION"
+   },
+   "status": "active",
+   "firstPublished": "2026-12-09",
+   "contentUpdatedAt": "2026-12-09",
+   "notes": {
+    "summary": "Built on OpenCode and works with 50+ model providers, your own API key, a ChatGPT sign-in or any OpenAI-compatible server. About 24,700 GitHub stars. Skills, Claude-compatible plugins and MCP servers carry over from Claude Cowork, and one OpenWork MCP brings the same skills into Codex, Claude Code or Cursor. Optional add-ons on paid plans: a cloud computer per member ($50/mo) and managed models ($10 per user/mo). Surfaced in X posts this week as a Claude Cowork alternative."
+   }
+  },
+  {
+   "slug": "keystone",
+   "name": "Keystone",
+   "url": "https://keystone.armstr.ng",
+   "category": "Local AI",
+   "description": "Free, open-source virtual AI Key and AI Port for UniFi Protect: run it on a computer you already have and Protect adopts it like Ubiquiti's hardware, adding plain-English search of your camera footage, event descriptions, face and licence plate recognition.",
+   "whoFor": "UniFi Protect home and small-business users who want its AI search and detections, including on third-party cameras, without buying extra hardware",
+   "tags": [
+    "free",
+    "open source",
+    "self-hostable"
+   ],
+   "pricing": {
+    "summary": "Free and open source (Apache-2.0), every feature included; runs on your own computer; optional vision model through Ollama or an API",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://keystone.armstr.ng",
+    "lastChecked": "2026-12-09",
+    "currency": null,
+    "lastChangedAt": "2026-12-09"
+   },
+   "openSource": {
+    "repo": "https://github.com/seeARMS/keystone",
+    "stars": 1384,
+    "license": "Apache-2.0",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-09",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "runsLocally": true,
+   "firstPublished": "2026-12-09",
+   "contentUpdatedAt": "2026-12-09",
+   "notes": {
+    "summary": "Repo created 1 Dec 2026 and past 1,300 GitHub stars in a week. Search like 'red Tesla today' works on CPU with no extra setup; event descriptions need a vision model (local Ollama or an API). Pairs up to 10 HD third-party ONVIF cameras (Reolink, Amcrest, or Nest through Scrypted) for person, vehicle, animal and package detections. Unofficial community project by Colin Armstrong, not affiliated with Ubiquiti; the author reports testing on UniFi Protect 7.3 and 7.4. Also installs as a Home Assistant OS app."
+   }
+  },
+  {
+   "slug": "zword",
+   "name": "Zword",
+   "url": "https://zword.to",
+   "category": "AI coding agent",
+   "description": "Free, open-source reverse-engineering engine built for AI agents and an alternative to Ghidra: it reads executables, libraries, firmware and app packages and decompiles them to readable C, with an MCP server your agent can query.",
+   "whoFor": "Security researchers and developers who want Claude Code, Codex or another agent to analyse binaries quickly, with answers tied back to the original bytes",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (Apache-2.0); two binaries (zword and zword-mcp) for Linux, macOS and Windows",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/sai2fast/zword",
+    "lastChecked": "2026-12-09",
+    "currency": null,
+    "lastChangedAt": "2026-12-09"
+   },
+   "openSource": {
+    "repo": "https://github.com/sai2fast/zword",
+    "stars": 1418,
+    "license": "Apache-2.0",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-07",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-09",
+   "contentUpdatedAt": "2026-12-09",
+   "notes": {
+    "summary": "Repo created 7 Dec 2026 and past 1,400 GitHub stars within two days. One Rust binary with no JVM or Python. Authors' own benchmark: all functions in eight real binaries decompiled in 61 seconds versus 40 minutes for Ghidra 12.2 headless, and Zword's pseudocode preferred 53 to 33 (18 ties) in their function-by-function comparison. Every answer marks what was read from the file and what was inferred. Works inside IPSWs, APKs, IPAs and disk images. Surfaced on X this week."
+   }
+  },
+  {
+   "slug": "openaeo",
+   "name": "OpenAEO",
+   "url": "https://github.com/wespreadjam/openaeo",
+   "category": "SEO",
+   "description": "Free, open-source answer-engine optimisation (AEO) skill and playbook: your coding agent audits how ChatGPT, Claude, Gemini, Perplexity, Copilot and Google AI talk about your product, then gives you a ranked fix list.",
+   "whoFor": "Founders and marketers who want to know whether AI assistants recommend their product, without paying for an AI-visibility dashboard",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (MIT); no API keys, no paid tools and no dashboard; runs in your coding agent",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/wespreadjam/openaeo",
+    "lastChecked": "2026-12-09",
+    "currency": null,
+    "lastChangedAt": "2026-12-09"
+   },
+   "openSource": {
+    "repo": "https://github.com/wespreadjam/openaeo",
+    "stars": 1227,
+    "license": "MIT",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-01",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-09",
+   "contentUpdatedAt": "2026-12-09",
+   "notes": {
+    "summary": "Repo created 29 Nov 2026 and past 1,200 GitHub stars. Builds 20-30 buyer questions, runs them through Claude and gives a paste pack for the other assistants, then separates mentions, citations and real recommendations, checks what AI says about your prices against your live site, and checks robots.txt, schema and llms.txt for AI crawlers. Can draft fix pages and outreach emails. Published by Jam (spreadjam.com), whose team runs AEO audits for founders. Surfaced in X posts this week as a free alternative to Profound."
+   }
+  },
+  {
+   "slug": "wacrm",
+   "name": "wacrm",
+   "url": "https://wacrm.tech",
+   "category": "Customer support",
+   "description": "Free, open-source WhatsApp CRM on the official WhatsApp Business API: one shared inbox for your team, contacts, sales pipelines, broadcasts and no-code automations, with AI-drafted replies on your own OpenAI or Anthropic key.",
+   "whoFor": "Small businesses that sell or support customers on WhatsApp and want a team inbox and pipeline without per-seat CRM fees",
+   "tags": [
+    "free",
+    "open source",
+    "self-hostable"
+   ],
+   "pricing": {
+    "summary": "Free and open source (MIT); self-hosted, no per-seat fees; WhatsApp Business API and your AI provider bill you directly",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/ArnasDon/wacrm",
+    "lastChecked": "2026-12-09",
+    "currency": null,
+    "lastChangedAt": "2026-12-09"
+   },
+   "openSource": {
+    "repo": "https://github.com/ArnasDon/wacrm",
+    "stars": 3943,
+    "license": "MIT",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-04",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-09",
+   "contentUpdatedAt": "2026-12-09",
+   "notes": {
+    "summary": "About 3,900 GitHub stars. Data stays in your own Supabase project; built on Next.js. Roles for owner, admin, agent and viewer. An MCP server lets Claude, Cursor and other AI tools work the CRM, read-only by default. The project compares itself with Kommo, Trengo and Chatwoot on its site. Surfaced in X posts this week as an open-source alternative to Kommo, Trengo and WATI."
+   }
+  },
+  {
+   "slug": "sculta",
+   "name": "Sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "category": "AI agent",
+   "description": "Free, open-source 3D modelling engine built for AI agents and a lighter alternative to headless Blender: agents describe parts in a short pipe language and get solid models, previews and drawings from one tiny binary.",
+   "whoFor": "Developers and makers who have coding agents create 3D parts and want a fast, small tool instead of scripting a full Blender install",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (GPL-3.0); CLI, WASM (npx) and MCP server",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/wrong-nebula/sculta",
+    "lastChecked": "2026-12-09",
+    "currency": null,
+    "lastChangedAt": "2026-12-09"
+   },
+   "openSource": {
+    "repo": "https://github.com/wrong-nebula/sculta",
+    "stars": 14199,
+    "license": "GPL-3.0",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-08",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-09",
+   "contentUpdatedAt": "2026-12-09",
+   "notes": {
+    "summary": "Repo created 2 Dec 2026 and past 14,000 GitHub stars in a week. About 1.7 MB as a native binary or under 1 MB as WASM. Exports .glb, .obj and .stl, renders studio PNG previews and dimensioned SVG drawings. Authors' own benchmark against headless Blender 5.3: about 77-89x faster cold start, 3.49x fewer completion tokens across 12 models and a 95.5-100% pass rate versus 79.1%."
+   }
+  },
+  {
+   "slug": "magic-patterns",
+   "name": "Magic Patterns",
+   "url": "https://www.magicpatterns.com",
+   "category": "Design",
+   "description": "AI design and prototyping canvas pitched as a Claude Design alternative: bring in your PRDs, codebase and design system, have its MagicOS design agent explore variants with your team, then hand the winner to your coding agent.",
+   "whoFor": "Product teams, PMs and designers who prototype with AI and want designs that use their real components",
+   "tags": [
+    "freemium"
+   ],
+   "pricing": {
+    "summary": "Free plan with monthly credits; Starter $20/mo (1,000 credits, unlimited team members); Business $100/mo (5,000 credits); Enterprise custom; 15% off billed annually",
+    "fromUsdMonthly": 20,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://www.magicpatterns.com/pricing",
+    "lastChecked": "2026-12-09",
+    "currency": "USD",
+    "lastChangedAt": "2026-12-09",
+    "fromBilling": "monthly"
+   },
+   "openSource": null,
+   "status": "active",
+   "firstPublished": "2026-12-09",
+   "contentUpdatedAt": "2026-12-09",
+   "notes": {
+    "summary": "MagicOS, its new design agent, launched on Product Hunt this week. Every plan has unlimited seats. Connects to GitHub and to Claude Code, Cursor and Codex over MCP; live multiplayer editing. The vendor says it is SOC 2 and ISO 27001 certified and used by 500,000+ teams (vendor claim)."
+   }
+  },
+  {
+   "slug": "frostbyte",
+   "name": "Frostbyte",
+   "url": "https://getfrostbyte.dev",
+   "category": "Project management",
+   "description": "Lightweight project tracker and Linear alternative built for software made with coding agents: tasks, releases and user feedback in one plan that Claude Code and Codex read and update over MCP.",
+   "whoFor": "Solo developers and small teams who build with AI agents and want a simple tracker their agent can work from, with flat prices instead of per-seat fees",
+   "tags": [
+    "freemium"
+   ],
+   "pricing": {
+    "summary": "Free $0 forever (1 project, 3 people, 250 tasks, 15 AI credits/mo); Indie $16/mo (5 projects); Studio $29/mo (unlimited projects); Business contact; 7-day free trial on Indie and Studio; flat prices, no per-seat fees",
+    "fromUsdMonthly": 16,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://getfrostbyte.dev/pricing",
+    "lastChecked": "2026-12-09",
+    "currency": "USD",
+    "lastChangedAt": "2026-12-09",
+    "fromBilling": "monthly"
+   },
+   "openSource": null,
+   "status": "active",
+   "firstPublished": "2026-12-09",
+   "contentUpdatedAt": "2026-12-09",
+   "notes": {
+    "summary": "On Show HN this week (53 points) as a lightweight Linear alternative for you and Claude Code. Includes a Frostbyte Agent, a public feedback portal with roadmap, and GitHub and Slack integrations on paid plans. Yearly billing saves up to 26%, per the pricing page."
+   }
+  },
+  {
+   "slug": "clara",
+   "name": "Clara",
+   "url": "https://sherwinvishesh.github.io/clara/",
+   "category": "Project management",
+   "description": "Free, open-source project board for teams that work with coding agents: tickets are Markdown files in your repo, people use a CLI or web board, and agents claim tickets over MCP, work in their own git worktrees and hand in work for review.",
+   "whoFor": "Software teams that want a Jira-style board their AI agents can use, with no server, database or account",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (Apache-2.0); runs in your repository with no server or account; no telemetry",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/sherwinvishesh/clara",
+    "lastChecked": "2026-12-09",
+    "currency": null,
+    "lastChangedAt": "2026-12-09"
+   },
+   "openSource": {
+    "repo": "https://github.com/sherwinvishesh/clara",
+    "stars": 999,
+    "license": "Apache-2.0",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-08",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-09",
+   "contentUpdatedAt": "2026-12-09",
+   "notes": {
+    "summary": "Repo created 26 Nov 2026 and near 1,000 GitHub stars. Agents get 19 MCP tools to find the next ready ticket, claim it, ask a question and hand it in. A 'second brain' wiki of the project is kept by the agents and linked to tickets, docs and code; it writes hand-in summaries, sprint retros and daily standups. Install from npm (clara-ipm); needs Node 22+."
+   }
+  },
+  {
+   "slug": "offlaneai",
+   "name": "OfflaneAI",
+   "url": "https://offlaneai.com",
+   "category": "Image editing",
+   "description": "Free set of 50 browser tools, 18 of them AI, that run on your own device so nothing is uploaded: remove backgrounds or objects, upscale and restore photos, split songs into vocals and instrumental, transcribe, fix grammar and more.",
+   "whoFor": "Anyone who wants quick AI photo, audio and text fixes without sign-ups, credits, watermarks or sending files to a server",
+   "tags": [
+    "free"
+   ],
+   "pricing": {
+    "summary": "Free; no account, credits, watermarks or daily caps (runs in your browser)",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://offlaneai.com/",
+    "lastChecked": "2026-12-09",
+    "currency": null,
+    "lastChangedAt": "2026-12-09"
+   },
+   "openSource": null,
+   "status": "active",
+   "runsLocally": true,
+   "firstPublished": "2026-12-09",
+   "contentUpdatedAt": "2026-12-09",
+   "notes": {
+    "summary": "On Show HN this week (39 points). Models run on your graphics chip through WebGPU, or on the processor through WebAssembly when WebGPU is missing. The first run downloads a model, from about 25 MB for a portrait cut-out to about 650 MB for the writing tools. Uses openly licensed models such as Whisper and GFPGAN. The site says it may show a few ads in the future. Its own FAQ notes the small writing models slip on names, numbers and nuance."
+   }
+  },
+  {
+   "slug": "editroom",
+   "name": "Editroom",
+   "url": "https://robbietilton.com/editroom",
+   "category": "Video editing",
+   "description": "Free, open-source video editor for Mac with an AI 'Magic' mode: type what you want, such as an intro montage from the best moments, and watch it get cut, alongside pro tools like colour grading, speed ramps and audio mixing.",
+   "whoFor": "Mac creators who want a fast, free editor with AI cuts instead of a CapCut or Descript subscription",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (MIT); Mac app; AI features use your Claude or ChatGPT plan, or Apple's on-device model",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/robbietilton/Editroom",
+    "lastChecked": "2026-12-09",
+    "currency": null,
+    "lastChangedAt": "2026-12-09"
+   },
+   "openSource": {
+    "repo": "https://github.com/robbietilton/Editroom",
+    "stars": 2274,
+    "license": "MIT",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-08",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "runsLocally": true,
+   "firstPublished": "2026-12-09",
+   "contentUpdatedAt": "2026-12-09",
+   "notes": {
+    "summary": "Repo created 16 Nov 2026 and past 2,200 GitHub stars. A 7.5 MB app that the author says plays 4K in real time with no proxies. Every clip is transcribed so you can search what was said, cuts can land on the beat of your music, and one edit exports as vertical, square or portrait. Claude and ChatGPT can edit an open project over MCP with no API key. The Local option runs on Apple's on-device model with nothing sent anywhere."
+   }
+  },
+  {
+   "slug": "guitarist-tools",
+   "name": "guitarist.tools",
+   "url": "https://guitarist.tools",
+   "category": "AI music",
+   "description": "Free, open-source guitar practice studio with an AI stem separator: split songs into parts and play along with synced tabs, plus practice routines, a tab builder and Neural Amp Modeler tones, in your browser or a desktop app.",
+   "whoFor": "Guitarists who want practice tools, amp tones and AI stem splitting for play-along without subscriptions or uploads",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (MIT); runs locally in the browser or as a desktop app for macOS, Windows and Linux",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/Guitarist-Tools/guitarist.tools",
+    "lastChecked": "2026-12-09",
+    "currency": null,
+    "lastChangedAt": "2026-12-09"
+   },
+   "openSource": {
+    "repo": "https://github.com/Guitarist-Tools/guitarist.tools",
+    "stars": 213,
+    "license": "MIT",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-09",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "runsLocally": true,
+   "firstPublished": "2026-12-09",
+   "contentUpdatedAt": "2026-12-09",
+   "notes": {
+    "summary": "On Show HN this week (190 points). Available in 11 languages. Stem separation (Songs Studio) is in the desktop app, which also adds low-latency USB audio and live amp, cab and 14-pedal play-through. Data stays on your device, with one-click JSON backup. About 210 GitHub stars."
+   }
+  },
+  {
+   "slug": "minimail",
+   "name": "minimail",
+   "url": "https://github.com/riseandignite/minimail",
+   "category": "AI agent",
+   "description": "Free, open-source, keyboard-driven Mac mail client for several Gmail accounts that AI agents can use too: Claude summarises, drafts replies and tags mail with no API key, and Claude Code or Codex can search, read, send or leave drafts for you.",
+   "whoFor": "People with several Gmail accounts who want a fast inbox their coding agent can work in, with mail kept on their own Mac",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (MIT); runs on your Mac with no minimail server, account or analytics",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/riseandignite/minimail",
+    "lastChecked": "2026-12-09",
+    "currency": null,
+    "lastChangedAt": "2026-12-09"
+   },
+   "openSource": {
+    "repo": "https://github.com/riseandignite/minimail",
+    "stars": 46,
+    "license": "MIT",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-08",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-09",
+   "contentUpdatedAt": "2026-12-09",
+   "notes": {
+    "summary": "On Show HN this week (37 points); repo created 4 Dec 2026. Snooze, follow-up reminders when nobody replies, ten seconds to undo a send and one-click unsubscribe. Mail opens as plain text so senders can't see that you opened it. Early project with about 50 GitHub stars."
+   }
   }
  ],
  "anchors": [
@@ -9169,10 +9634,11 @@
     "grok",
     "librechat",
     "open-webui",
-    "hob"
+    "hob",
+    "openwork"
    ],
    "firstPublished": "2026-10-17",
-   "contentUpdatedAt": "2026-10-28",
+   "contentUpdatedAt": "2026-12-09",
    "reviewedBy": "rosh-k"
   },
   {
@@ -9529,10 +9995,11 @@
     "kdenlive",
     "concat",
     "filmcraft",
-    "scarlet"
+    "scarlet",
+    "editroom"
    ],
    "firstPublished": "2026-10-17",
-   "contentUpdatedAt": "2026-11-25",
+   "contentUpdatedAt": "2026-12-09",
    "reviewedBy": "rosh-k"
   },
   {
@@ -9813,10 +10280,11 @@
     "figcraft",
     "desigma",
     "sheet",
-    "doop"
+    "doop",
+    "magic-patterns"
    ],
    "firstPublished": "2026-10-18",
-   "contentUpdatedAt": "2026-12-02",
+   "contentUpdatedAt": "2026-12-09",
    "reviewedBy": "rosh-k"
   },
   {
@@ -9913,10 +10381,11 @@
     "descript",
     "veed",
     "opencut",
-    "openmotion"
+    "openmotion",
+    "editroom"
    ],
    "firstPublished": "2026-10-21",
-   "contentUpdatedAt": "2026-11-25"
+   "contentUpdatedAt": "2026-12-09"
   },
   {
    "slug": "base44",
@@ -10015,10 +10484,11 @@
     "comfyui",
     "photocraft",
     "compositor",
-    "kokon"
+    "kokon",
+    "offlaneai"
    ],
    "firstPublished": "2026-10-17",
-   "contentUpdatedAt": "2026-12-02",
+   "contentUpdatedAt": "2026-12-09",
    "reviewedBy": "rosh-k"
   },
   {
@@ -10046,10 +10516,11 @@
     "freshdesk",
     "chatwoot",
     "gorgias",
-    "tidio"
+    "tidio",
+    "wacrm"
    ],
    "firstPublished": "2026-10-17",
-   "contentUpdatedAt": "2026-10-17",
+   "contentUpdatedAt": "2026-12-09",
    "reviewedBy": "rosh-k"
   },
   {
@@ -10134,10 +10605,12 @@
     "itsaplan",
     "kanzo",
     "tuff",
-    "paca"
+    "paca",
+    "frostbyte",
+    "clara"
    ],
    "firstPublished": "2026-10-18",
-   "contentUpdatedAt": "2026-12-02",
+   "contentUpdatedAt": "2026-12-09",
    "reviewedBy": "rosh-k"
   }
  ],

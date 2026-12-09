@@ -1,0 +1,118 @@
+#SNAPSHOT {"url":"https://www.magicpatterns.com/pricing","finalUrl":"https://www.magicpatterns.com/pricing","fetchedAt":"2026-12-09T04:34:50.507Z","method":"playwright","region":"us","currency":"USD","http":200,"sha256":"645968e6bce4978f7f1f93479b281d77c7e66454ee990fc02b5d5f32dc2c5ba0"}
+Product
+Enterprise
+Customers
+Pricing
+Login
+Get a demo
+Start for Free
+Unlimited seats on every plan.
+Start free then pay for what you build.
+Start for free
+Annual (15% off)
+Monthly
+Annual (15% off)
+Monthly
+Starter
+Create and collaborate with your team in one workspace.
+$20
+per month
+billed monthly
+1,000 monthly credits
+Features included:
+Unlimited team members
+Design systems
+Magic Patterns MCP
+Sync with GitHub
+Shared workspace credits
+User roles & permissions
+Credit rollovers
+Custom domains
+Remove watermark on preview
+Get Starter
+Business
+Most popular
+More visibility and control for growing teams.
+$100
+per month
+billed monthly
+5,000 monthly credits
+All Starter features, plus:
+Unlimited team members
+Shared workspace templates
+Usage reporting
+Dedicated Slack or Microsoft Teams channel
+Get Business
+Enterprise
+Advanced security, governance, and support at scale.
+Custom
+All Business features, plus:
+Unlimited team members
+Per-user credit allocations
+Single sign-on (SSO)
+SCIM & Access Controls
+Advanced design systems support
+Priority support
+Dedicated account manager
+Custom SLAs
+Custom invoicing
+Contact sales
+On-Demand Usage
+When your monthly credits run out, paid plans can utilize on-demand usage to keep prompting. Additional credits are billed at a fixed per-credit rate with pay-as-you-go billing on your next invoice.
+Backed by enterprise-grade security
+We're SOC 2 and ISO 27001 certified and include Fortune 100 companies amongst our customers. Visit our Trust Center for more details.
+Are you an AI agent? See pricing
+USED BY 500,000+ OTHER TEAMS
+Read the case study
+Read the case study
+Read the case study
+Read the case study
+Read the case study
+Read the case study
+Read the case study
+FAQ
+How do I pick the right plan?
+Do you charge per seat?
+What is a "credit"?
+Why isn't Magic Patterns completely free?
+Do you offer a free tier?
+Do I need a credit card to start?
+Can I change plans anytime?
+Do unused credits roll over?
+How can I cancel my plan?
+Is my data used to train AI models?
+I have more questions.
+Try Magic Patterns for free
+Prototype product ideas in seconds, no code required.
+Get Started for Free
+Request a quote
+Build the best version of your product.
+PRODUCT
+Pricing
+Enterprise
+Design Systems
+AI Prototype Generator
+Customers
+Changelog
+Status
+RESOURCES
+Documentation
+Prompting Guide
+Brand Guidelines
+Support
+Magic Patterns vs Claude Design
+COMPANY
+Careers
+Ambassadors
+Blog
+LEGAL
+Privacy
+Terms
+Security
+Trust Center
+© North Park Labs, Inc. 2026
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@type":"Organization","@id":"https://www.magicpatterns.com/#organization","name":"Magic Patterns","url":"https://www.magicpatterns.com/","logo":{"@type":"ImageObject","@id":"https://www.magicpatterns.com/#logo","url":"https://www.magicpatterns.com/magicpatterns_logo_light.svg","contentUrl":"https://www.magicpatterns.com/magicpatterns_logo_light.svg","caption":"Magic Patterns logo"},"description":"Magic Patterns is an AI design platform that helps teams generate interactive, production-ready interfaces from prompts, user stories, or screenshots.","sameAs":["https://x.com/magicpatterns","https://www.linkedin.com/company/magicpatterns/","https://github.com/magicpatterns","https://www.youtube.com/channel/UCcwtacSuKB8itMDMIfkkuHQ"],"contactPoint":[{"@type":"ContactPoint","contactType":"sales","url":"https://cal.com/team/magicpatterns/book-a-call","availableLanguage":["en-US"]}],"address":{"@type":"PostalAddress","addressCountry":"US"}}
+{"@context":"https://schema.org","@type":"Product","@id":"https://www.magicpatterns.com/pricing#product","name":"Magic Patterns","url":"https://www.magicpatterns.com/pricing","description":"AI prototyping and UI design. Unlimited seats on every plan, priced by monthly credits.","brand":{"@type":"Brand","name":"Magic Patterns"},"offers":[{"@type":"Offer","name":"Free","price":0,"priceCurrency":"USD","url":"https://www.magicpatterns.com/signup"},{"@type":"Offer","name":"Starter: 1,000 monthly credits","price":20,"priceCurrency":"USD","url":"https://www.magicpatterns.com/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":20,"priceCurrency":"USD","unitCode":"MON","referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"MON"}}},{"@type":"Offer","name":"Starter: 2,500 monthly credits","price":50,"priceCurrency":"USD","url":"https://www.magicpatterns.com/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":50,"priceCurrency":"USD","unitCode":"MON","referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"MON"}}},{"@type":"Offer","name":"Business: 5,000 monthly credits","price":100,"priceCurrency":"USD","url":"https://www.magicpatterns.com/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":100,"priceCurrency":"USD","unitCode":"MON","referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"MON"}}},{"@type":"Offer","name":"Business: 10,000 monthly credits","price":200,"priceCurrency":"USD","url":"https://www.magicpatterns.com/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":200,"priceCurrency":"USD","unitCode":"MON","referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"MON"}}},{"@type":"Offer","name":"Business: 20,000 monthly credits","price":400,"priceCurrency":"USD","url":"https://www.magicpatterns.com/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":400,"priceCurrency":"USD","unitCode":"MON","referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"MON"}}},{"@type":"Offer","name":"Business: 30,000 monthly credits","price":600,"priceCurrency":"USD","url":"https://www.magicpatterns.com/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":600,"priceCurrency":"USD","unitCode":"MON","referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"MON"}}},{"@type":"Offer","name":"Business: 40,000 monthly credits","price":800,"priceCurrency":"USD","url":"https://www.magicpatterns.com/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":800,"priceCurrency":"USD","unitCode":"MON","referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"MON"}}},{"@type":"Offer","name":"Business: 50,000 monthly credits","price":1000,"priceCurrency":"USD","url":"https://www.magicpatterns.com/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":1000,"priceCurrency":"USD","unitCode":"MON","referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"MON"}}},{"@type":"Offer","name":"Business: 75,000 monthly credits","price":1500,"priceCurrency":"USD","url":"https://www.magicpatterns.com/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":1500,"priceCurrency":"USD","unitCode":"MON","referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"MON"}}},{"@type":"Offer","name":"Business: 100,000 monthly credits","price":2000,"priceCurrency":"USD","url":"https://www.magicpatterns.com/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":2000,"priceCurrency":"USD","unitCode":"MON","referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"MON"}}}]}
+{"@context":"https://schema.org","@type":"FAQPage","@id":"https://www.magicpatterns.com/pricing#faq","url":"https://www.magicpatterns.com/pricing","mainEntity":[{"@type":"Question","name":"How do I pick the right plan?","acceptedAnswer":{"@type":"Answer","text":"We've designed each plan around the features that fit where you are. The best place to start is matching your needs to the right tier.Here's what's included in each plan:Free — A low risk way to learn and experiment with Magic Patterns. Comes with monthly free credits, design systems, the Magic Patterns MCP, and GitHub sync.Starter — One shared workspace for your team. Includes everything in Free, plus shared workspace credits, unlimited team members, user roles and permissions, credit rollovers, on-demand usage, custom domains, and removing the watermark on preview. Pick a monthly credit tier of 1,000 or 2,500 credits.Business — For teams that need a larger shared pool. Includes everything in Starter, plus shared workspace templates, usage reporting, and a dedicated Slack or Microsoft Teams channel. Pick a monthly credit tier from 5,000 to 100,000 credits.Enterprise (custom pricing with annual commitment) — For product teams running at scale. Includes everything in Business, plus per-user credit allocations, single sign-on (SSO), SCIM and access controls, advanced design systems support, priority support, a dedicated account manager, custom SLAs, and custom invoicing.Every paid plan lets you pick the credit tier that fits, and you can change it at any time. If you need more than your monthly credits, turn on on-demand usage."}},{"@type":"Question","name":"Do you charge per seat?","acceptedAnswer":{"@type":"Answer","text":"No. Workspaces support unlimited members on all plans, and plans are priced by the credits they include, not by seats. Inviting more people doesn't change your subscription cost, but does allow them access to use the workspaces' credits."}},{"@type":"Question","name":"What is a \"credit\"?","acceptedAnswer":{"@type":"Answer","text":"Credits scale with the complexity of each request. A simple color change costs less than generating a full multi-page prototype. You can track your credit balance and usage anytime from the settings dashboard. No credits are needed for \"Fix with AI,\" visual edits, and retries."}},{"@type":"Question","name":"Why isn't Magic Patterns completely free?","acceptedAnswer":{"@type":"Answer","text":"Every AI generation costs us money under the hood. To grow sustainably, we offer a free tier to get you started and then offer paid plans for those who want more credits."}},{"@type":"Question","name":"Do you offer a free tier?","acceptedAnswer":{"@type":"Answer","text":"Yes, we offer a free tier. But unfortunately, every AI interaction costs us money under the hood, so it's limited."}},{"@type":"Question","name":"Do I need a credit card to start?","acceptedAnswer":{"@type":"Answer","text":"No. The Free tier needs no card and includes a free credit allotment so you can build before you ever pay."}},{"@type":"Question","name":"Can I change plans anytime?","acceptedAnswer":{"@type":"Answer","text":"Yes. Monthly plans have no long-term commitment, so you can upgrade or downgrade whenever your needs change."}},{"@type":"Question","name":"Do unused credits roll over?","acceptedAnswer":{"@type":"Answer","text":"Yes! We believe that's only fair. Unused *monthly* credits roll over to the next month and expire after 1 month. Example: if your subscription for 100 credits started on August 15th, and you have 50 monthly credits leftover on September 15th, they will roll over to the next month, so you would have 150 credits (100 + 50) on the 16th. If you do use those 50 credits from August by Sept 15th, those 50 credits will expire."}},{"@type":"Question","name":"How can I cancel my plan?","acceptedAnswer":{"@type":"Answer","text":"It is important to us that cancelling is as easy as upgrading. You can cancel your plan at any time, completely self-serve. Once logged in, navigate to the \"Billing & Subscription\" option in the account dropdown (by clicking on your profile picture) and then click \"Manage.\" If you need any help, please do not hesitate to chat with our support team or email us at support@magicpatterns.com. We want you to have a good experience!"}},{"@type":"Question","name":"Is my data used to train AI models?","acceptedAnswer":{"@type":"Answer","text":"No. We do not use customer data to train AI models on any plan."}},{"@type":"Question","name":"I have more questions.","acceptedAnswer":{"@type":"Answer","text":"Feel free to message our support team."}}]}

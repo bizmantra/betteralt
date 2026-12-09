@@ -1,0 +1,294 @@
+#SNAPSHOT {"url":"https://github.com/Guitarist-Tools/guitarist.tools","finalUrl":"https://github.com/Guitarist-Tools/guitarist.tools","fetchedAt":"2026-12-09T04:34:36.461Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"0b009d43a494ec53b706054d05c5188550c02953025c2e0b5c0a5f237ac55f44"}
+GitHub - Guitarist-Tools/guitarist.tools · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ Guitarist-Tools
+ guitarist.tools
+ Repository navigation
+ Code
+ Issues
+ 2
+  ( 2 )
+ Pull requests
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ guitarist.tools
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 22
+  ( 22
+)
+ Star 213
+  ( 213
+)
+ You must be signed in to star a repository
+ About
+ guitarist.tools/
+ Resources
+ Readme
+ MIT license
+ Contributing
+ Contributing
+ Activity
+ Custom properties
+ Stars
+ 213 stars
+ Watchers
+ 3 watching
+ Forks
+ 22 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 253 Commits
+ 253 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .agents/
+ skills
+ .agents/
+ skills
+ .cargo
+ .cargo
+ .github/
+ workflows
+ .github/
+ workflows
+ crates
+ crates
+ docs/
+ screenshots/
+ v2.14.0
+ docs/
+ screenshots/
+ v2.14.0
+ e2e-desktop
+ e2e-desktop
+ e2e
+ e2e
+ public
+ public
+ scripts
+ scripts
+ src-tauri
+ src-tauri
+ src
+ src
+ .gitattributes
+ .gitattributes
+ .gitignore
+ .gitignore
+ AGENTS.md
+ AGENTS.md
+ CONTRIBUTING.md
+ CONTRIBUTING.md
+ LICENSE
+ LICENSE
+ README.md
+ README.md
+ app.html
+ app.html
+ eslint.config.js
+ eslint.config.js
+ index.html
+ index.html
+ package-lock.json
+ package-lock.json
+ package.json
+ package.json
+ playwright.config.ts
+ playwright.config.ts
+ rust-toolchain.toml
+ rust-toolchain.toml
+ rustfmt.toml
+ rustfmt.toml
+ shell.nix
+ shell.nix
+ spec.md
+ spec.md
+ tsconfig.json
+ tsconfig.json
+ vite.config.ts
+ vite.config.ts
+ vitest.config.ts
+ vitest.config.ts
+ View all files
+ Repository files navigation
+ README
+ Contributing
+ MIT license
+ More items
+ guitarist.tools
+ A free, local-first guitar practice studio, tablature workstation, Neural Amp Modeler rig, and AI stem separator — available in 11 languages in your browser and as a native desktop app for macOS, Windows, and Linux .
+ Getting Started
+ Option 1: Use in the Browser (No Install)
+ Open guitarist.tools
+ in Chrome, Edge, Safari, or Firefox.
+Everything runs locally in your browser: practice routines, statistics, live guitar drills (CAGED, Open & Barre Chords, Strumming, Call & Response, Galloping, Legato, Bending), Tab Builder & Player with Neural Amp Modeler tones, Rig Builder, and Chromatic Tuner.
+ Option 2: Install the Desktop App (Recommended) 
+ Download the latest installer for your OS from GitHub Releases
+ :
+ macOS (Apple Silicon & Intel): Download the .dmg , open it, and drag Guitarist Tools into Applications .
+ (First launch on macOS Sequoia 15+ if not Apple-notarized: run xattr -cr "/Applications/Guitarist Tools.app" , or allow it in System Settings → Privacy & Security → Open Anyway .) 
+ Windows (x64): Download and run the .exe (NSIS) or .msi installer, or download the *_x64-portable.zip archive to extract and run Guitarist Tools.exe without installing (stores all data in a local data/ folder beside the executable).
+ (First launch on Windows: click More info → Run anyway if SmartScreen prompts for an unsigned binary. Portable ZIP requires the Microsoft Edge WebView2 Runtime, which is pre-installed on Windows 11 and updated Windows 10 systems.) 
+ Linux (x64): Download the .AppImage , .deb , or .rpm package.
+ (Upgrading an installed .deb on Ubuntu: run sudo apt install ./Guitarist.Tools_<version>_amd64.deb from a terminal instead of double-clicking in App Center.) 
+ The Desktop app adds native low-latency USB audio ( CoreAudio / WASAPI / ALSA ) across every input tool, Play Live native amp/cab/14-pedal play-through in Rig Builder, and Songs Studio local stem separation with synced tabs and play-along video recording.
+ First 5 Minutes
+ Plug in your guitar (USB audio interface, amp modeler, or mic) and pick your device in Settings → Audio Interface (6-, 7-, and 8-string tunings supported).
+ Build a routine in Practice → Builder , run sessions from Today , and track streaks and BPM progress in Statistics .
+ Practice tabs & tone in Tabs (loop sections at 25%–150% , export vector PDFs) or jam live through Neural Amp Modeler + cab IRs + pedals in Rig Builder → Play Live (Desktop) .
+ Back up or sync anytime in Settings via 1-click JSON export/import. All data stays on your device.
+ Optional Local Features
+ Core practice tools, tabs, Rig Builder, and live audio work immediately with zero extra installs (no Ollama, Python, or FFmpeg setup required).
+ Songs Studio (Stem Separation, Synced Tabs & Video Recording — Desktop)
+ Splits any audio/video song locally into Vocals, Drums, Bass, Guitar, Piano, and Other stems with automatic tempo/beat mapping, synced tabs with draggable loop regions, and zero-dropout play-along video recording.
+ Open Songs and click Install Extraction Engine — downloads a self-contained Python 3.12 runtime and open-source stem/beat models automatically into your Desktop data folder.
+ Linux GPU acceleration: uses the pre-built SHA-256-verified CPU Studio Runtime Pack by default for fast setup. To install GPU-aware PyTorch wheels via uv instead, launch with UV_TORCH_BACKEND=auto (or e.g. UV_TORCH_BACKEND=rocm7.2 / cu130 ) before setup; cpu keeps the pre-built pack.
+ Scanned PDF Tab Import (Optional) 
+ Text-based tab PDFs import offline out of the box. For scanned/image PDFs, optionally add a Gemini API key in Settings (stored locally on your device only).
+ Contributing
+ Interested in fixing bugs, improving DSP/audio accuracy, or adding features? Read CONTRIBUTING.md
+ for the architecture overview, local dev setup, and testing checklist.
+ About
+ guitarist.tools/
+ Resources
+ Readme
+ MIT license
+ Contributing
+ Contributing
+ Activity
+ Custom properties
+ Stars
+ 213 stars
+ Watchers
+ 3 watching
+ Forks
+ 22 
+ forks
+ Report repository
+ Releases
+ Packages
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

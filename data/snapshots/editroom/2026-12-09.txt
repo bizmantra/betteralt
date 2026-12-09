@@ -1,0 +1,281 @@
+#SNAPSHOT {"url":"https://github.com/robbietilton/Editroom","finalUrl":"https://github.com/robbietilton/Editroom","fetchedAt":"2026-12-09T04:34:35.440Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"5a4f5321758f434c1aedfd6da9627bd340412b5e66ca1435463c3e36ecc69c46"}
+GitHub - robbietilton/Editroom: Fast and powerful video editing for Mac · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ robbietilton
+ Editroom
+ Repository navigation
+ Code
+ Issues
+ 4
+  ( 4 )
+ Pull requests
+ 1
+  ( 1 )
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ Editroom
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 303
+  ( 303
+)
+ Star 2.3k
+  ( 2.3k
+)
+ You must be signed in to star a repository
+ About
+ Fast and powerful video editing for Mac
+ robbietilton.com/editroom
+ Resources
+ Readme
+ MIT license
+ Activity
+ Stars
+ 2.3k stars
+ Watchers
+ 6 watching
+ Forks
+ 303 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 594 Commits
+ 594 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .githooks
+ .githooks
+ Editroom.xcodeproj
+ Editroom.xcodeproj
+ Editroom
+ Editroom
+ Vendor/
+ ffmpeg
+ Vendor/
+ ffmpeg
+ design
+ design
+ docs
+ docs
+ scripts
+ scripts
+ .gitignore
+ .gitignore
+ Info.plist
+ Info.plist
+ LICENSE
+ LICENSE
+ README.md
+ README.md
+ appcast.xml
+ appcast.xml
+ View all files
+ Repository files navigation
+ README
+ MIT license
+ More items
+ Editroom
+ Fast and powerful video editing for Mac. Free, open source, and always yours.
+ Editroom has the pro editing tools you need — color grading, speed ramps, transitions, audio mixing, loudness targets and exports in any shape — in a 7.5 MB app that plays 4K in realtime, with no proxies or buffering. Say what you want and watch Claude, ChatGPT or your Mac cut it for you.
+ Because it's open source, you can download the Xcode project and add, remove, or modify any feature to fit your workflow.
+ Installation
+ Download the latest release from GitHub Releases
+, open the DMG and drag Editroom to Applications. Editroom checks for updates itself (Editroom › Check for Updates…).
+ Features
+ Editing
+ Sharp from edit to export in 4K, in realtime: no lag, buffering, or proxies
+ Opens any format: iPhone, Canon, Sony, Nikon and Fuji footage, and files macOS can't open itself (MXF, MKV, WebM…)
+ Markers and in/out points, to mark the moments that matter and work on or export just part of your edit
+ Split, ripple delete, close gaps, detach audio, duplicate, freeze frame and reverse
+ Text and solids, on as many video and audio tracks as you need
+ Transparent video overlays (ProRes 4444 and HEVC with alpha) in playback, scrubbing and export
+ Editable keyboard shortcuts
+ Color
+ Color grading: load your own LUTs or pick a look, then fine-tune exposure, contrast, white balance and saturation
+ Copy a grade from one clip and paste it onto others
+ Speed and transitions
+ Speed ramps: slow down part of a clip, then ease back to normal speed
+ Dissolve, dip to black or wipe between clips
+ Fade picture and sound in and out, with a choice of curves
+ Audio
+ Cut to the beat: cuts land on the beat of your music automatically
+ Solo, mute and set levels per track, with meters and waveforms
+ Even out audio levels across clips
+ Equalizer on any sound clip: presets like Clearer Voice and Background Music, or set Bass, Mid and Treble yourself
+ Voice Isolation: keep the voice and take out background noise
+ Export
+ Loudness targets: export at the right level for YouTube, podcasts or broadcast (-14 LUFS and others), no audio know-how needed
+ Export any shape: turn one edit into vertical, square or portrait, and choose what stays in frame
+ Find any moment
+ Search for what's in a clip: people, places and things (beach, car, night, laughing, dog…)
+ Every clip is transcribed, so you can search what was said
+ Magic
+ Say what you want, and watch it get cut. Type a request like "Make an intro montage from the best moments. Cut to the beat. Slow-mo on @birthday-party when cake is thrown" and pick who does the work:
+ Claude — uses your Claude plan, through the Claude app
+ ChatGPT — uses your ChatGPT plan, through ChatGPT or Codex
+ Local — runs entirely on your Mac with Apple's on-device model, with nothing sent anywhere
+ Mention a clip with @ or point at the playhead with @playhead . Every Magic edit can be undone.
+ Works with AI agents
+ Claude and ChatGPT can edit an open project directly over MCP, with their own cursor on the timeline. Connect them in Settings › Magic; no API keys needed.
+ Requirements
+ macOS 14 or later on a Mac with Apple silicon
+ Magic's Local option needs Apple Intelligence (macOS 26 or later)
+ Magic's Claude and ChatGPT options need the Claude app, or ChatGPT / Codex, signed in to your plan
+ Xcode 26 or later (to build from source)
+ Building
+ Open Editroom.xcodeproj and run the Editroom scheme.
+ Releasing
+ scripts/release.sh builds a Release version, signs it with Developer ID, notarizes and staples it, and packages it into dist/Editroom-<version>.dmg . scripts/publish.sh then creates the GitHub Release and updates the Sparkle feed ( appcast.xml ).
+ They need, all kept outside this repository:
+ a Developer ID Application certificate in the login keychain
+ notarization credentials saved with xcrun notarytool store-credentials "editroom-notary" … 
+ the Sparkle signing key in the login keychain ( generate_keys --account editroom )
+ create-dmg 
+ ( brew install create-dmg ) and gh 
+ License
+ MIT — see LICENSE
+.
+ Editroom includes FFmpeg
+ 9.1, licensed under the GNU LGPL 2.1 or later, which it runs as a separate program to open formats macOS can't. See Vendor/ffmpeg
+ for its source and build options. Updates are handled by Sparkle
+ (MIT).
+ About
+ Fast and powerful video editing for Mac
+ robbietilton.com/editroom
+ Resources
+ Readme
+ MIT license
+ Activity
+ Stars
+ 2.3k stars
+ Watchers
+ 6 watching
+ Forks
+ 303 
+ forks
+ Report repository
+ Releases
+ Packages
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.
