@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T03:57:13.216Z",
+ "generatedAt": "2026-12-10T04:03:31.320Z",
  "maxAgeDays": 14,
  "linkCheck": "293 links checked, 1 dead",
  "tools": {
@@ -696,8 +696,8 @@
   },
   "shopify-magic": {
    "verified": true,
-   "checkedAt": "2026-12-07",
-   "snapshot": "data/snapshots/shopify-magic/2026-12-07.txt"
+   "checkedAt": "2026-12-10",
+   "snapshot": "data/snapshots/shopify-magic/2026-12-10.txt"
   },
   "klaviyo": {
    "verified": true,
@@ -784,8 +784,8 @@
   },
   "tella": {
    "verified": true,
-   "checkedAt": "2026-12-07",
-   "snapshot": "data/snapshots/tella/2026-12-07.txt"
+   "checkedAt": "2026-12-10",
+   "snapshot": "data/snapshots/tella/2026-12-10.txt"
   },
   "krea": {
    "verified": true,

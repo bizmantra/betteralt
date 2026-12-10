@@ -4384,13 +4384,13 @@
     "paid"
    ],
    "pricing": {
-    "summary": "Included with Shopify plans; Shopify Basic ₹1,499/mo billed yearly (₹1,994/mo billed monthly)",
+    "summary": "Included with Shopify plans; Shopify Basic ₹1,800/mo billed yearly (₹1,994/mo billed monthly)",
     "hasFreePlan": false,
     "verified": true,
     "sourceUrl": "https://www.shopify.com/pricing",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-10",
     "currency": "INR",
-    "lastChangedAt": "2026-12-07",
+    "lastChangedAt": "2026-12-10",
     "fromBilling": "annual"
    },
    "openSource": null,
@@ -4961,14 +4961,14 @@
     "paid"
    ],
    "pricing": {
-    "summary": "Pro $13/user/mo, Premium $19/user/mo (billed annually)",
-    "fromUsdMonthly": 13,
+    "summary": "Pro $16/user/mo, Premium $24/user/mo (billed annually)",
+    "fromUsdMonthly": 16,
     "hasFreePlan": null,
     "verified": true,
     "sourceUrl": "https://www.tella.tv/pricing",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-10",
     "currency": "USD",
-    "lastChangedAt": "2026-10-18",
+    "lastChangedAt": "2026-12-10",
     "fromBilling": "annual"
    },
    "openSource": null,
@@ -11284,6 +11284,42 @@
     "before": "data/snapshots/ideogram/2026-12-07.txt",
     "after": "data/snapshots/ideogram/2026-12-10.txt",
     "note": "Monthly prices unchanged (Plus $20, Pro $60). Annual-billed prices rose: Plus $15 -> $16/mo (+6.7%), Pro $42 -> $48/mo (+14.3%). Two plans are new on the page: Max at $125/mo ($99/mo billed annually) and Team at $30/user/mo ($24/user/mo billed annually). Pay as you go is unchanged at 1¢/credit. Amounts are in USD."
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "slug": "tella",
+   "kind": "price increase",
+   "old": "Pro $13/user/mo, Premium $19/user/mo (billed annually)",
+   "new": "Pro $16/user/mo, Premium $24/user/mo (billed annually)",
+   "sourceUrl": "https://www.tella.tv/pricing",
+   "id": "2026-12-10-tella",
+   "region": "US",
+   "currency": "USD",
+   "plan": "Pro, Premium",
+   "type": "vendor_change",
+   "evidence": {
+    "before": "data/snapshots/tella/2026-12-07.txt",
+    "after": "data/snapshots/tella/2026-12-10.txt",
+    "note": "Annual-billed prices rose: Pro $13 -> $16/user/mo (+23%), Premium $19 -> $24/user/mo (+26%). The monthly prices on the page (Pro $16, Premium $24 per user/month) are unchanged, so annual and monthly are now the same. Amounts are in USD."
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "slug": "shopify-magic",
+   "kind": "price increase",
+   "old": "Included with Shopify plans; Shopify Basic ₹1,499/mo billed yearly (₹1,994/mo billed monthly)",
+   "new": "Included with Shopify plans; Shopify Basic ₹1,800/mo billed yearly (₹1,994/mo billed monthly)",
+   "sourceUrl": "https://www.shopify.com/pricing",
+   "id": "2026-12-10-shopify-magic",
+   "region": "IN",
+   "currency": "INR",
+   "plan": "Basic (billed yearly)",
+   "type": "vendor_change",
+   "evidence": {
+    "before": "data/snapshots/shopify-magic/2026-12-07.txt",
+    "after": "data/snapshots/shopify-magic/2026-12-10.txt",
+    "note": "Shopify's India page shows Basic at ₹1,800 a month billed yearly again (was ₹1,499, +20.1%), reversing the drop logged on 7 Dec 2026. Basic billed monthly (₹1,994) is unchanged. These are vendor-published INR prices: the page was served in INR on this run, so a USD reading was not available and no price was converted."
    }
   }
  ],
