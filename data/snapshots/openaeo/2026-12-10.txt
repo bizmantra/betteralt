@@ -1,0 +1,261 @@
+#SNAPSHOT {"url":"https://github.com/wespreadjam/openaeo","finalUrl":"https://github.com/wespreadjam/openaeo","fetchedAt":"2026-12-10T03:33:22.297Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"88332520c5bb521506013ce5db30b798e0a7ecd11b730b5f5ad86371a4319341"}
+GitHub - wespreadjam/openaeo · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ wespreadjam
+ openaeo
+ Repository navigation
+ Code
+ Issues
+ Pull requests
+ 5
+  ( 5 )
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ openaeo
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 122
+  ( 122
+)
+ Star 1.3k
+  ( 1.3k
+)
+ You must be signed in to star a repository
+ About
+ No description, website, or topics provided.
+ Resources
+ Readme
+ MIT license
+ Activity
+ Custom properties
+ Stars
+ 1.3k stars
+ Watchers
+ 1 watching
+ Forks
+ 122 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 31 Commits
+ 31 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .claude-plugin
+ .claude-plugin
+ knowledge
+ knowledge
+ skills/
+ openaeo
+ skills/
+ openaeo
+ .gitignore
+ .gitignore
+ LICENSE
+ LICENSE
+ README.md
+ README.md
+ View all files
+ Repository files navigation
+ README
+ MIT license
+ More items
+ OpenAEO
+ Free, open-source AEO: how to get your product recommended when buyers ask ChatGPT, Claude, Gemini, Perplexity, Copilot and Google AI what to use.
+ Two things live here:
+ A skill your coding agent runs: a full AEO audit of your product, done by hand with free tools ending in a ranked fix list.
+ A knowledge base : the method, case studies and playbooks behind it, written up from the audits we have run for founders at Jam
+. If you work with us further, book a call on the main website!
+ No API keys, no paid tools, no dashboard. MIT licensed.
+ The skill
+ Step
+ What happens
+ Prompts
+ Builds 20 to 30 questions your buyers ask AI, in their words and in your category's words, split by persona, budget, country, use case, "best X", "alternatives to", "X vs Y" and price. Branded questions stay out of the score.
+ Answers
+ Runs every question through Claude from a clean folder and gives you a paste pack for ChatGPT, Gemini, Perplexity, Google AI Mode, and Copilot. Three samples for the top questions so you can see the noise.
+ Score
+ Separates mentions, citations and actual recommendations. Records your position in each answer, share of voice against each competitor, competitors you weren't tracking, and questions where nobody gets recommended.
+ Accuracy
+ Checks what AI says about your prices, plans and features against your live site, catches answers that confuse you with another company, and traces each wrong claim to the page it came from.
+ Why competitors win
+ Compares the competitor pages AI cites with yours, checks what ranks on Google for the same questions, finds the lists, Reddit threads and YouTube videos that name competitors and not you, and lines up your profiles across the web.
+ Site
+ Checks robots.txt per host and key path for every AI crawler, whether your CDN blocks them anyway, pages that need JavaScript, prices as text, schema, canonicals, noindex tags, llms.txt and sitemaps.
+ Devtools
+ Tests whether a coding agent recommends your product, can install it from your docs alone, and what outdated code it writes from memory.
+ Fixes
+ A ranked fix list where every fix points to its evidence, then drafts: buyer-question pages, honest vs and alternatives pages, correction and outreach emails, profile text, docs updates. Edits your site's code on a branch if you say yes.
+ Measure
+ Sets up AI referral tracking in GA4 or PostHog, a "how did you hear about us" option and signup attribution.
+ Rerun
+ Saves everything so you can rerun the same questions after shipping and see what moved.
+ After the audit, open aeo/report.md for the ranked fixes and aeo/fixes/ for any pages, emails or edits you asked it to draft.
+ Install (Claude Code)
+ /plugin marketplace add wespreadjam/openaeo
+/plugin install openaeo@jam
+ Then ask: "run an OpenAEO audit for example.com". Or type /openaeo:openaeo .
+ From your terminal instead:
+ claude plugin marketplace add wespreadjam/openaeo
+claude plugin install openaeo@jam 
+ Other agents: clone this repo, point your agent at skills/openaeo/SKILL.md and ask it to follow it. The helper scripts need Python 3 and nothing else. Their tests: python3 -I skills/openaeo/scripts/tests/test_scripts.py .
+ The knowledge base
+ Everything in knowledge/ 
+ works without the skill. Read it, copy it, use it for your clients.
+ Folder
+ What's in it
+ knowledge/method/ 
+ How to build the question set, collect and score answers, find the competitors AI actually picks, check your site, decide what to fix, keep content honest, track over time, measure traffic and avoid fooling yourself. Plus templates: a prompt worksheet, answer and scoring sheets, an action card and a rerun log.
+ knowledge/playbooks/ 
+ Step-by-step how-tos: the 13 most common findings as a checklist, fixing wrong facts, buyer-question pages, comparison and alternatives pages, getting onto the lists AI cites, picking your first 20 pages, the devtool playbook, and writing an audit someone can act on.
+ knowledge/case-studies/ 
+ What we found auditing real companies, what we recommended and what moved. Public customers are named; everyone else is anonymised and grouped by pattern.
+ Start with the common findings checklist
+ if you only have an hour.
+ What it doesn't do
+ The skill is one careful pass. It doesn't run hundreds of questions on a schedule, collect answers from every engine automatically, keep history and charts, or write and open pull requests for the fixes while you sleep. If you want that, it's what Jam
+ does (every plan starts with a 14-day free trial), and if you ask about it, the skill can set Jam up with your exact questions and competitors in one link. The report ends with one short note, labeled as an ad, that says Jam made this skill.
+ Contributing
+ Issues and pull requests are welcome: fixes to the method, new checks, new playbooks, and corrections when an engine changes how it behaves. Please keep examples anonymised unless the company has agreed to be named.
+ License
+ MIT
+ About
+ No description, website, or topics provided.
+ Resources
+ Readme
+ MIT license
+ Activity
+ Custom properties
+ Stars
+ 1.3k stars
+ Watchers
+ 1 watching
+ Forks
+ 122 
+ forks
+ Report repository
+ Releases
+ Packages
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

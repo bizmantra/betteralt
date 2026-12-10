@@ -1,0 +1,452 @@
+#SNAPSHOT {"url":"https://github.com/sai2fast/zword","finalUrl":"https://github.com/sai2fast/zword","fetchedAt":"2026-12-10T03:33:21.787Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"a3f3496fbbc1248a6f5405a41bbd48ad8f38c00ec3098a523ccd4c2e00b5faae"}
+GitHub - sai2fast/zword: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ sai2fast
+ zword
+ Repository navigation
+ Code
+ Issues
+ 15
+  ( 15 )
+ Pull requests
+ 16
+  ( 16 )
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ zword
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 225
+  ( 225
+)
+ Star 1.9k
+  ( 1.9k
+)
+ You must be signed in to star a repository
+ About
+ The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+ zword.to/
+ Resources
+ Readme
+ Apache-2.0 license
+ Security policy
+ Security policy
+ Activity
+ Stars
+ 1.9k stars
+ Watchers
+ 11 watching
+ Forks
+ 225 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 6 Commits
+ 6 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .cargo
+ .cargo
+ .github/
+ workflows
+ .github/
+ workflows
+ assets
+ assets
+ benchmarks
+ benchmarks
+ docs
+ docs
+ examples
+ examples
+ fuzz-local
+ fuzz-local
+ fuzz
+ fuzz
+ include
+ include
+ licenses
+ licenses
+ scripts
+ scripts
+ src
+ src
+ tests
+ tests
+ tools
+ tools
+ .gitattributes
+ .gitattributes
+ .gitignore
+ .gitignore
+ CHANGELOG.md
+ CHANGELOG.md
+ Cargo.lock
+ Cargo.lock
+ Cargo.toml
+ Cargo.toml
+ LICENSE
+ LICENSE
+ README.md
+ README.md
+ SECURITY.md
+ SECURITY.md
+ build-commit.txt
+ build-commit.txt
+ build.rs
+ build.rs
+ deny.toml
+ deny.toml
+ rust-toolchain.toml
+ rust-toolchain.toml
+ View all files
+ Repository files navigation
+ README
+ Apache-2.0 license
+ Security
+ More items
+ The reverse engineering engine built for AI agents. 
+ Decompile whole binaries in seconds. Every answer is backed by the original bytes.
+ Quick start
+ ·
+ Agents
+ ·
+ Terminal
+ ·
+ Formats
+ ·
+ Benchmarks
+ ·
+ Docs
+ Zword reads executables, libraries, firmware and app packages. It finds their functions, follows every reference and decompiles machine code to clean, typed C. Point your agent at a binary and ask what it does. You get the function, its callers, its pseudocode and the evidence behind each answer, all in one call.
+ It ships as two binaries with no runtime to install: zword for the terminal and scripts, and zword-mcp , an MCP server that many agents can share at once.
+ Why Zword
+ ⚡ Whole-binary speed. Zword decompiles every function in a 12,000-function binary in under 7 seconds. Across five real-world binaries it turned 34,063 functions into pseudocode in 18 seconds, and not one failed.
+ 🧠 Built for agents from day one. MCP is native here, not bolted on. Agents get one-call tools for find, decompile, callers, strings and diffs. Answers are compact and come back in pages, so even huge functions fit a model's context. Many agents can share one server, and an interrupted sweep picks up where it stopped.
+ 🔍 Answers you can trust. Every answer says what was read directly from the file and what was inferred. Each function carries an explicit complete or partial status, and pseudocode cites the original instructions. On every gate run, more than 300 decompiled functions are recompiled and executed against the original binaries.
+ 📖 Pseudocode people actually read. Measured function by function against Ghidra 12.2, Zword's output wins 53 to 33 , with 18 ties. It has 35% fewer goto s, 78% fewer unknown values and no DAT_ placeholder names. It names imports, strings and globals, prints recovered struct definitions, and infers void returns.
+ 📦 Goes where the code lives. Zword works inside IPSWs, kernelcaches, dyld shared caches, APKs, IPAs, disk images and console packages. It keeps each piece's original coordinates, so every answer points back to the exact bytes.
+ 🦀 One Rust binary. No JVM, no Python and no project setup. Run it on Linux, macOS or Windows, on a laptop, in CI or in a container.
+ Benchmarks
+ The task was to analyse each binary and decompile every function in it. Across eight real binaries, Zword finished all of them in 61 seconds . Ghidra 12.2, in its fastest headless configuration, took 39 minutes . Zword never needed more than 57 MB of memory; Ghidra peaked at 2.9 GB. Both ran on the same machine, sandboxed and pinned to one CPU core. The full table is in benchmarks/results/ghidra-compare-3
+; those runs used the November 2026 build 3a7c67b8 , and measurements of the 0.2 releases are in progress.
+ The other open-source decompilers are slower still. Decompiling every function took radare2 and rizin between 34 seconds and 15 minutes of CPU time per binary; Zword took 0.4 to 20 seconds on the same binaries ( full comparison
+).
+ Zword vs Borer vs Ghidra
+ Same eight binaries, same machine, same sandbox, one core each. Zword decompiles every function 5.4 times faster than Borer and 39 times faster than Ghidra , with a fifth of Borer's memory and a fortieth of Ghidra's . It also produces more correct code: when decompiled functions are recompiled and run against the original machine code, 1,203 of 1,600 of Zword's agree on every input, against Ghidra's 974 and Borer's 918. On the agent questions (find a function, follow cross-references, decompile), Zword answers all 47 correctly, each in a single call.
+ What this changes in a real engagement
+ Triage a whole target before your coffee cools. shell32.dll has 34,000 functions. Zword decompiles all of them in 21 seconds; Ghidra takes 11 minutes. Your first look at a new firmware image, app or malware family starts with every function already readable.
+ Answers while you're still thinking. Zword answers its first question on a fresh binary in about a tenth of a second, with no project to create and no auto-analysis to wait for. An agent can ask hundreds of questions in the time a GUI tool spends loading.
+ Run it anywhere, many at once. At about 60 MB a binary, a laptop runs dozens of analyses side by side, and a standard CI runner can check every build. Ghidra needs between half a gigabyte and 3 GB for each one.
+ Diff every release, not just the big ones. Re-decompiling a new version takes seconds, so patch diffing and regression hunting can cover every build.
+ Lower bills at scale. 39 times less CPU time means 39 times fewer machine-hours when you sweep thousands of samples in the cloud.
+ Pseudocode readability against Ghidra 12.2. The test set is 105 functions from five real binaries: GNU tar, Python 3.12, notepad.exe, ntdll.dll and an Apple arm64 Mach-O. Each function is scored on lines, goto s, casts, untyped declarations, raw addresses and unknown values.
+ Zword
+ Ghidra 12.2
+ Functions won 
+ 53 
+ 33
+ Ties
+ 18
+ 18
+ goto statements
+ 92 
+ 142
+ Labels
+ 36 
+ 100
+ Unknown values
+ 22 
+ 102
+ DAT_ placeholder names
+ 0 
+ 248
+ Total nesting depth
+ 159 
+ 244
+ Median function length (lines)
+ 17 
+ 21.5
+ Whole-binary decompilation. Every function, one command, timed end to end:
+ Binary
+ Functions
+ Time
+ Failed
+ GNU tar (ELF x64)
+ 1,038
+ 0.96 s
+ 0
+ notepad.exe (PE x64)
+ 522
+ 0.61 s
+ 0
+ ntdll.dll (PE x64)
+ 6,351
+ 4.12 s
+ 0
+ Python 3.12 (ELF x64, stripped)
+ 12,247
+ 6.71 s
+ 0
+ Apple Mach-O (arm64)
+ 13,905
+ 5.94 s
+ 0
+ Checked by execution. On every gate run, decompiled functions from tar and notepad are recompiled and run against the original binaries: 311 of them pass.
+ These numbers come from the release-candidate build, measured on Linux with 32 CPUs. Method, metric definitions and the reproduction command are in benchmarks/scorecard
+. The evidence and corpus policy for published comparisons is in Benchmarks
+.
+ Quick start
+ Download a prebuilt package. There is one archive each for Linux, Windows and macOS, on x86-64 and ARM64, with zword , zword-mcp and the guides inside. Pick your archive and verify it
+, extract it, and put the folder on your PATH .
+ zword-mcp setup #
+ adds Zword to Claude Code, Claude Desktop and Cursor
+ Or build from source. This needs Rust 1.98 or newer. On Windows, use the Visual Studio C++ Build Tools or MinGW-w64. Every platform is covered in docs/install.md
+.
+ cargo install --locked --path .
+ --bin zword --bin zword-mcp
+zword-mcp setup 
+ Then ask your agent: "What does the function that calls CreateFileW in app.exe do?" 
+ Not sure what a file is? Start with an unfamiliar file
+ shows how to inspect it before choosing an analysis tool.
+ Use it from your agent
+ zword-mcp setup finds the MCP clients installed on your machine. It creates a store ( ~/zword/store ) and a samples folder ( ~/zword/samples ), then registers Zword with each client. It never overwrites an existing entry without --force , it backs up any file it changes, and it never touches the network. --print previews the changes without writing anything.
+ To register Zword with Claude Code by hand:
+ claude mcp add zword -- /abs/path/zword-mcp --store /abs/path/zword-store --import-root /abs/path/samples 
+ What your agent can ask 
+ Question
+ Tool call
+ Where is a function, and is it exported?
+ find_function {"path":"app.exe","name":"CreateFileW"} 
+ Which function contains this address?
+ function_at {"path":"app.exe","address":"0x14000ca5c"} 
+ Decompile it
+ decompile {"path":"app.exe","name":"main"} 
+ Who calls it, and what does each caller do?
+ callers {"path":"app.exe","name":"CreateFileW","decompile_rows":2} 
+ What does each caller pass in?
+ caller_args {"path":"app.exe","name":"CreateFileW","arg":1} 
+ Which code uses this string?
+ find_string {"path":"app.exe","text":"usage:","decompile_rows":1} 
+ Objective-C or Swift classes
+ metadata {"path":"App","kind":"classes"} 
+ C++ classes, vtables and virtual calls
+ list_classes {"path":"app.exe"} , then read_class {"path":"app.exe","class":"CShellView"} 
+ A function inside an IPSW, kernelcache or dyld cache
+ decompile {"path":"iPhone.ipsw","image":"kernelcache.release.v53!com.apple.kernel","name":"_read"} 
+ What changed between two versions?
+ diff_binaries {"old_path":"app-1.0.exe","new_path":"app-1.1.exe","view":"changed"} 
+ Search bytes, instructions or constants
+ search_bytes , search_instructions {"pattern":"call ->CreateFileW"} , search_constants {"name":"crc32"} 
+ Run a decoder on these bytes
+ emulate_function {"path":"app.exe","name":"decode","args":["hex:1f2e3d","3","buf:64"]} 
+ Use my PDB, DWARF or struct definitions (embedded DWARF and a matching PDB load on first decompile; debug_info: false opts out)
+ load_debug_info , define_types , apply_type 
+ Name library functions in a stripped static binary
+ apply_signatures {"path":"server"} , then signature_matches 
+ Rename things and keep the names
+ annotate {"path":"app.exe","edits":[{"kind":"function_name","address":"0x140001000","value":"parse_header"}]} 
+ Break on a function in the running program
+ debug_open , debug_breakpoint {"function":"parse"} , debug_run 
+ Answers are brief by default: the answer, its status , and what was inferred . Every name says where it came from: an export, a symbol table, a Go runtime table, a library signature or your own annotation. Add "detail":"full" for complete provenance, including evidence, artifact IDs, extents and every call site. Large answers stay within the size an MCP client accepts, and each one includes next_call , the exact call that fetches the next page.
+ Share one server between many agents. Run it over HTTP on loopback:
+ zword-mcp --listen 127.0.0.1:8765 --store /abs/path/zword-store --import-root /abs/path/samples
+claude mcp add --transport http zword http://127.0.0.1:8765/mcp 
+ The setup command exposes a compact core catalog and lets agents discover specialist tools on demand. Use --tools all , or combine groups such as --tools core,apple .
+ Agent quickstart
+ · Agent workflow guide
+ Use it from the terminal
+ Zword keeps its analysis in ./.zword (or --store DIR ) and reuses it in later commands.
+ zword find-function ./app parse_header #
+ where is it?
+zword callers ./app parse_header #
+ who calls it?
+zword decompile ./app parse_header --text #
+ what does it do?
+zword find-string ./app '
+usage: '
+ #
+ who uses this string?
+zword sweep-export ./app --output app.tsv #
+ decompile everything
+ Bring your Ghidra and IDA work with you. zword interop-import reads names, comments and prototypes from a Ghidra XML export, an IDA .idc or .map file, nm output or CSV. zword interop-export writes them back out as an IDAPython or Ghidra script. Coming from Ghidra or IDA
+ Name stripped library code. zword libsig-build --system builds signature sets from the static libraries on your machine, and zword libsig-apply names the matching functions. Library signatures
+ zword --help lists every command, and the command reference
+ explains each one.
+ What it reads
+ Area
+ Supported
+ Executables and libraries 
+ ELF and .so ; PE/PE32+ .exe , .dll , .sys , .efi and friends; Mach-O thin, universal and fileset
+ Instruction sets 
+ x86-64, i386, AArch64 (including arm64e), ARM32 and Thumb, RISC-V, PowerPC, MIPS32/64, R5900, Cell PPU and SPU
+ Apple 
+ IPSW, kernelcaches, dyld shared caches with subcaches, chained fixups, Objective-C and Swift metadata, IMG4/IM4P, iBoot, SEP, RTKit, DeviceTree, APFS, OTA and cryptex archives
+ Managed and bytecode 
+ .NET CIL, Android DEX, Java class, JAR and JMOD, WebAssembly
+ Containers 
+ ZIP, IPA, APK, UDIF disk images, HFS+, APFS, static archives ( .a , .lib ) and objects
+ Consoles 
+ PS1, PS2 and PS3 executables, original Xbox XBE, and PlayStation 1–5 disc and package formats
+ Analysis 
+ Whole-binary function discovery; typed C pseudocode with recovered structs, arrays, switches and loops; cross-references; callers and callees; strings and their users; imports and exports; C++ classes and vtables; Go runtime tables; MSVC, Itanium, Rust and Swift demangling
+ Apple platform
+ · Kernelcache
+ · dyld shared cache
+ · Objective-C and Swift
+ Documentation
+ Install
+ · Quickstart
+ · Agent quickstart
+ · Agent workflow
+ · Command reference
+ · Pseudocode semantics
+ · Coming from Ghidra or IDA
+ · Apple firmware
+ · Changelog
+ · Security
+ License
+ Zword is licensed under the Apache License, Version 2.0
+. Third-party components keep their own licenses and notices. Release archives include THIRD-PARTY-NOTICES.txt .
+ About
+ The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+ zword.to/
+ Resources
+ Readme
+ Apache-2.0 license
+ Security policy
+ Security policy
+ Activity
+ Stars
+ 1.9k stars
+ Watchers
+ 11 watching
+ Forks
+ 225 
+ forks
+ Report repository
+ Releases
+ Packages
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

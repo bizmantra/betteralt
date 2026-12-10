@@ -1,0 +1,1029 @@
+#SNAPSHOT {"url":"https://keystone.armstr.ng","finalUrl":"https://keystone.armstr.ng/","fetchedAt":"2026-12-10T03:33:20.937Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"870eb2f90febd6c6fb15b68f736750e6a56869d87a2bf54b133ea2c8edf6c6de"}
+Keystone · Free virtual AI Key and AI Port for UniFi Protect keystone .armstr.ng
+ Product 
+ person at the front door
+ Find Anything, inside Protect
+ Features
+ Search, descriptions, faces and plates
+ How it works
+ Protect adopts it like an AI Key
+ Dashboard
+ Its status page, with a live demo
+ FAQ
+ Hardware, privacy, Frigate and Nest
+ Install 
+ Overview
+ Pick a platform, start Keystone, then adopt it in Protect
+ Protect · Devices
+ Front door
+ Camera
+ Connected
+ Keystone
+ AI Key
+ Adopt
+ Adopting
+ Connected
+ Home Assistant OS
+ An app it keeps updated
+ Docker
+ Compose, on amd64 or arm64
+ Proxmox
+ A container, from one command
+ Unraid
+ From Community Apps
+ Debian / Ubuntu
+ Runs as a systemd service
+ macOS
+ Native, through Homebrew
+ Learn 
+ Articles
+ Choosing AI for your cameras, and what's new in Keystone
+ Guides
+ See all →
+ Which cameras work
+ UniFi and third-party cameras
+ Hardware and sizing
+ RAM, CPU and GPU for each feature
+ AI Key vs AI Port
+ Which one your cameras need
+ Keystone vs Frigate
+ Inside Protect, or a new NVR
+ Docs
+ GitHub ☆
+ stars
+ Menu
+ Product
+ Features
+ How it works
+ Dashboard
+ FAQ
+ Install
+ Overview
+ Home Assistant OS
+ Docker
+ Proxmox
+ Unraid
+ Debian / Ubuntu
+ macOS
+ Learn
+ Docs
+ Articles
+ Which cameras work
+ Hardware and sizing
+ AI Key vs AI Port
+ Keystone vs Frigate
+ UniFi Protect's AI features, without 
+ the AI Key
+ Keystone is free software that takes the place of Ubiquiti's AI Key and AI Port. Run it on a computer you already have and Protect adopts it like the real hardware. Then search your footage in plain English, see what happened in a sentence instead of “Person detected”, and recognize faces and license plates, on your UniFi cameras and third-party ones alike.
+ View on GitHub ☆
+ stars
+ Quick start 
+ Free and open source
+ · No hardware to buy
+ · Works with UniFi and ONVIF cameras
+ · Stays on your network
+ Find Anything
+ Descriptions
+ Faces & plates
+ AI Port
+ Home 
+ Protect
+ All Detections
+ white tesla
+ Find anything...
+ Select Camera 
+ Smart
+ Basic
+ All
+ Person
+ Vehicle
+ Animal
+ Package
+ Confidence Threshold 
+ 38 Results
+ 30%
+ Flagged
+ Events
+ Fingerprint
+ Loitering
+ Ring
+ Audio
+ Barking
+ Car Horn
+ Siren
+ Speaking
+ Driveway 24 Seconds Ago
+ 95%
+ Doorbell 6 Minutes Ago
+ 92%
+ Backyard 9 Minutes Ago
+ 90%
+ Front Gate 41 Minutes Ago
+ 93%
+ Side Yard About 1 Hour Ago
+ 88%
+ Front Walk About 1 Hour Ago
+ 91%
+ Doorbell 6 Minutes Ago
+ 86%
+ Garage Today, 5:52 AM
+ 89%
+ Driveway Yesterday, 6:14 PM
+ 84%
+ Garage Yesterday, 11:02 PM
+ 91%
+ Backyard 2 Hours Ago
+ 85%
+ Front Gate Yesterday, 10:31 AM
+ 92%
+ Side Yard Yesterday, 4:47 PM
+ 86%
+ Driveway 25 Seconds Ago
+ 93%
+ Front Walk Yesterday, 5:20 PM
+ 87%
+ Driveway 3 Hours Ago
+ 94%
+ Driveway 23 Seconds Ago
+ 88%
+ Driveway Yesterday, 6:14 PM
+ 95%
+ Garage Yesterday, 11:02 PM
+ 89%
+ Backyard 2 Hours Ago
+ 96%
+ Driveway 24 Seconds Ago
+ 96%
+ Driveway 23 Seconds Ago
+ 95%
+ Driveway 25 Seconds Ago
+ 93%
+ Driveway 24 Seconds Ago
+ 91%
+ Garage Today, 5:52 AM
+ 64%
+ Front Gate 41 Minutes Ago
+ 61%
+ Driveway Yesterday, 6:14 PM
+ 58%
+ Garage Yesterday, 11:02 PM
+ 55%
+ Front Gate Yesterday, 10:31 AM
+ 52%
+ Backyard 9 Minutes Ago
+ 48%
+ Doorbell 6 Minutes Ago
+ 44%
+ Side Yard About 1 Hour Ago
+ 40%
+ Front Walk About 1 Hour Ago
+ 36%
+ Backyard 2 Hours Ago
+ 32%
+ Doorbell 6 Minutes Ago
+ 31%
+ Side Yard Yesterday, 4:47 PM
+ 31%
+ Front Walk Yesterday, 5:20 PM
+ 31%
+ Garage Today, 5:52 AM
+ 31%
+ Front Gate 41 Minutes Ago
+ 31%
+ Driveway Yesterday, 6:14 PM
+ 31%
+ Side Yard About 1 Hour Ago
+ 94%
+ Front Walk About 1 Hour Ago
+ 92%
+ Side Yard About 1 Hour Ago
+ 87%
+ Front Walk About 1 Hour Ago
+ 85%
+ Doorbell 6 Minutes Ago
+ 64%
+ Driveway 24 Seconds Ago
+ 60%
+ Garage Today, 5:52 AM
+ 56%
+ Front Gate 41 Minutes Ago
+ 52%
+ Backyard 9 Minutes Ago
+ 48%
+ Driveway Yesterday, 6:14 PM
+ 44%
+ Garage Yesterday, 11:02 PM
+ 40%
+ Backyard 2 Hours Ago
+ 36%
+ Doorbell 6 Minutes Ago
+ 32%
+ Front Gate Yesterday, 10:31 AM
+ 31%
+ Driveway 25 Seconds Ago
+ 31%
+ Driveway 3 Hours Ago
+ 31%
+ Driveway 23 Seconds Ago
+ 31%
+ Doorbell 6 Minutes Ago
+ 31%
+ Driveway 24 Seconds Ago
+ 31%
+ Garage Today, 5:52 AM
+ 31%
+ Doorbell 6 Minutes Ago
+ 95%
+ Front Gate 41 Minutes Ago
+ 92%
+ Doorbell 6 Minutes Ago
+ 90%
+ Front Gate 41 Minutes Ago
+ 86%
+ Side Yard About 1 Hour Ago
+ 64%
+ Front Walk About 1 Hour Ago
+ 61%
+ Side Yard Yesterday, 4:47 PM
+ 58%
+ Front Walk Yesterday, 5:20 PM
+ 55%
+ Driveway 24 Seconds Ago
+ 51%
+ Garage Today, 5:52 AM
+ 47%
+ Backyard 9 Minutes Ago
+ 43%
+ Driveway Yesterday, 6:14 PM
+ 39%
+ Garage Yesterday, 11:02 PM
+ 35%
+ Backyard 2 Hours Ago
+ 31%
+ Driveway 25 Seconds Ago
+ 31%
+ Driveway 3 Hours Ago
+ 31%
+ Driveway 23 Seconds Ago
+ 31%
+ Side Yard About 1 Hour Ago
+ 31%
+ Front Walk About 1 Hour Ago
+ 31%
+ Side Yard Yesterday, 4:47 PM
+ 31%
+ Driveway Today at 4:12:08 PM
+ View Playback
+ 04:12:08 PM
+ Keystone Describing event
+ −1.0s 
+ keyMoment 
+ +1.0s 
+ Model
+ qwen3.5:9b · Ollama
+ Vehicle detected
+ White Tesla sedan turns in from the street and drives up the driveway toward the house.
+ white
+ tesla
+ sedan
+ vehicle
+ driving
+ driveway
+ Sent to Protect 3.1 s
+ Protect now
+ Driveway White Tesla sedan turns in from the street and drives up the driveway toward the house.
+ Doorbell Driveway G4 Doorbell Pro · Today at 5:41:12 PM
+ G5 Pro · Today at 5:43:30 PM
+ Alex 
+ 8KST239 
+ Keystone Sent to Protect
+ Alex Doorbell · G4 Doorbell Pro · match 0.74
+ → Faces
+ 8KST239 Alex's sedan · Driveway
+ → Known Vehicles
+ Sent to Protect 0.4 s
+ Protect now
+ Doorbell Alex detected
+ Type
+ Name
+ Status
+ Model
+ Last Event
+ Recording Resolution
+ Home
+ Online
+ UDM SE
+ -
+ -
+ Driveway
+ Online
+ G5 Pro
+ 24 seconds ago
+ 4K
+ Doorbell
+ Online
+ G4 Doorbell Pro
+ 6 minutes ago
+ HD
+ Front Gate
+ Online
+ G6 Turret
+ 41 minutes ago
+ 4K
+ Garage
+ Online
+ G6 Instant
+ about 10 hours ago
+ 4K
+ Backyard Ai 
+ Online
+ Amcrest IP8M-2496E
+ 9 minutes ago
+ HD
+ Side Yard Ai 
+ Online
+ Reolink RLC-811A
+ about 1 hour ago
+ HD
+ Front Walk Ai 
+ Online
+ Reolink RLC-811A
+ about 1 hour ago
+ HD
+ AI Key
+ Ready for Adoption Adopt 
+ Adopting
+ Online
+ AI Key
+ -
+ -
+ UP AI PORT X
+ Ready for Adoption Adopt 
+ Adopting
+ Online
+ UP AI PORT X
+ -
+ -
+ UP AI PORT X 
+ UP AI PORT X Online
+ Capacity 
+ Paired Camera Backyard HD
+ Side Yard HD
+ Front Walk HD
+ Manage
+ Connection
+ Excellent
+ Model
+ UP AI PORT X
+ Device Version
+ 5.0.0
+ Uptime
+ less than a minute
+ Type what you're looking for into Protect's search bar, and Keystone finds it on every camera.
+ Instead of “Vehicle detected”, Protect tells you what actually happened.
+ Keystone recognizes faces and reads license plates on G4, G5 and third-party cameras, and files them in Protect's Faces and Known Vehicles.
+ Pair third-party cameras with Keystone's virtual AI Port, and they get the same smart detections as UniFi cameras.
+ Demo with illustrated camera stills, not real footage.
+ Features
+ What you get
+ Everything you'd buy a $799 AI Key and $199 AI Ports for, on your UniFi and third-party cameras, in the Protect app you already use.
+ white car
+ Find the moment in seconds
+ Type “white tesla” or “person with a backpack” into Protect's search and jump straight to the clip, instead of scrubbing the timeline. Search with a photo, too.
+ Driveway · G5 Pro
+ Vehicle detected
+ White 
+ sedan 
+ turns 
+ in 
+ and 
+ drives 
+ up 
+ toward 
+ the 
+ house. 
+ Know what happened at a glance
+ “Vehicle detected” becomes “White sedan turns in and drives up toward the house”, written from several moments of the clip by Ollama or an AI API.
+ Alex 
+ Alex 0.74
+ Sam
+ → Protect Faces
+ Knows who's at the door
+ Name someone once in Protect's Faces, and your G4, G5 and third-party cameras recognize them too. Unknown faces stay unnamed.
+ 8KST239
+ Alex's sedan
+ Reads license plates
+ Plates land in Protect's Known Vehicles, so you see when your car, or one you don't know, pulls in.
+ person 94% 
+ Person
+ Side gate zone
+ Reolink · ONVIF
+ Smart detections on third-party cameras
+ Turn on the virtual AI Port and Reolink, Amcrest and other ONVIF cameras get the same detections as UniFi cameras: people, vehicles, animals, speech, line crossing and loitering. Nest works too, through Scrypted.
+ white
+ tesla
+ sedan
+ vehicle
+ Automation
+ If tesla 
+ Notified
+ Alerts for what you care about
+ Descriptions become Protect tags like “ups”, “dog” or “tesla”, so you can filter footage by them and trigger alerts and automations from them.
+ Also included
+ Speech transcripts. What was said on camera, transcribed into the event timeline.
+ Enhance Face. Sharper face crops when you press Enhance in Protect.
+ Older footage. Index events from before you installed Keystone, so search covers them too. Off by default.
+ Context across cameras. The camera that saw someone clearly helps describe what the next one sees.
+ Home Assistant. Descriptions sent over MQTT or webhooks.
+ Stays on your network. Open models on your own computer. Hosted models only if you choose.
+ Compared
+ Same features, no hardware
+ Feature
+ Ubiquiti AI Key + AI Port
+ Keystone
+ Cost
+ $799, plus $199 per AI Port
+ Free
+ Plain-English and photo search
+ Event descriptions
+ Face recognition
+ License plate recognition
+ Speech transcripts
+ Enhance Face
+ Detections on third-party cameras
+ With an AI Port
+ Runs on
+ Ubiquiti hardware
+ A computer you already have
+ Open source
+ —
+ Not sure which of Ubiquiti's add-ons does what? See AI Key vs AI Port
+.
+ From the community
+ People are running it, and loving it
+ From Reddit, X, Facebook and GitHub Discussions, word for word.
+ u/brent20
+ r/UnifiProtect
+ Installed this last night on my m4 Mac Mini and it is absolutely mind blowing. Solved a real problem I had too with a few old G3 Flex cameras I’m using too … This is phenomenal. Thank you! 
+ u/d4rkstr1d3r
+ r/Ubiquiti
+ This is exactly what I’ve been waiting for. I’ve been running frigate for a little while, but I just never look at it because it’s not built into the UniFi stack. 
+ nova
+ @hypernova256
+ It is fantastic! Thank you so much for making it. Have been using it on my Unraid server and my Mac mini M4. 
+ u/Nuuki9
+ r/UNIFI
+ I raised the request today to include the legacy GPU drivers. 30 mins later I noticed a reply and figured you’d commented - no, it was done. Great work - loving it so far. 
+ u/xeph
+ r/UNIFI
+ Installed this yesterday and it’s been awesome so far. Thanks so much for making this! 
+ u/smnhdy
+ r/Ubiquiti
+ Well… you’ve just messed up my Thursday night plans now haven’t you….! 
+ u/_Intel_Geek_
+ r/Ubiquiti
+ So I'm still learning all of this self-hosted stuff and I think this is an absolute lifesaver for my wishes. 
+ u/brent20
+ r/UnifiProtect
+ Installed this last night on my m4 Mac Mini and it is absolutely mind blowing. Solved a real problem I had too with a few old G3 Flex cameras I’m using too … This is phenomenal. Thank you! 
+ u/d4rkstr1d3r
+ r/Ubiquiti
+ This is exactly what I’ve been waiting for. I’ve been running frigate for a little while, but I just never look at it because it’s not built into the UniFi stack. 
+ nova
+ @hypernova256
+ It is fantastic! Thank you so much for making it. Have been using it on my Unraid server and my Mac mini M4. 
+ u/Nuuki9
+ r/UNIFI
+ I raised the request today to include the legacy GPU drivers. 30 mins later I noticed a reply and figured you’d commented - no, it was done. Great work - loving it so far. 
+ u/xeph
+ r/UNIFI
+ Installed this yesterday and it’s been awesome so far. Thanks so much for making this! 
+ u/smnhdy
+ r/Ubiquiti
+ Well… you’ve just messed up my Thursday night plans now haven’t you….! 
+ u/_Intel_Geek_
+ r/Ubiquiti
+ So I'm still learning all of this self-hosted stuff and I think this is an absolute lifesaver for my wishes. 
+ u/brent20
+ r/UnifiProtect
+ Installed this last night on my m4 Mac Mini and it is absolutely mind blowing. Solved a real problem I had too with a few old G3 Flex cameras I’m using too … This is phenomenal. Thank you! 
+ u/d4rkstr1d3r
+ r/Ubiquiti
+ This is exactly what I’ve been waiting for. I’ve been running frigate for a little while, but I just never look at it because it’s not built into the UniFi stack. 
+ nova
+ @hypernova256
+ It is fantastic! Thank you so much for making it. Have been using it on my Unraid server and my Mac mini M4. 
+ u/Nuuki9
+ r/UNIFI
+ I raised the request today to include the legacy GPU drivers. 30 mins later I noticed a reply and figured you’d commented - no, it was done. Great work - loving it so far. 
+ u/xeph
+ r/UNIFI
+ Installed this yesterday and it’s been awesome so far. Thanks so much for making this! 
+ u/smnhdy
+ r/Ubiquiti
+ Well… you’ve just messed up my Thursday night plans now haven’t you….! 
+ u/_Intel_Geek_
+ r/Ubiquiti
+ So I'm still learning all of this self-hosted stuff and I think this is an absolute lifesaver for my wishes. 
+ u/fxfire
+ r/UnifiProtect
+ This is running on Docker in Windows on my home server for two home cameras. Absolutely on par with a standard Key/Port while saving almost $1k. 
+ u/kitappwergio
+ r/UnifiProtect
+ Great work, installed last night on proxmox. Adopted in UDM pro, added 3 hikvision cameras, worked great with everything shows up in Unifi protect. Just wow! 
+ R
+ u/_redactd
+ r/Ubiquiti
+ Nice work. Took me about 5 minutes to pull this down and point it at my local gemma4:31b. 
+ Hatz
+ @ahatzz11
+ I'm about to drop a decent chunk of change on Unifi gear and this makes me extremely happy 
+ Fine Grain Solutions
+ @fine_grain_sol
+ This is so dope, adding this to my home infra now. 
+ u/tmasazo
+ r/Ubiquiti
+ Well, I know what I'm going to be doing with this Intel nuc that has been sitting on my shelf today. Guess the rest of my "work from home" is going to be very productive. 
+ H
+ u/hockeythug
+ r/UnifiProtect
+ Got it running on my M2 mini. Only going to process two cameras on it but it looks really cool so far. Nice job. 
+ u/fxfire
+ r/UnifiProtect
+ This is running on Docker in Windows on my home server for two home cameras. Absolutely on par with a standard Key/Port while saving almost $1k. 
+ u/kitappwergio
+ r/UnifiProtect
+ Great work, installed last night on proxmox. Adopted in UDM pro, added 3 hikvision cameras, worked great with everything shows up in Unifi protect. Just wow! 
+ R
+ u/_redactd
+ r/Ubiquiti
+ Nice work. Took me about 5 minutes to pull this down and point it at my local gemma4:31b. 
+ Hatz
+ @ahatzz11
+ I'm about to drop a decent chunk of change on Unifi gear and this makes me extremely happy 
+ Fine Grain Solutions
+ @fine_grain_sol
+ This is so dope, adding this to my home infra now. 
+ u/tmasazo
+ r/Ubiquiti
+ Well, I know what I'm going to be doing with this Intel nuc that has been sitting on my shelf today. Guess the rest of my "work from home" is going to be very productive. 
+ H
+ u/hockeythug
+ r/UnifiProtect
+ Got it running on my M2 mini. Only going to process two cameras on it but it looks really cool so far. Nice job. 
+ u/fxfire
+ r/UnifiProtect
+ This is running on Docker in Windows on my home server for two home cameras. Absolutely on par with a standard Key/Port while saving almost $1k. 
+ u/kitappwergio
+ r/UnifiProtect
+ Great work, installed last night on proxmox. Adopted in UDM pro, added 3 hikvision cameras, worked great with everything shows up in Unifi protect. Just wow! 
+ R
+ u/_redactd
+ r/Ubiquiti
+ Nice work. Took me about 5 minutes to pull this down and point it at my local gemma4:31b. 
+ Hatz
+ @ahatzz11
+ I'm about to drop a decent chunk of change on Unifi gear and this makes me extremely happy 
+ Fine Grain Solutions
+ @fine_grain_sol
+ This is so dope, adding this to my home infra now. 
+ u/tmasazo
+ r/Ubiquiti
+ Well, I know what I'm going to be doing with this Intel nuc that has been sitting on my shelf today. Guess the rest of my "work from home" is going to be very productive. 
+ H
+ u/hockeythug
+ r/UnifiProtect
+ Got it running on my M2 mini. Only going to process two cameras on it but it looks really cool so far. Nice job. 
+ M
+ u/Medium-Astronaut
+ r/UnifiProtect
+ This one of the coolest and useful open source projects I've seen. 
+ Jacky
+ @alstroemeria_ca
+ His Keystone makes your cameras smart with local AI… Congrats Colin! 
+ VinneyUK
+ GitHub Discussions
+ Just want to say a big thank you for creating this. 
+ S
+ u/Sn00m00
+ r/Ubiquiti
+ amazing! can i buy you coffee? works great on proxmox with i7 12th gen with 32gb ram. . it gave my non ai camera AI features too. 
+ N
+ u/noaccess
+ r/Ubiquiti
+ using this now, working great on an old POS micro PC with no GPU 
+ O
+ u/Outrageous_Style_300
+ r/Ubiquiti
+ I just got it running on my Macs at home, love it and very happy ton contribute back if I run into anything. Thanks for your work ❤️❤️ 
+ N
+ u/NorShreddy
+ r/UNIFI
+ Installed this on my unraid. This is amazing. Working good. 
+ M
+ u/Medium-Astronaut
+ r/UnifiProtect
+ This one of the coolest and useful open source projects I've seen. 
+ Jacky
+ @alstroemeria_ca
+ His Keystone makes your cameras smart with local AI… Congrats Colin! 
+ VinneyUK
+ GitHub Discussions
+ Just want to say a big thank you for creating this. 
+ S
+ u/Sn00m00
+ r/Ubiquiti
+ amazing! can i buy you coffee? works great on proxmox with i7 12th gen with 32gb ram. . it gave my non ai camera AI features too. 
+ N
+ u/noaccess
+ r/Ubiquiti
+ using this now, working great on an old POS micro PC with no GPU 
+ O
+ u/Outrageous_Style_300
+ r/Ubiquiti
+ I just got it running on my Macs at home, love it and very happy ton contribute back if I run into anything. Thanks for your work ❤️❤️ 
+ N
+ u/NorShreddy
+ r/UNIFI
+ Installed this on my unraid. This is amazing. Working good. 
+ M
+ u/Medium-Astronaut
+ r/UnifiProtect
+ This one of the coolest and useful open source projects I've seen. 
+ Jacky
+ @alstroemeria_ca
+ His Keystone makes your cameras smart with local AI… Congrats Colin! 
+ VinneyUK
+ GitHub Discussions
+ Just want to say a big thank you for creating this. 
+ S
+ u/Sn00m00
+ r/Ubiquiti
+ amazing! can i buy you coffee? works great on proxmox with i7 12th gen with 32gb ram. . it gave my non ai camera AI features too. 
+ N
+ u/noaccess
+ r/Ubiquiti
+ using this now, working great on an old POS micro PC with no GPU 
+ O
+ u/Outrageous_Style_300
+ r/Ubiquiti
+ I just got it running on my Macs at home, love it and very happy ton contribute back if I run into anything. Thanks for your work ❤️❤️ 
+ N
+ u/NorShreddy
+ r/UNIFI
+ Installed this on my unraid. This is amazing. Working good. 
+ F
+ Felipe Moreno
+ Facebook
+ I just set this up yesterday to run on my local server with a 3080 and it’s unbelievable…. This shit works so well, im so glad I didn’t purchase neither the UNVR nor the AI Key. All I have is the UDM Pro Max with a few camera and it’s amazing. 
+ M
+ u/mmartinx
+ r/Ubiquiti
+ This is incredible. Running proxmox and have Ollama running in an LXC with an 8gb share of my Intel ARC B50, installed this in another LXC and got everything adopted in protect, working great. 
+ u/xolinlevh
+ r/UnifiProtect
+ Installed from the original post yesterday and it’s amazing! Running on my Unraid and linked to my desktops GPU for more powerful AI. Had ChatGPT do all the setup and it’s fantastic! 
+ u/itsjakerobb
+ r/Ubiquiti
+ I have this installed, and it is working great. I have Keystone running on my Kubernetes cluster, and Ollama with qwen3.5:9b running native on my Mac Studio (no GPUs in the cluster). 
+ P
+ u/Party_Bug_2582
+ r/UnifiProtect
+ I ended up installing it on a stand-alone debian box I have running docker stacks/containers on a proper server and it works perfectly. Thanks for doing this, this is pretty awesome work. 
+ u/ChickenCutlass
+ r/UnifiProtect
+ have this installed and it is awesome. nice work! 
+ F
+ Felipe Moreno
+ Facebook
+ I just set this up yesterday to run on my local server with a 3080 and it’s unbelievable…. This shit works so well, im so glad I didn’t purchase neither the UNVR nor the AI Key. All I have is the UDM Pro Max with a few camera and it’s amazing. 
+ M
+ u/mmartinx
+ r/Ubiquiti
+ This is incredible. Running proxmox and have Ollama running in an LXC with an 8gb share of my Intel ARC B50, installed this in another LXC and got everything adopted in protect, working great. 
+ u/xolinlevh
+ r/UnifiProtect
+ Installed from the original post yesterday and it’s amazing! Running on my Unraid and linked to my desktops GPU for more powerful AI. Had ChatGPT do all the setup and it’s fantastic! 
+ u/itsjakerobb
+ r/Ubiquiti
+ I have this installed, and it is working great. I have Keystone running on my Kubernetes cluster, and Ollama with qwen3.5:9b running native on my Mac Studio (no GPUs in the cluster). 
+ P
+ u/Party_Bug_2582
+ r/UnifiProtect
+ I ended up installing it on a stand-alone debian box I have running docker stacks/containers on a proper server and it works perfectly. Thanks for doing this, this is pretty awesome work. 
+ u/ChickenCutlass
+ r/UnifiProtect
+ have this installed and it is awesome. nice work! 
+ F
+ Felipe Moreno
+ Facebook
+ I just set this up yesterday to run on my local server with a 3080 and it’s unbelievable…. This shit works so well, im so glad I didn’t purchase neither the UNVR nor the AI Key. All I have is the UDM Pro Max with a few camera and it’s amazing. 
+ M
+ u/mmartinx
+ r/Ubiquiti
+ This is incredible. Running proxmox and have Ollama running in an LXC with an 8gb share of my Intel ARC B50, installed this in another LXC and got everything adopted in protect, working great. 
+ u/xolinlevh
+ r/UnifiProtect
+ Installed from the original post yesterday and it’s amazing! Running on my Unraid and linked to my desktops GPU for more powerful AI. Had ChatGPT do all the setup and it’s fantastic! 
+ u/itsjakerobb
+ r/Ubiquiti
+ I have this installed, and it is working great. I have Keystone running on my Kubernetes cluster, and Ollama with qwen3.5:9b running native on my Mac Studio (no GPUs in the cluster). 
+ P
+ u/Party_Bug_2582
+ r/UnifiProtect
+ I ended up installing it on a stand-alone debian box I have running docker stacks/containers on a proper server and it works perfectly. Thanks for doing this, this is pretty awesome work. 
+ u/ChickenCutlass
+ r/UnifiProtect
+ have this installed and it is awesome. nice work! 
+ Not_WS
+ @MightBe_WS
+ I just bought a building for my company and inherited 16 amcrest cameras. They run off my ubiquiti equipment, but this will potentially save me tons of money! Thanks again! 
+ u/xKINGYx
+ r/UNIFI
+ I deployed this this morning, seems to be working well! Protect adopted it as an AI Key seamlessly and all the Intelligence features are seemingly available. 
+ I
+ u/InterestedPartiesLie
+ r/UNIFI
+ i deployed this on a i5 6500 and it works exceptionally well with cpu only AI processing. well done. 
+ D
+ u/danielv123
+ r/Ubiquiti
+ Ok, this is actually incredible, I guess I am going with unifi for my new house as well after all then. 
+ J
+ u/jasonyates07
+ r/Ubiquiti
+ Wow! I’ve debated the AI Key several times but can’t justify the cost. I’ll give this a go tomorrow 
+ u/alexcf1k
+ r/UnifiProtect
+ I have this running, epic! 
+ Not_WS
+ @MightBe_WS
+ I just bought a building for my company and inherited 16 amcrest cameras. They run off my ubiquiti equipment, but this will potentially save me tons of money! Thanks again! 
+ u/xKINGYx
+ r/UNIFI
+ I deployed this this morning, seems to be working well! Protect adopted it as an AI Key seamlessly and all the Intelligence features are seemingly available. 
+ I
+ u/InterestedPartiesLie
+ r/UNIFI
+ i deployed this on a i5 6500 and it works exceptionally well with cpu only AI processing. well done. 
+ D
+ u/danielv123
+ r/Ubiquiti
+ Ok, this is actually incredible, I guess I am going with unifi for my new house as well after all then. 
+ J
+ u/jasonyates07
+ r/Ubiquiti
+ Wow! I’ve debated the AI Key several times but can’t justify the cost. I’ll give this a go tomorrow 
+ u/alexcf1k
+ r/UnifiProtect
+ I have this running, epic! 
+ Not_WS
+ @MightBe_WS
+ I just bought a building for my company and inherited 16 amcrest cameras. They run off my ubiquiti equipment, but this will potentially save me tons of money! Thanks again! 
+ u/xKINGYx
+ r/UNIFI
+ I deployed this this morning, seems to be working well! Protect adopted it as an AI Key seamlessly and all the Intelligence features are seemingly available. 
+ I
+ u/InterestedPartiesLie
+ r/UNIFI
+ i deployed this on a i5 6500 and it works exceptionally well with cpu only AI processing. well done. 
+ D
+ u/danielv123
+ r/Ubiquiti
+ Ok, this is actually incredible, I guess I am going with unifi for my new house as well after all then. 
+ J
+ u/jasonyates07
+ r/Ubiquiti
+ Wow! I’ve debated the AI Key several times but can’t justify the cost. I’ll give this a go tomorrow 
+ u/alexcf1k
+ r/UnifiProtect
+ I have this running, epic! 
+ How it works
+ A virtual AI Key, on your own network
+ Keystone is software, not a device. It runs on a Linux computer on your network, like a home server or mini PC. Protect sees it as an AI Key, plus an AI Port if you want one. It gets the same work Protect would send Ubiquiti's hardware and answers with open models on that computer. Nothing leaves your network unless you point Keystone at a cloud service.
+ Your network
+ UniFi cameras G4 and newer
+ Third-party cameras ONVIF, or Nest via Scrypted
+ UniFi console Protect on a UDM, UNVR or Cloud Key
+ Ollama Here, or on a computer with a GPU
+ Keystone 
+ Virtual AI Key and AI Port
+ CLIP ViT-L/14 YOLOX pgvector 
+ Internet Nothing is sent
+ video
+ video
+ events
+ descriptions, tags
+ frames
+ text
+ 01
+ Protect adopts it like the real thing
+ Keystone shows up in UniFi Devices as an AI Key, and optionally an AI Port. You adopt it the same way you would Ubiquiti's hardware. Nothing in Protect is patched or modified.
+ 02
+ Protect sends it the work
+ When a camera sees something, Protect sends the event to Keystone, just as it would to an AI Key. What you type into Protect's search bar goes to Keystone too.
+ 03
+ Open models do the work
+ A vision model writes the descriptions, CLIP powers search, and YOLOX spots people, vehicles and animals on third-party cameras, only when something moves. The results show up in Protect, in the places they always do.
+ Quick start
+ Up and running in three steps
+ Requirements
+ UniFi Protect 7.3 or later No AI Key or AI Port needed.
+ A host on your network Home Assistant OS, Proxmox, Unraid, Docker, Debian/Ubuntu, or macOS 15+ via Homebrew (Apple Silicon or Intel). A container or VM is fine on Linux.
+ About 4 GiB of RAM Search and detections run on the CPU. Lighter settings need about 2 GiB; everything on, about 8.
+ A vision model for descriptions Ollama on the same computer or another with a GPU, or a hosted API. Optional — leave it blank to use Find Anything search without descriptions.
+ 1
+ Start Keystone
+ Choose an install method and enter your Protect console IP. Add an Ollama or API URL if you want event descriptions. Each method sets up the pgvector database Protect 7.3+ uses for Find Anything.
+ 2
+ Adopt it and turn on Intelligence
+ Open UniFi Protect → UniFi Devices and adopt the AI Key (default credentials ubnt / ubnt , rotated automatically). Enable Smart Detections on each camera. Under Settings → Intelligence, enable Basic Understanding (Basic Object Recognition on Protect 7.3). See feature settings for your Protect version
+ to enable summaries or transcripts.
+ 3
+ Choose your features
+ Review the feature switches in the Home Assistant OS app, the guided installer, or config.yaml . Restart Keystone after changing them, then enable the corresponding features in Protect.
+ Docker
+ Home Assistant OS
+ Proxmox
+ Unraid
+ Debian / Ubuntu
+ macOS
+ Copy
+ $
+ mkdir keystone && cd keystone
+ $
+ curl -fsSLO https://raw.githubusercontent.com/seeARMS/keystone/main/docker-compose.yml
+ $
+ curl -fsSLO https://raw.githubusercontent.com/seeARMS/keystone/main/scripts/setup-compose.py
+ $
+ python3 setup-compose.py 
+ # controller IP + optional vision URL
+ $
+ docker compose up -d
+ No clone needed. Pulls prebuilt images for amd64 and arm64, including the TLS pgvector database Protect 7.3+ uses for Find Anything.
+ Full Docker guide 
+ Add the Keystone repository when prompted, then select Install.
+ On the Configuration tab, enter your Protect console IP and review the feature switches
+. Save and start Keystone.
+ In UniFi Protect → UniFi Devices, adopt the AI Key at your Home Assistant host’s LAN address.
+ To add the repository manually, open Settings → Apps → Install app → ⋮ → Repositories and enter https://github.com/seeARMS/keystone
+. For Home Assistant Container, use the Docker instructions. See the app documentation
+ for hardware and ports.
+ Full Home Assistant OS guide 
+ $
+ bash -c "$(curl -fsSL https://raw.githubusercontent.com/seeARMS/keystone/main/scripts/proxmox-lxc.sh)"
+ Run it in the Proxmox host's shell. It creates a Debian 13 LXC (2 cores, 4–6 GiB RAM, 16 GiB disk), asks for your controller IP and an optional vision server URL, and installs Keystone. See the full guide to pin a specific release tag.
+ Full Proxmox guide 
+ On your Unraid server, open Apps, search for Keystone
+, and click Install. Set Network Type to br0 with a fixed LAN IP and enter your Protect controller IP. Add a vision provider and URL if you want event descriptions, then click Apply.
+ Manual install
+ $
+ wget -O /boot/config/plugins/dockerMan/templates-user/my-Keystone.xml https://raw.githubusercontent.com/seeARMS/keystone/main/unraid/keystone.xml
+ If you don't use Community Apps, run this command in the Unraid terminal. Then open Docker → Add Container, choose Keystone, and use the same settings above.
+ Full Unraid guide 
+ $
+ bash -c "$(curl -fsSL https://raw.githubusercontent.com/seeARMS/keystone/main/scripts/install.sh)"
+ Debian 13+ or Ubuntu 24.04+, in a container, a VM or on bare metal. Run as root. It installs PostgreSQL with pgvector and a keystone systemd service. See the full guide to pin a specific release tag.
+ Full Debian / Ubuntu guide 
+ $
+ brew tap seearms/keystone
+ $
+ brew install keystone
+ $
+ keystone macos setup 
+ # controller IP + optional Ollama URL
+ $
+ sudo "$(brew --prefix)/bin/keystone" macos install-daemons
+ $
+ keystone doctor
+ macOS 15+ (Apple Silicon or Intel) via Homebrew — no Docker VM. Sets up native PostgreSQL with pgvector, runs Keystone as a system service that starts at boot, and supports Apple Silicon CoreML and VideoToolbox acceleration. keystone doctor checks the setup.
+ Full macOS guide 
+ Dashboard
+ See what it's doing, as it happens
+ Keystone runs its own status page on port 8088 . It shows each service and the model behind it, every paired camera, and every caption, face, plate, package and sound as it arrives.
+ Open the live demo 
+ The demo runs in your browser with sample data.
+ 127.0.0.1:8088
+ Live demo
+ Open the live demo 
+ Health at a glance
+ One line tells you whether everything is working. Each service shows its model, its numbers and its last error.
+ Which models use your GPU
+ See which models run on your GPU and which fall back to the CPU, and how many frames a second your cameras are analyzing.
+ Every event, searchable
+ Filter by captions, faces, plates, packages or sounds, or press / to search. Open an event to see who matched and why a face was skipped.
+ FAQ
+ Questions
+ Do I need Ubiquiti's AI Key or AI Port?
+ No. Keystone takes their place. Ubiquiti sells them as hardware add-ons: the AI Key ($799) adds plain-English search and event descriptions, and the AI Port ($199) adds smart detections to third-party cameras, up to three HD cameras each.
+ Keystone is software that plays both parts. Protect adopts it as a virtual AI Key, and optionally a virtual AI Port, and sends it the same work, which Keystone does with open models on your own computer. It's free and open source. See AI Key vs AI Port
+ for which hardware does what.
+ Which cameras does it work with?
+ Both your UniFi cameras and third-party ones. UniFi cameras with smart detections, G4 and newer, get plain-English search and event descriptions, and G4 and G5 cameras also get face and license plate recognition.
+ Third-party ONVIF cameras you've added to Protect, such as Reolink or Amcrest, can pair with Keystone's AI Port. They get person, vehicle, animal and speech detections, line crossing, loitering zones, faces, license plates and descriptions. One Keystone handles up to 10 HD third-party cameras. See which cameras work
+ for the details.
+ Does it do everything the AI Key does?
+ Almost. It covers search by text or photo, event descriptions, face recognition, license plates, speech transcripts and Enhance Face. Third-party cameras get person, vehicle, animal and speech detections, plus line crossing and loitering.
+ Two things differ. Descriptions take 2–5 seconds each with a discrete GPU, or about 25 on an integrated one. And faces Keystone recognizes start in their own groups in Protect, apart from G6 cameras' groups, so you merge them once in Protect → Faces.
+ What works out of the box, and what starts off?
+ Find Anything can search new events once you turn on Smart Detections for each camera and enable indexing in Protect. On Protect 7.4 and later, open Settings → Intelligence → Basic Understanding. For search alone, choose Selected Only and enable Object Indexing on the cameras you want to search. To enable indexing, summaries and transcripts on all supported cameras after a fresh adoption, toggle Basic Understanding off and back on, then select Apply Changes. On Protect 7.3, enable Basic Object Recognition for search and AI Summary for descriptions. Descriptions also need a vision model. See Protect adoption settings
+.
+ The Home Assistant OS app enables more features by default than the sample config.yaml . Guided installers ask which features to enable. Backfilling older events is opt-in. See feature defaults and their Protect settings
+.
+ How is this different from Frigate?
+ Frigate is a separate NVR, with its own recordings, its own app and its own events. Keystone isn't an NVR and records nothing. Protect adopts it as a virtual AI Key and AI Port, so search, descriptions and smart detections show up in Protect itself: the web and mobile apps, push notifications, the timeline and automations.
+ You keep Protect for recording, and everyone in the house keeps the app they already use. See Keystone vs Frigate
+ for a side-by-side comparison.
+ Can I use Nest or other cloud cameras?
+ Yes, once they're in Protect. Protect only adds third-party cameras that speak ONVIF, so cloud cameras like Google Nest need a bridge first. Scrypted
+ can republish each one as an ONVIF camera that Protect adopts. Then pair them with Keystone's AI Port like any other third-party camera.
+ UniFi and ONVIF cameras don't need Scrypted.
+ Can it recognize the people who live here?
+ Yes, if you turn it on. Keystone feeds Protect's own Faces, so you name people in Protect and your G4, G5 and third-party cameras recognize them. You can also add a few photos of each person to a folder so descriptions use their names, like “Alex walks up to the front door”. It runs entirely on your computer, and faces it can't match confidently are never named.
+ InsightFace licenses its face model weights for non-commercial research only
+. For other uses, obtain a separate license before enabling face recognition.
+ Is face, plate and speech recognition legal where I live?
+ It depends on where you live. Face recognition, license plate reading and audio recording are regulated in some places, for example by Illinois' biometric privacy law, the EU's GDPR and recording-consent laws like California's. Review your local rules and feature settings before starting Keystone, especially if your cameras see public or shared spaces.
+ What hardware do I need?
+ Any Linux computer (Home Assistant OS, Docker, Proxmox LXC, Unraid, Debian/Ubuntu) or Mac (macOS 15+ via Homebrew, Apple Silicon or Intel) on the same network as Protect. Search and third-party camera detections run on the CPU in about 4 GiB of RAM, or about 2 GiB with lighter settings. With faces, plates, transcripts and Enhance Face all on, plan for about 8 GiB.
+ On Apple Silicon Macs (such as a low-power Mac mini), Keystone runs natively without a Docker VM, supports VideoToolbox for camera video decode and CoreML for supported models, and shares unified memory with a local vision model (16 GB for 4B models, 24–32 GB+ for 9B+ models).
+ Descriptions need a vision model through Ollama, an OpenAI-compatible server (like MLX-VLM or LM Studio), or a hosted API. With a discrete GPU or Apple Silicon, warm descriptions take a few seconds; on an Intel iGPU, about 25. See what hardware Keystone needs
+ for sizing.
+ Does anything leave my network?
+ Not unless you choose to send it. Ollama, CLIP and YOLOX all run locally. If you'd rather use hosted models, Keystone can call any OpenAI-compatible or Anthropic endpoint for descriptions, and any OpenAI-compatible server for transcripts.
+ It pins Protect's certificates, its adoption password rotates when Protect adopts it, and its status dashboard only listens on 127.0.0.1 unless you change that.
+ Which models does it use?
+ Descriptions come from any vision model Ollama serves ( qwen3.5:9b by default), or from an OpenAI-compatible or Anthropic API. Find Anything uses CLIP ViT-L/14 and third-party detections use YOLOX.
+ The optional features use Whisper for transcripts, Silero VAD for speech detection, a YOLOX plate detector with fast-plate-ocr for license plates, GFPGAN for Enhance Face, and InsightFace for faces. The InsightFace weights are licensed for non-commercial research only
+. See Keystone’s model notices
+ for the terms for each model. Models download on first use and are checked against pinned hashes.
+ Which versions of Protect does it support?
+ Protect 7.3 and later, and it's tested on 7.3.74, 7.4.112 and 7.4.114. Find Anything relies on the pgvector search database Protect 7.3 introduced, which every install method sets up.
+ What happens when Protect updates?
+ Keystone doesn't patch Protect or touch its database, so an update can't overwrite it. It does speak Protect's own device protocols, so a release that changes them may need a Keystone update to match.
+ Can I get descriptions in Home Assistant?
+ Yes. Besides Protect's own notifications, Keystone can send each description to a webhook or over MQTT, for Home Assistant, ntfy or anything else that listens.
+ Which ports does it need?
+ Keystone runs directly on your LAN (host networking in Docker, or natively on Linux and macOS) so Protect can discover it. If Keystone and Protect are on different VLANs, allow these:
+ Direction
+ Port
+ Purpose
+ Keystone → Protect
+ TCP 443
+ Optional Protect API lookup of paired camera names
+ Keystone → Protect
+ TCP 7442
+ UCP4 control WebSocket and AI Port avclient
+ Keystone → Protect
+ TCP 7443
+ Find Anything search WebSocket
+ Keystone → Protect
+ TCP 7444
+ Media export downloads and RAM callbacks
+ Keystone → Protect
+ TCP 7550 / 7551
+ AI Port extendedFlv video ingest
+ Keystone → Protect
+ TCP 7447
+ RTSP restream of UniFi cameras paired with the AI Port
+ Protect → Keystone
+ TCP 8080
+ AI Key adoption (HTTPS)
+ Protect → Keystone
+ TCP 443
+ AI Port adoption (HTTPS)
+ Protect → Keystone
+ TCP 5432
+ PostgreSQL + pgvector over TLS for Find Anything
+ Protect ↔ Keystone
+ UDP 10001
+ Ubiquiti LAN discovery, used for adoption
+ Who built Keystone?
+ Keystone is built and maintained by Colin Armstrong
+, founder and CEO of Paragraph
+ and formerly an anti-abuse and privacy engineering manager at Google. It's a free, open-source side project—more of his tools and writing are at armstr.ng
+.
+ How can I support Keystone?
+ Keystone is free, with every feature included. If it's useful to you, you can leave a tip on Ko-fi
+ or sponsor it on GitHub
+. Reporting bugs, sending fixes and telling other Protect owners help too. See Support Keystone
+ for all the ways.
+ Is it affiliated with Ubiquiti?
+ No. Keystone is an unofficial, open-source community project under the Apache-2.0 license
+. It includes no Ubiquiti firmware, binaries or model weights. UniFi, AI Key and AI Port are Ubiquiti's trademarks and product names, used here only to describe compatibility.
+ Try it on your own cameras
+ Keystone is free and open source. Start it next to Protect, adopt it, and search your cameras tonight.
+ View on GitHub ☆
+ stars
+ $
+ git clone https://github.com/ seeARMS/ keystone.git
+ keystone .armstr.ng
+ Docs
+ Articles
+ Press
+ Support
+ Made by 
+Colin Armstrong
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://keystone.armstr.ng/#website","name":"Keystone","url":"https://keystone.armstr.ng/","description":"Free software by Colin Armstrong that stands in for Ubiquiti's AI Key and AI Port: plain-English search, event descriptions, faces and plates in UniFi Protect.","inLanguage":"en","about":{"@id":"https://keystone.armstr.ng/#app"},"publisher":{"@id":"https://armstr.ng/#person"}},{"@type":"WebPage","@id":"https://keystone.armstr.ng/#webpage","url":"https://keystone.armstr.ng/","name":"Keystone · Free virtual AI Key and AI Port for UniFi Protect","description":"Free software by Colin Armstrong that stands in for Ubiquiti's AI Key and AI Port: plain-English search, event descriptions, faces and plates in UniFi Protect.","inLanguage":"en","datePublished":"2026-12-01","dateModified":"2026-12-09","isPartOf":{"@id":"https://keystone.armstr.ng/#website"},"mainEntity":{"@id":"https://keystone.armstr.ng/#app"},"author":{"@id":"https://armstr.ng/#person"}},{"@type":["SoftwareApplication","SoftwareSourceCode"],"@id":"https://keystone.armstr.ng/#app","name":"Keystone","alternateName":["Keystone for UniFi Protect","seeARMS/keystone"],"url":"https://keystone.armstr.ng/","description":"Free software by Colin Armstrong that stands in for Ubiquiti's AI Key and AI Port: plain-English search, event descriptions, faces and plates in UniFi Protect.","disambiguatingDescription":"Free, open-source virtual AI Key and AI Port at keystone.armstr.ng, made by Colin Armstrong, that UniFi Protect adopts like Ubiquiti's hardware, adding plain-English search, event descriptions, face and license plate recognition, speech transcripts and smart detections for third-party cameras with open models on your own computer.","applicationCategory":"UtilitiesApplication","operatingSystem":"Linux, macOS, Home Assistant OS","softwareRequirements":"UniFi Protect 7.3 or later","programmingLanguage":"Python","codeRepository":"https://github.com/seeARMS/keystone","license":"https://github.com/seeARMS/keystone/blob/main/LICENSE","image":"https://keystone.armstr.ng/og.png","screenshot":[{"@type":"ImageObject","url":"https://keystone.armstr.ng/_astro/dashboard-light.Due7Qb1N.webp","width":2000,"height":1344,"caption":"Keystone's status dashboard"},{"@type":"ImageObject","url":"https://keystone.armstr.ng/og.png","width":1200,"height":630,"caption":"Keystone: UniFi Protect's AI features, without the AI Key. A Find Anything search for “white tesla” returns driveway camera detections, with a local event description."}],"installUrl":"https://keystone.armstr.ng/docs/install/","downloadUrl":"https://github.com/seeARMS/keystone/releases/latest","releaseNotes":"https://github.com/seeARMS/keystone/releases","isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"USD"},"featureList":["Adopts into UniFi Protect as a virtual AI Key and an optional virtual AI Port","Plain-English and reference-image Find Anything search powered by local 768-dim CLIP ViT-L/14","Motion-aware multi-frame VLM event captions via Ollama, OpenAI-compatible APIs, or Anthropic","Optional per-camera layout hints and 90-second CLIP-verified cross-camera context sharing","Built-in virtual AI Port for third-party ONVIF cameras with motion-gated YOLOX detection","Maps descriptions onto Protect's native 5,375-tag vocabulary for UI filters and automations","Native Protect face recognition and license plate recognition for G4/G5 and third-party cameras","Speech-to-text transcripts with local Whisper, and speech detection on third-party cameras with Silero VAD","Line crossing and loitering zones on third-party cameras","Enhance Face with GFPGAN, and retroactive indexing of events recorded before adoption"],"sameAs":["https://github.com/seeARMS/keystone"],"author":{"@id":"https://armstr.ng/#person"},"creator":{"@id":"https://armstr.ng/#person"},"maintainer":{"@id":"https://armstr.ng/#person"},"publisher":{"@id":"https://armstr.ng/#person"}},{"@type":"Person","@id":"https://armstr.ng/#person","name":"Colin Armstrong","alternateName":["colinarms","seeARMS"],"jobTitle":"Founder & CEO","url":"https://armstr.ng/","disambiguatingDescription":"Founder and CEO of Paragraph (paragraph.com), a software engineer and entrepreneur in the San Francisco Bay Area who previously worked at Google and Coinbase.","worksFor":{"@type":"Organization","@id":"https://paragraph.com/#organization","name":"Paragraph","url":"https://paragraph.com/"},"sameAs":["https://x.com/colinarms","https://github.com/seeARMS","https://linkedin.com/in/colinarms"]},{"@type":"FAQPage","@id":"https://keystone.armstr.ng/#faq","url":"https://keystone.armstr.ng/#faq","isPartOf":{"@id":"https://keystone.armstr.ng/#webpage"},"mainEntity":[{"@type":"Question","name":"Do I need Ubiquiti's AI Key or AI Port?","acceptedAnswer":{"@type":"Answer","text":"No. Keystone takes their place. Ubiquiti sells them as hardware add-ons: the AI Key ($799) adds plain-English search and event descriptions, and the AI Port ($199) adds smart detections to third-party cameras, up to three HD cameras each. Keystone is software that plays both parts. Protect adopts it as a virtual AI Key, and optionally a virtual AI Port, and sends it the same work, which Keystone does with open models on your own computer. It's free and open source. See AI Key vs AI Port for which hardware does what."}},{"@type":"Question","name":"Which cameras does it work with?","acceptedAnswer":{"@type":"Answer","text":"Both your UniFi cameras and third-party ones. UniFi cameras with smart detections, G4 and newer, get plain-English search and event descriptions, and G4 and G5 cameras also get face and license plate recognition. Third-party ONVIF cameras you've added to Protect, such as Reolink or Amcrest, can pair with Keystone's AI Port. They get person, vehicle, animal and speech detections, line crossing, loitering zones, faces, license plates and descriptions. One Keystone handles up to 10 HD third-party cameras. See which cameras work for the details."}},{"@type":"Question","name":"Does it do everything the AI Key does?","acceptedAnswer":{"@type":"Answer","text":"Almost. It covers search by text or photo, event descriptions, face recognition, license plates, speech transcripts and Enhance Face. Third-party cameras get person, vehicle, animal and speech detections, plus line crossing and loitering. Two things differ. Descriptions take 2–5 seconds each with a discrete GPU, or about 25 on an integrated one. And faces Keystone recognizes start in their own groups in Protect, apart from G6 cameras' groups, so you merge them once in Protect → Faces."}},{"@type":"Question","name":"What works out of the box, and what starts off?","acceptedAnswer":{"@type":"Answer","text":"Find Anything can search new events once you turn on Smart Detections for each camera and enable indexing in Protect. On Protect 7.4 and later, open Settings → Intelligence → Basic Understanding. For search alone, choose Selected Only and enable Object Indexing on the cameras you want to search. To enable indexing, summaries and transcripts on all supported cameras after a fresh adoption, toggle Basic Understanding off and back on, then select Apply Changes. On Protect 7.3, enable Basic Object Recognition for search and AI Summary for descriptions. Descriptions also need a vision model. See Protect adoption settings. The Home Assistant OS app enables more features by default than the sample config.yaml. Guided installers ask which features to enable. Backfilling older events is opt-in. See feature defaults and their Protect settings."}},{"@type":"Question","name":"How is this different from Frigate?","acceptedAnswer":{"@type":"Answer","text":"Frigate is a separate NVR, with its own recordings, its own app and its own events. Keystone isn't an NVR and records nothing. Protect adopts it as a virtual AI Key and AI Port, so search, descriptions and smart detections show up in Protect itself: the web and mobile apps, push notifications, the timeline and automations. You keep Protect for recording, and everyone in the house keeps the app they already use. See Keystone vs Frigate for a side-by-side comparison."}},{"@type":"Question","name":"Can I use Nest or other cloud cameras?","acceptedAnswer":{"@type":"Answer","text":"Yes, once they're in Protect. Protect only adds third-party cameras that speak ONVIF, so cloud cameras like Google Nest need a bridge first. Scrypted can republish each one as an ONVIF camera that Protect adopts. Then pair them with Keystone's AI Port like any other third-party camera. UniFi and ONVIF cameras don't need Scrypted."}},{"@type":"Question","name":"Can it recognize the people who live here?","acceptedAnswer":{"@type":"Answer","text":"Yes, if you turn it on. Keystone feeds Protect's own Faces, so you name people in Protect and your G4, G5 and third-party cameras recognize them. You can also add a few photos of each person to a folder so descriptions use their names, like “Alex walks up to the front door”. It runs entirely on your computer, and faces it can't match confidently are never named. InsightFace licenses its face model weights for non-commercial research only. For other uses, obtain a separate license before enabling face recognition."}},{"@type":"Question","name":"Is face, plate and speech recognition legal where I live?","acceptedAnswer":{"@type":"Answer","text":"It depends on where you live. Face recognition, license plate reading and audio recording are regulated in some places, for example by Illinois' biometric privacy law, the EU's GDPR and recording-consent laws like California's. Review your local rules and feature settings before starting Keystone, especially if your cameras see public or shared spaces."}},{"@type":"Question","name":"What hardware do I need?","acceptedAnswer":{"@type":"Answer","text":"Any Linux computer (Home Assistant OS, Docker, Proxmox LXC, Unraid, Debian/Ubuntu) or Mac (macOS 15+ via Homebrew, Apple Silicon or Intel) on the same network as Protect. Search and third-party camera detections run on the CPU in about 4 GiB of RAM, or about 2 GiB with lighter settings. With faces, plates, transcripts and Enhance Face all on, plan for about 8 GiB. On Apple Silicon Macs (such as a low-power Mac mini), Keystone runs natively without a Docker VM, supports VideoToolbox for camera video decode and CoreML for supported models, and shares unified memory with a local vision model (16 GB for 4B models, 24–32 GB+ for 9B+ models). Descriptions need a vision model through Ollama, an OpenAI-compatible server (like MLX-VLM or LM Studio), or a hosted API. With a discrete GPU or Apple Silicon, warm descriptions take a few seconds; on an Intel iGPU, about 25. See what hardware Keystone needs for sizing."}},{"@type":"Question","name":"Does anything leave my network?","acceptedAnswer":{"@type":"Answer","text":"Not unless you choose to send it. Ollama, CLIP and YOLOX all run locally. If you'd rather use hosted models, Keystone can call any OpenAI-compatible or Anthropic endpoint for descriptions, and any OpenAI-compatible server for transcripts. It pins Protect's certificates, its adoption password rotates when Protect adopts it, and its status dashboard only listens on 127.0.0.1 unless you change that."}},{"@type":"Question","name":"Which models does it use?","acceptedAnswer":{"@type":"Answer","text":"Descriptions come from any vision model Ollama serves (qwen3.5:9b by default), or from an OpenAI-compatible or Anthropic API. Find Anything uses CLIP ViT-L/14 and third-party detections use YOLOX. The optional features use Whisper for transcripts, Silero VAD for speech detection, a YOLOX plate detector with fast-plate-ocr for license plates, GFPGAN for Enhance Face, and InsightFace for faces. The InsightFace weights are licensed for non-commercial research only. See Keystone’s model notices for the terms for each model. Models download on first use and are checked against pinned hashes."}},{"@type":"Question","name":"Which versions of Protect does it support?","acceptedAnswer":{"@type":"Answer","text":"Protect 7.3 and later, and it's tested on 7.3.74, 7.4.112 and 7.4.114. Find Anything relies on the pgvector search database Protect 7.3 introduced, which every install method sets up."}},{"@type":"Question","name":"What happens when Protect updates?","acceptedAnswer":{"@type":"Answer","text":"Keystone doesn't patch Protect or touch its database, so an update can't overwrite it. It does speak Protect's own device protocols, so a release that changes them may need a Keystone update to match."}},{"@type":"Question","name":"Can I get descriptions in Home Assistant?","acceptedAnswer":{"@type":"Answer","text":"Yes. Besides Protect's own notifications, Keystone can send each description to a webhook or over MQTT, for Home Assistant, ntfy or anything else that listens."}},{"@type":"Question","name":"Which ports does it need?","acceptedAnswer":{"@type":"Answer","text":"Keystone runs directly on your LAN (host networking in Docker, or natively on Linux and macOS) so Protect can discover it. If Keystone and Protect are on different VLANs, allow these: Keystone → Protect TCP 443 (Optional Protect API lookup of paired camera names); Keystone → Protect TCP 7442 (UCP4 control WebSocket and AI Port avclient); Keystone → Protect TCP 7443 (Find Anything search WebSocket); Keystone → Protect TCP 7444 (Media export downloads and RAM callbacks); Keystone → Protect TCP 7550 / 7551 (AI Port extendedFlv video ingest); Keystone → Protect TCP 7447 (RTSP restream of UniFi cameras paired with the AI Port); Protect → Keystone TCP 8080 (AI Key adoption (HTTPS)); Protect → Keystone TCP 443 (AI Port adoption (HTTPS)); Protect → Keystone TCP 5432 (PostgreSQL + pgvector over TLS for Find Anything); Protect ↔ Keystone UDP 10001 (Ubiquiti LAN discovery, used for adoption)."}},{"@type":"Question","name":"Who built Keystone?","acceptedAnswer":{"@type":"Answer","text":"Keystone is built and maintained by Colin Armstrong, founder and CEO of Paragraph and formerly an anti-abuse and privacy engineering manager at Google. It's a free, open-source side project—more of his tools and writing are at armstr.ng."}},{"@type":"Question","name":"How can I support Keystone?","acceptedAnswer":{"@type":"Answer","text":"Keystone is free, with every feature included. If it's useful to you, you can leave a tip on Ko-fi or sponsor it on GitHub. Reporting bugs, sending fixes and telling other Protect owners help too. See Support Keystone for all the ways."}},{"@type":"Question","name":"Is it affiliated with Ubiquiti?","acceptedAnswer":{"@type":"Answer","text":"No. Keystone is an unofficial, open-source community project under the Apache-2.0 license. It includes no Ubiquiti firmware, binaries or model weights. UniFi, AI Key and AI Port are Ubiquiti's trademarks and product names, used here only to describe compatibility."}}]}]}

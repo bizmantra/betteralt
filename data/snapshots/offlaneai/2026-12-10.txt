@@ -1,0 +1,384 @@
+#SNAPSHOT {"url":"https://offlaneai.com/","finalUrl":"https://offlaneai.com/","fetchedAt":"2026-12-10T03:33:22.894Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"5616a58752015edfa507630f831eda0d158a1ecf4a651cafc64ee548bd3e4696"}
+OfflaneAI — Free AI tools that run in your browser. Nothing is uploaded. 
+ ⚡
+ OfflaneAI
+ All 50 tools →
+ English Українська Русский Polski Deutsch Español Português Français Italiano Türkçe Română Čeština Magyar Nederlands العربية हिन्दी 中文 日本語 한국어 Tiếng Việt Bahasa Indonesia 
+ Free AI tools that run in your browser
+ Free AI tools that run in your browser. Nothing is uploaded.
+ Photos & images
+ ✂️
+ Remove image background
+ Cut out people, products and objects — transparent PNG in seconds.
+ 🧹
+ Remove objects from photos
+ Paint over anything — people, wires, trash, text — and the AI fills in the background.
+ 🔍
+ AI image upscaler
+ Enlarge photos 2× or 4× with an AI super-resolution model — sharper, not blurrier.
+ 🗜️
+ Compress images
+ Shrink JPG, PNG and WebP files by 50–90% with a quality slider. Batch, zip download.
+ 🔄
+ Convert images
+ HEIC, WebP, AVIF, PNG, JPG — convert in any direction, in bulk, without uploading.
+ 🪪
+ Passport photo maker
+ Turn a selfie into a compliant 2×2 in / 35×45 mm photo with a clean background. Print sheet included.
+ 🫥
+ Blur faces in photos
+ Detect faces automatically and blur, pixelate or black them out before sharing — nothing is uploaded.
+ ✂️
+ Crop, rotate & flip image
+ By hand: drag the frame, straighten the horizon, rotate or flip one photo — exact pixels, no upload.
+ 📐
+ Resize images
+ Exact pixels or a social-media preset for 1–50 photos — faces stay in the frame, ZIP download. No upload.
+ 🖼️
+ Change photo background
+ Replace the background with a colour, gradient or your own image, blur it, or make a sticker.
+ 😂
+ Meme generator
+ Add top and bottom text in classic Impact style to any image, drag the captions, download or share.
+ 🧑‍🦳
+ Restore old & blurry photos
+ Fix blurry, small or damaged faces in old scans and low-quality photos with GFPGAN — sharp, natural results on your device.
+ 🏷️
+ Add watermark to photos
+ Put a text or logo watermark on one or hundreds of photos at once, tiled or in a corner — on your device.
+ ✏️
+ Photo to pencil sketch
+ Turn any photo into a pencil, charcoal, ink or colored-pencil drawing in one click — no upload.
+ 🎨
+ Color palette from image
+ Extract the dominant colors of any image as HEX, RGB and CSS variables — instant, local.
+ 🔷
+ Image to SVG (vectorizer)
+ Convert PNG or JPG into a scalable SVG vector for logos, cutting machines and print — in your browser.
+ 🔖
+ Favicon generator
+ Make favicon.ico, Apple touch icons, Android icons and a web manifest from one image — download as ZIP.
+ Audio & voice
+ 🎙️
+ Audio & video to text
+ Transcribe speech into text and subtitles (TXT, SRT, VTT) in 99 languages.
+ 🔊
+ Text to speech
+ Natural voices in 31 languages, generated on your device. Download MP3 or WAV.
+ 🎵
+ Video & audio to MP3
+ Extract audio from MP4/MOV or convert WAV, M4A, OGG to MP3 — in your browser.
+ 🎤
+ Vocal remover & karaoke maker
+ Split any song into vocals and instrumental with an AI model that runs in your browser — free, no upload.
+ 🎧
+ Remove background noise
+ Clean hum, hiss, traffic and keyboard noise from voice recordings with an AI noise suppressor.
+ ✂️
+ Audio cutter & ringtone maker
+ Trim MP3, WAV or M4A on a waveform, add fades, export MP3 — in your browser.
+ 🎙️
+ Voice recorder
+ Record your voice online with a live waveform and save as MP3 or WAV — nothing leaves your device.
+ 🎚️
+ Merge audio files
+ Join MP3, WAV or M4A files into one track with crossfades or pauses — in your browser.
+ 🎭
+ Voice changer
+ Chipmunk, deep, robot, echo, alien and more — change your voice in any recording, export MP3.
+ 🔄
+ Audio converter (MP3, WAV, M4A, OGG, FLAC)
+ Convert between MP3, WAV, M4A, OGG, FLAC and WebM in batches, pick the bitrate — no upload.
+ Video
+ 🎞️
+ Video to GIF
+ Turn a clip into a GIF — pick the range, size and frame rate. No upload, no watermark.
+ 🎬
+ Remove video background
+ Cut the background out of a video without a green screen — replace it with a colour, blur, an image or chroma green. AI, on your device.
+ 🎞️
+ Trim & cut video
+ Trim the start and end of MP4/MOV, remove sound, export MP4 — frame-accurate, in your browser.
+ 🎬
+ Compress video
+ Shrink MP4/MOV files for email, WhatsApp or the web — re-encoded in your browser, no upload.
+ 🎬
+ Video converter (MP4, MOV, WebM, MKV)
+ Convert MOV, WebM, MKV, AVI to MP4 and back, change resolution and quality — no upload, no watermark.
+ 🔄
+ Rotate & flip video
+ Rotate a video 90°, 180° or 270°, flip it horizontally or vertically, export MP4 — on your device.
+ ✂️
+ Crop video
+ Crop any video to 9:16, 1:1, 4:5 or a custom frame for TikTok, Reels and Shorts — in your browser.
+ ⏩
+ Change video speed
+ Speed up or slow down a video from 0.25× to 4× with pitch-corrected audio, export MP4 — no upload.
+ 🧩
+ Merge videos
+ Join several clips into one MP4 in the order you choose — no watermark, nothing uploaded.
+ 💬
+ Add subtitles to video (auto)
+ Generate subtitles with AI or upload SRT, style them and burn them into the video — all on your device.
+ 🎞️
+ GIF to MP4
+ Turn an animated GIF into a tiny MP4 or WebM for Instagram, X and WhatsApp — converted locally.
+ 🖥️
+ Screen recorder
+ Record your screen, a window or a tab with mic and system audio, save as MP4 — free, no watermark, no install.
+ Text & documents
+ 📄
+ Image & PDF to text (OCR)
+ Extract text from screenshots, scans, photos and PDFs in 100+ languages.
+ 📑
+ PDF tools: merge, split, convert
+ Merge PDFs, extract pages, turn PDF pages into JPG/PNG or images into a PDF — offline.
+ 🌐
+ Translate text & subtitles
+ Translate text or SRT/VTT subtitle files between 25 languages with an offline AI model.
+ 🔢
+ Word & character counter
+ Words, characters, sentences, reading time, keyword density and case conversion — instantly.
+ ✍️
+ Sign PDF
+ Draw, type or upload your signature, place it on any page, add a date and save — the PDF stays on your device.
+ 📉
+ Compress PDF
+ Shrink PDF files by re-encoding images while keeping text sharp and selectable — no upload, no limits.
+ 📝
+ PDF to Word
+ Convert PDF to an editable Word (.docx) file with headings, bold text and alignment preserved — locally.
+ 🧠
+ AI text summarizer
+ Summarize articles, reports and transcripts into a paragraph, bullet points or a TL;DR — a local AI, nothing uploaded.
+ 🔁
+ AI paraphrasing tool
+ Rewrite text in a formal, casual, simple or creative tone with a local AI model — your text never leaves the browser.
+ ✅
+ AI grammar checker
+ Fix spelling, grammar and punctuation with changes highlighted — a private AI that runs on your device.
+ Everyday utilities
+ ▦
+ QR code generator & reader
+ Create QR codes for links, Wi-Fi, text and contacts; read a QR from any image.
+ Why "in your browser" matters
+ Most online AI tools upload your file to a server, process it there and keep a copy for a while. That is why they need sign-ups, limits and paid plans — servers cost money. OfflaneAI works differently: the open-source model is downloaded to your browser once and runs on your own GPU or CPU. Your file never leaves your device, and nothing is stored anywhere.
+ What do I need?
+ A recent Chrome or Edge gives the best speed (WebGPU). Firefox and Safari work too, but slower. On phones the tools work as well — keep the tab open while they run.
+ Is it really free?
+ Yes. Because the computing happens on your device, we have no server bills to pass on. There are no accounts, credits, watermarks or daily caps. The site may show a few ads in the future to cover hosting.
+ On this page
+ What is on this site
+ What happens when you open a tool
+ Why speed differs from device to device
+ Where to start in each group
+ Limits you should expect
+ Who makes it
+ What is on this site
+ OfflaneAI is a collection of 50 free tools that do their work inside a browser tab. 18 of them use a neural network and carry the AI badge on their cards. The other 32 are ordinary programs, such as converters, editors and recorders, and need no model at all.
+ Group
+ Tools
+ Typical jobs
+ Photos & images
+ 17
+ Cut out a background, resize, compress, convert, upscale, restore
+ Audio & voice
+ 10
+ Transcribe speech, extract MP3, separate vocals, remove noise, record
+ Video
+ 12
+ Compress, trim, convert, crop, add subtitles, record the screen
+ Text & documents
+ 10
+ Merge and compress PDFs, read text from scans, translate, summarize
+ Everyday utilities
+ 1
+ Make and read QR codes
+ What happens when you open a tool
+ Tools without a model
+ The page loads its program code and is ready. Converting, cropping, trimming and compressing start as soon as you add a file.
+ AI tools
+ The first run downloads a model file and shows a progress bar. Sizes range from about 25 MB for a portrait cut-out model to about 650 MB for the language model behind the writing tools. The browser keeps the file in its cache, so the next run skips the download. Most AI tools have their own model, so a new tool usually means one more download.
+ After the first load
+ Pages you have opened and the models they fetched stay on your device, and those tools then work without a connection. Clearing the browsing data for this site removes the models; they download again when needed.
+ Why speed differs from device to device
+ A model runs on the graphics chip through WebGPU. Where the browser offers no WebGPU, it runs on the processor through WebAssembly: the result is the same or close to it, the waiting time is longer. A badge in the page header shows which of the two is in use.
+ Laptop or desktop with a current Chrome or Edge. The quickest setup.
+ Phones and tablets. Everything works except the screen recorder, because phone browsers cannot capture the screen. AI tools are slower and memory is tighter; keep the screen on and the tab in front until the job is done.
+ Older devices. Where a tool offers a choice of models, take the smaller one.
+ Where to start in each group
+ Photos & images
+ The background remover
+ cuts out people, products and objects to a transparent PNG. The image resizer
+ has presets for social networks, and the image compressor
+ shrinks photos for e-mail and the web.
+ Audio & voice
+ Speech to text
+ turns recordings and videos into text or subtitle files. Video to MP3
+ extracts a soundtrack, and the vocal remover
+ separates the voice from the music.
+ Video
+ The video compressor
+ shrinks a phone clip to fit e-mail and messengers. Automatic subtitles
+ recognise the speech and add the captions to the video.
+ Text & documents
+ PDF tools
+ merge files, extract pages and convert between PDF and images. Image to text (OCR)
+ reads scans and screenshots, and the AI summarizer
+ condenses long articles and transcripts.
+ Everyday utilities
+ The QR code generator
+ makes codes and reads existing ones.
+ Limits you should expect
+ Long videos with AI. Removing a video background means running a model on the frames: about 4–10 minutes per minute of video on a laptop graphics card. The tool shows an estimate before it starts. Plain trimming, converting and compressing are much quicker, because no model is involved.
+ Heavy models on old phones. A large model may not fit in memory. Tools fall back to a lighter model or to the processor where they can; the job takes longer.
+ Small language models. The summarizer, paraphrasing tool and grammar checker run models far smaller than cloud assistants. They handle everyday text but slip on names, numbers and nuance, so check the output.
+ The first download. Several hundred megabytes is a lot for mobile data. Do the first run on Wi-Fi.
+ No history. A result exists only in the tab until you download it.
+ Who makes it
+ OfflaneAI is an independent project, built and maintained by one person. It is not affiliated with the authors of the models it uses.
+ The models and libraries are publicly available and released under licences that allow commercial use, mostly Apache-2.0, MIT and BSD. Among them are Whisper for speech recognition, ISNet and MODNet for cut-outs, Real-ESRGAN for upscaling and Qwen for the writing tools. The About page lists every one with its author and licence.
+ Show all 50 tools Popular uses:
+ MP3 to text
+ Audio to text
+ Video to text
+ SRT subtitle generator
+ Transparent background
+ Remove white background
+ Text to speech MP3
+ AI voice generator
+ Remove people from photo
+ Remove text from image
+ Enhance photo quality
+ Upscale 4×
+ Compress JPEG
+ Compress PNG
+ HEIC to JPG
+ WebP to PNG
+ PDF to text
+ Screenshot to text
+ MP4 to GIF
+ MP4 to MP3
+ Wi-Fi QR code
+ QR code reader
+ 2×2 passport photo
+ 35×45 mm photo
+ Merge PDF
+ Split PDF
+ PDF to JPG
+ JPG to PDF
+ White background
+ Blur background
+ Translate SRT
+ Character counter
+ MP3 cutter
+ Ringtone maker
+ Compress MP4
+ Audio noise reducer
+ Resize for Instagram
+ YouTube thumbnail
+ Karaoke maker
+ Acapella extractor
+ Pixelate faces
+ Rotate image
+ Mute video
+ MOV to MP4
+ WebM to MP4
+ MKV to MP4
+ MP4 to WebM
+ Flip Video
+ Slow Motion Video
+ Speed Up Video
+ Crop Video for TikTok
+ Combine Videos
+ Auto Subtitle
+ Screen Recorder Without Watermark
+ Record Audio Online
+ Join MP3 Files
+ Chipmunk Voice Changer
+ Deep Voice Changer
+ Robot Voice
+ MP3 to WAV
+ WAV to MP3
+ M4A to MP3
+ FLAC to MP3
+ Compress Image to 100 KB
+ Compress Image to 50 KB
+ Compress Image to 200 KB
+ GIF to WebM
+ eSign PDF
+ Reduce PDF Size
+ PDF to DOCX
+ PDF to TXT
+ Article Summarizer
+ TL;DR
+ Text Rewriter
+ Sentence Rewriter
+ Spell Checker
+ Pencil Sketch
+ PNG to SVG
+ JPG to SVG
+ PNG to ICO
+ Color Picker From Image
+ Video background changer
+ Green screen without a green screen
+ Unblur a face
+ Old photo restoration
+ All tools
+ Audio & video to text
+ Remove image background
+ Text to speech
+ Remove objects from photos
+ AI image upscaler
+ Compress images
+ Convert images
+ Image & PDF to text (OCR)
+ Video to GIF
+ Video & audio to MP3
+ QR code generator & reader
+ Passport photo maker
+ Remove video background
+ Blur faces in photos
+ Crop, rotate & flip image
+ Vocal remover & karaoke maker
+ Trim & cut video
+ Resize images
+ Change photo background
+ PDF tools: merge, split, convert
+ Translate text & subtitles
+ Word & character counter
+ Compress video
+ Remove background noise
+ Audio cutter & ringtone maker
+ Video converter (MP4, MOV, WebM, MKV)
+ Rotate & flip video
+ Crop video
+ Change video speed
+ Merge videos
+ Add subtitles to video (auto)
+ GIF to MP4
+ Screen recorder
+ Voice recorder
+ Merge audio files
+ Voice changer
+ Audio converter (MP3, WAV, M4A, OGG, FLAC)
+ Meme generator
+ Restore old & blurry photos
+ Add watermark to photos
+ Photo to pencil sketch
+ Color palette from image
+ Image to SVG (vectorizer)
+ Favicon generator
+ Sign PDF
+ Compress PDF
+ PDF to Word
+ AI text summarizer
+ AI paraphrasing tool
+ AI grammar checker
+ About
+ Privacy
+ Terms
+ Contact
+
+#JSONLD (structured data published on the page, verbatim)
+[{"@context":"https://schema.org","@type":"WebSite","name":"OfflaneAI","url":"https://offlaneai.com","description":"Free AI tools that run in your browser: transcription, background removal, text to speech. Nothing is uploaded.","publisher":{"@id":"https://offlaneai.com/#organization"}},{"@context":"https://schema.org","@type":"Organization","@id":"https://offlaneai.com/#organization","name":"OfflaneAI","url":"https://offlaneai.com","logo":{"@type":"ImageObject","url":"https://offlaneai.com/icons/icon-512.png","width":512,"height":512}}]

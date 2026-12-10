@@ -1,0 +1,84 @@
+#SNAPSHOT {"url":"https://foolscap.works/","finalUrl":"https://foolscap.works/","fetchedAt":"2026-12-10T03:33:17.915Z","method":"fetch","region":"us","currency":"EUR","http":200,"sha256":"24434e2bff7b3034cb9c6ab90acd168da5a81e2d4f808336033baddf3f655d91"}
+Foolscap · foolscap.works — a reader for your book that never writes a word 
+ Foolscap
+ What it finds
+ How it works
+ Privacy
+ Pricing
+ Download
+ Help
+ Forum
+ Sign in
+ Sign out
+ Carry on writing
+ Get Started
+ Your book, alive as you write it.
+ A writing app that reads as you write and picks out your book's structure: its characters, ideas,
+ threads, what's left hanging. It never writes a word for you. It is made to strengthen your writing and
+ thinking, not to do them for you.
+ Open Foolscap in Your Browser
+ In any browser. Apps for Linux, the Mac, Windows, iPhone and Android are coming soon.
+ Other platforms
+ · Try the sample book
+ · 0.2.0 · What's new
+ Free to start, with one book
+ Your writing is never used to train AI.
+ What Foolscap finds
+ Three things it noticed in The Hound of the Baskervilles .
+ Facts that don't agree
+ Where the heir has been
+ Sir Henry is said to have been farming in Canada, but the earlier account has him last heard of in
+ America.
+ “he had been farming in Canada” The Problem 
+ Left open
+ The dog never described
+ Holmes deduces a curly-haired spaniel from the tooth marks; when the dog arrives, nothing confirms it.
+ “it is a curly-haired spaniel” Mr. Sherlock Holmes 
+ A word repeated
+ Running, four times
+ Holmes says “running” four times in one sentence, up to Sir Charles's fall.
+ “running desperately, running for his life” The Problem 
+ See the whole reading →
+ How it works
+ It never writes a word for you.
+ Bring in your draft, or write in it. Word, Scrivener, Google Docs (as .docx), Markdown, a whole
+ Obsidian vault.
+ Foolscap reads it. Facts that don't agree between chapters, threads you raise and never settle,
+ passages a reader may stumble on, who is who, each pointed at your own words.
+ You decide. Take a point up, set it aside, or call it deliberate. Foolscap never writes or
+ rewrites a word of your book.
+ Privacy
+ Your book stays yours.
+ Never used to train any AI, by us or by anyone we work with.
+ Nobody at Foolscap reads it.
+ Make a book private, and nothing of it is sent to any AI.
+ Take all of it with you, or delete it, whenever you like.
+ Everything that is kept, and why →
+ What it costs
+ Free to start, with one book.
+ Free
+ €0
+ The writing app in your browser, with one book.
+ Writer
+ €12 a month 
+ Every book, Sync, and the ebook and print files.
+ Author
+ €29 a month 
+ Everything in Writer, and Foolscap's reading of your book. 14 days free.
+ Compare Plans
+ Foolscap
+ Foolscap
+ Download
+ Pricing
+ What's new
+ A reading, in full
+ Learn
+ Help
+ Start here
+ The sample book
+ Community
+ Forum
+ Company
+ Privacy
+ Terms
+ Contact

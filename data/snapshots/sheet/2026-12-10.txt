@@ -1,0 +1,256 @@
+#SNAPSHOT {"url":"https://github.com/DeepanshuMishraa/sheet","finalUrl":"https://github.com/DeepanshuMishraa/sheet","fetchedAt":"2026-12-10T03:33:03.728Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"973655c8c9a6fce44c47000d263406d13b2e1dc10a3dd71a0e011a40bc0d51ab"}
+GitHub - DeepanshuMishraa/sheet: A local-first desktop app for UI design, with an infinite canvas, interactive prototypes, and live agent editing over MCP. · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ DeepanshuMishraa
+ sheet
+ Repository navigation
+ Code
+ Pull requests
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ sheet
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 12
+  ( 12
+)
+ Star 152
+  ( 152
+)
+ You must be signed in to star a repository
+ About
+ A local-first desktop app for UI design, with an infinite canvas, interactive prototypes, and live agent editing over MCP.
+ sheet.dipxsy.app
+ Resources
+ Readme
+ MIT license
+ Activity
+ Stars
+ 152 stars
+ Watchers
+ 1 watching
+ Forks
+ 12 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 138 Commits
+ 138 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .github/
+ workflows
+ .github/
+ workflows
+ apps
+ apps
+ assets
+ assets
+ skills/
+ sheet-design-guide
+ skills/
+ sheet-design-guide
+ .gitignore
+ .gitignore
+ AGENTS.md
+ AGENTS.md
+ CLAUDE.md
+ CLAUDE.md
+ LICENSE
+ LICENSE
+ README.md
+ README.md
+ future.md
+ future.md
+ readme-banner-dark.png
+ readme-banner-dark.png
+ readme-banner.png
+ readme-banner.png
+ ux-review.md
+ ux-review.md
+ View all files
+ Repository files navigation
+ README
+ MIT license
+ More items
+ Sheet
+ Design interfaces on an infinite canvas you can edit by hand or with an AI agent.
+ Download Sheet 
+ ·
+ Website
+ Sheet is an open-source desktop app for macOS, Windows, and Linux. It saves
+your designs locally in SQLite and runs without a Sheet account.
+ Run from source
+ to try the current native app described below.
+ What you can do
+ Lay out screens with CSS. Arrange frames and reusable components visually.
+Layers are editable web elements, with flexbox and grid for layout.
+ Pick up an existing design. Bring in Figma layers or .fig files, or turn
+HTML, JSX, and TSX into editable layers.
+ Try the flow. Use Play to test navigation between frames, hover states, and
+animations on the canvas or in a live browser preview.
+ Review changes on the canvas. Pin feedback to a layer, assign it to an agent,
+and compare the proposed edits before applying its draft. Version history keeps
+earlier revisions available.
+ Hand off the result. Export HTML or React with CSS or Tailwind. Save PNG or
+JPG for a quick share, or JSON for the document itself.
+ Connect an agent
+ Open Settings → Agents to connect Claude Code, Codex, Cursor, or OpenCode.
+For manual setup, use the local MCP endpoint at http://127.0.0.1:4100/mcp .
+ Try asking your agent to create a second version of an open screen in a draft.
+You can watch its changes appear as it works, then review and apply the draft
+in Sheet. Use Install skill in Settings to give your agent the
+ Sheet Design Guide
+.
+ Run from source
+ Install Rust with rustup. The repository pins the toolchain.
+ cd
+ apps/native
+cargo run -p sheet 
+ The desktop app starts the local MCP server. See the
+ native app guide
+ for standalone MCP, testing, and
+workspace details.
+ License
+ Sheet is released under the MIT License
+. Bundled third-party
+components and assets carry their own licenses.
+ About
+ A local-first desktop app for UI design, with an infinite canvas, interactive prototypes, and live agent editing over MCP.
+ sheet.dipxsy.app
+ Resources
+ Readme
+ MIT license
+ Activity
+ Stars
+ 152 stars
+ Watchers
+ 1 watching
+ Forks
+ 12 
+ forks
+ Report repository
+ Releases
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

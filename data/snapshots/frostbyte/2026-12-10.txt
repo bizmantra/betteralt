@@ -1,0 +1,509 @@
+#SNAPSHOT {"url":"https://getfrostbyte.dev/pricing","finalUrl":"https://getfrostbyte.dev/pricing","fetchedAt":"2026-12-10T03:33:22.731Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"d6632b70961a8954da1f3f77b9ce17cb0f8e835a3a4244219deb5c5847f71a9a"}
+Pricing – Frostbyte 
+ Frostbyte
+ Product 
+ Resources 
+ What's Next
+ Know what to build next.
+ Tasks
+ Keep every task's story from idea to release.
+ Your agent
+ Give Claude Code and Codex a plan to work from.
+ Releases
+ Take every release from plan to changelog.
+ Signals
+ Turn user feedback into your next release.
+ Feedback Portal
+ Let your users watch their requests ship.
+ New
+New 'In Review' Status
+ Learn more 
+ Docs
+ Set up Frostbyte and connect your agent.
+ Use cases
+ Sample projects set up for six kinds of work.
+ Articles
+ On planning and building with AI agents.
+ Alternatives
+ Frostbyte next to Linear, Jira, Canny and more.
+ Roadmap
+ See what we're building next and what just shipped.
+ Support
+ Questions, bugs and account help.
+ Changelog
+ See what shipped 
+ Why Frostbyte
+ Pricing
+ Contact
+ Log in
+ Get started free
+ Product
+ What's Next
+ Tasks
+ Your agent
+ Releases
+ Signals
+ Feedback Portal
+ Resources
+ Docs
+ Use cases
+ Articles
+ Alternatives
+ Roadmap
+ Support
+ Changelog
+ Company
+ Why Frostbyte
+ Pricing
+ Contact
+ Get started
+ Get started free
+ Book a demo
+ Log in
+ Pricing
+ Every plan works with all your agents. Indie and Studio start with a 7 day free trial.
+ Monthly
+ Yearly Save up to 26%
+ Free
+ $0
+ forever
+ For one product and your agent
+ Get started free
+ What's included
+ 1 project
+ 3 people per project
+ 250 tasks
+ Real-time collaboration
+ Frostbyte Agent
+ 15 AI credits / month
+ MCP and plugin integration
+ Feedback Portal and widget
+ Public roadmap and changelog
+ Indie
+ $16
+ /month
+ For multiple products with real users
+ Choose Indie
+ Everything in Free, plus
+ 5 projects
+ 5 people per project
+ Unlimited tasks
+ Unlimited signals
+ 300 AI credits / month
+ GitHub integration
+ Slack integration
+ Studio
+ $29
+ /month
+ For many products or bigger teams
+ Choose Studio
+ Everything in Indie, plus
+ Unlimited projects
+ 10 people per project
+ 1,000 AI credits / month
+ Custom Feedback Portal domain
+ Remove Frostbyte branding
+ Identify users
+ Priority support
+ Business
+ Contact us
+ For teams of more than 10 people
+ Book a demo
+ Everything in Studio, plus
+ Unlimited people per project
+ Unlimited AI credits
+ Custom integrations
+ Custom invoicing
+ Personalised onboarding
+ Priority support
+ Flat prices with no per-seat fees. Not sure which plan you need? Compare every feature
+ “Before Frostbyte, if I asked my agent what's next, it made something up. Now it tells me I've got three things left before the release.” 
+ Will Lehmann Founder, MyPacks
+ “We moved over from Linear. The whole team picked it up in a day, and everyone can see what's next without a per-seat bill.” 
+ Harry Founder, Switchboard
+ Products being built with Frostbyte
+ Compare plans
+ Feature
+ Free
+ Indie
+ Studio
+ Business
+ Usage
+ Projects
+ 1
+ 5
+ Unlimited
+ Unlimited
+ People per project
+ Including you. On Free, Indie and Studio, everyone is covered by the flat price.
+ 3
+ 5
+ 10
+ Unlimited
+ Tasks
+ Every task across all your projects, Done ones included.
+ 250
+ Unlimited
+ Unlimited
+ Unlimited
+ Captured signals
+ Per project: requests you add yourself that are waiting for review. Feedback Portal submissions don't count.
+ 20
+ Unlimited
+ Unlimited
+ Unlimited
+ Areas
+ The parts of your product you keep working on, like Billing or Notifications.
+ Unlimited
+ Unlimited
+ Unlimited
+ Unlimited
+ Your agent
+ MCP server
+ Connect Claude Code, Codex, Cursor, ChatGPT or any MCP client. Your agent runs on your own AI subscription.
+ Included
+ Included
+ Included
+ Included
+ Agent plugins
+ Plugins for Claude Code and Codex that connect your agent and show it how to work from the plan.
+ Included
+ Included
+ Included
+ Included
+ Frostbyte Agent and AI
+ AI credits per month
+ One pool for the Frostbyte Agent and the AI helpers. Your own agent never uses them.
+ 15
+ 300
+ 1,000
+ Unlimited
+ Frostbyte Agent
+ The assistant built into Frostbyte, for quick jobs like polishing a task or tidying the board.
+ Included
+ Included
+ Included
+ Included
+ AI release notes
+ Drafts release notes from the tasks in a release.
+ Included
+ Included
+ Included
+ Included
+ AI convert to task
+ Turns a signal into a drafted task with a name, description and context for your agent.
+ Included
+ Included
+ Included
+ Included
+ Workspace
+ Real-time collaboration
+ Included
+ Included
+ Included
+ Included
+ What's Next and Project Health
+ Suggests what to work on next and flags blocked tasks, urgent bugs and slipping releases.
+ Included
+ Included
+ Included
+ Included
+ Activity history
+ Who changed what on every task, release and area.
+ Included
+ Included
+ Included
+ Included
+ Import from other tools, CSV export
+ Included
+ Included
+ Included
+ Included
+ PDF export
+ Not included
+ Included
+ Included
+ Included
+ GitHub integration
+ Link tasks from commits and pull requests, and close them when the fix merges.
+ Not included
+ Included
+ Included
+ Included
+ Slack integration
+ Create and move tasks with /frostbyte, and send Slack messages to Signals.
+ Not included
+ Included
+ Included
+ Included
+ Feedback Portal
+ Hosted subdomain
+ Your portal on a {slug}.getfrostbyte.dev address. Custom domain puts it on your own.
+ Included
+ Included
+ Included
+ Included
+ Bug reports
+ Your users report bugs on your public portal.
+ Included
+ Included
+ Included
+ Included
+ Comments and team replies
+ Users comment on requests, and your team replies and pins the answer.
+ Included
+ Included
+ Included
+ Included
+ Continue with Google
+ Users post, vote and comment with Google, without a Frostbyte account.
+ Included
+ Included
+ Included
+ Included
+ Your own feedback form
+ Your own feedback form, in any app or on any site, sends requests into Signals.
+ Included
+ Included
+ Included
+ Included
+ Public changelog
+ Included
+ Included
+ Included
+ Included
+ Changelog images
+ Cover and inline images on changelog posts.
+ Included
+ Included
+ Included
+ Included
+ Feature requests and voting
+ Users suggest features, send general feedback and vote on each other's requests, then hear when theirs ships.
+ Included
+ Included
+ Included
+ Included
+ Public roadmap
+ Included
+ Included
+ Included
+ Included
+ Custom domain
+ Not included
+ Not included
+ Included
+ Included
+ Remove Frostbyte branding
+ Not included
+ Not included
+ Included
+ Included
+ Feedback widget
+ Our ready-made feedback button, on any site.
+ Included
+ Included
+ Included
+ Included
+ Identify users
+ People signed in to your app post as themselves, so you can reply and tell them when it ships.
+ Not included
+ Not included
+ Included
+ Included
+ Support
+ Community and email support
+ Included
+ Included
+ Included
+ Included
+ Priority support
+ Not included
+ Not included
+ Included
+ Included
+ Custom integrations
+ Not included
+ Not included
+ Not included
+ Included
+ Custom invoicing
+ Not included
+ Not included
+ Not included
+ Included
+ Personalised onboarding
+ Not included
+ Not included
+ Not included
+ Included
+ Flat pricing while you're growing.
+ A team of 5 pays $16 a month in total and a team of 10 pays $29 , billed yearly. Per-person plans keep climbing. See how we compare
+ Common questions
+ Anything else? Get in touch
+ or read the docs
+.
+ Which plan is right for me? 
+ Start on Free if it's you and your agent on one product. Move to Indie for more projects, more people, GitHub or Slack. Studio is for many products or up to 10 people per project, and adds a custom domain and signed-in users.
+ How is Frostbyte different from Linear? 
+ Linear is an issue tracker for engineering teams, priced per person. Frostbyte is the plan for a founder or small team building with coding agents: the next release, user requests and the decisions behind them, in one place your agent reads before it starts and updates as it works. Prices are flat, so a team of 5 pays $16 a month in total on Indie, billed yearly. Frostbyte vs Linear
+ Is there a free trial of paid plans? 
+ Your first paid plan starts with a free 7 day trial at checkout, and a card is required. The Free plan needs no card and has no time limit.
+ Can I connect my agent on the Free plan? 
+ Yes. Every plan connects Claude Code, Codex, Cursor, ChatGPT or any MCP client. Your agent runs on your own AI subscription, so it never uses Frostbyte AI credits. Setup guide
+ Do collaborators count as paid seats? 
+ Not on Free, Indie or Studio: you pay one flat price, and it covers 3, 5 or 10 people per project, including you. Your portal's users and voters never count. Business, for bigger teams, is quoted per person.
+ What happens if I hit a plan limit? 
+ Frostbyte stops that one action, like adding a task past 250 on Free, and offers an upgrade. Nothing you already have is changed or deleted. See every limit
+ Can I cancel or downgrade any time? 
+ Yes. Cancel from your billing settings, with no contract or exit fee, and your plan runs to the end of the period. On Free your data stays, but you can't add more of anything over Free's limits until you're back under them.
+ What's the difference between my agent and the Frostbyte Agent? 
+ Your agent is the coding agent you already use. It connects over MCP to read the plan and write progress, notes and decisions back. The Frostbyte Agent is the assistant built into Frostbyte, for quick jobs like polishing a task, drafting release notes or tidying the board. It's the one that uses AI credits.
+ How do AI credits work? 
+ Each project owner's plan includes a monthly pool, shared across the projects they own. A Frostbyte Agent reply costs about 1 credit, release notes 0.3 and convert to task 0.2. Unused credits don't roll over. If you run out, AI features pause until your monthly reset and everything else keeps working, including your own agent.
+ Set up your first release with your agent
+ Get started free
+ Book a demo
+ Frostbyte
+ The project tracker for software built with agents.
+ Product
+ What's Next
+ Tasks
+ Your agent
+ Releases
+ Signals
+ Feedback Portal
+ Use cases
+ Side projects
+ SaaS founders
+ App developers
+ Game developers
+ Small teams
+ Agencies & freelancers
+ Company
+ Why Frostbyte
+ Pricing
+ Book a demo
+ Contact
+ Alternatives
+ Resources
+ Documentation
+ Articles
+ Support
+ Changelog
+ Community
+ Discord
+ Share feedback
+ Our roadmap
+ © 2026 Frostbyte. Built in Adelaide, Australia.
+ Privacy
+ Terms
+ Cookies
+
+#JSONLD (structured data published on the page, verbatim)
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Frostbyte",
+  "description": "Frostbyte is a project tracker for software built with AI coding agents like Claude Code, Codex and Cursor, from a solo founder to a team of ten. It keeps tasks, releases, user requests and decisions in one plan. Your agent connects over MCP, reads the plan before every session and writes progress, decisions and a handoff note back. What's Next reads back your open work, led by the release and priorities you set, and Project Health shows whether the release is on track.",
+  "applicationCategory": "ProjectManagementApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "Frostbyte"
+  }
+}
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Frostbyte",
+  "legalName": "Sky Enterprises",
+  "alternateName": "FrostByte",
+  "url": "https://getfrostbyte.dev",
+  "logo": "https://getfrostbyte.dev/images/Frostbyte.png",
+  "description": "Frostbyte is a project tracker for software built with AI coding agents like Claude Code, Codex and Cursor, from a solo founder to a team of ten.",
+  "sameAs": [
+    "https://github.com/Sky-Enterprises",
+    "https://x.com/getfrostbyte",
+    "https://www.producthunt.com/products/frostbyte",
+    "https://peerlist.io/thamiltonsmith/project/frostbyte",
+    "https://peerpush.com/p/frostbyte"
+  ]
+}
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Frostbyte",
+  "alternateName": "FrostByte",
+  "url": "https://getfrostbyte.dev"
+}
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://getfrostbyte.dev/"
+        },
+
+
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://getfrostbyte.dev/pricing"
+        }
+
+    ]
+}
+{
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Frostbyte",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "For one product and your agent. Includes the MCP agent connection, the Feedback Portal and widget, a public roadmap and changelog, 1 project, 3 people per project, 250 tasks, 15 AI credits per month.",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Indie",
+          "price": "19",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "19",
+            "priceCurrency": "USD",
+            "unitText": "MONTH"
+          },
+          "description": "For multiple products with real users. 5 projects, 5 people per project, unlimited tasks, GitHub and Slack integrations and 300 AI credits per month.",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Studio",
+          "price": "39",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "39",
+            "priceCurrency": "USD",
+            "unitText": "MONTH"
+          },
+          "description": "For many products or bigger teams. Unlimited projects, up to 10 people per project, custom portal domain, identify users, 1,000 AI credits per month, priority support.",
+          "availability": "https://schema.org/InStock"
+        }
+      ]
+    }
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which plan is right for me?","acceptedAnswer":{"@type":"Answer","text":"Start on Free if it's you and your agent on one product. Move to Indie for more projects, more people, GitHub or Slack. Studio is for many products or up to 10 people per project, and adds a custom domain and signed-in users."}},{"@type":"Question","name":"How is Frostbyte different from Linear?","acceptedAnswer":{"@type":"Answer","text":"Linear is an issue tracker for engineering teams, priced per person. Frostbyte is the plan for a founder or small team building with coding agents: the next release, user requests and the decisions behind them, in one place your agent reads before it starts and updates as it works. Prices are flat, so a team of 5 pays $16 a month in total on Indie, billed yearly."}},{"@type":"Question","name":"Is there a free trial of paid plans?","acceptedAnswer":{"@type":"Answer","text":"Your first paid plan starts with a free 7 day trial at checkout, and a card is required. The Free plan needs no card and has no time limit."}},{"@type":"Question","name":"Can I connect my agent on the Free plan?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every plan connects Claude Code, Codex, Cursor, ChatGPT or any MCP client. Your agent runs on your own AI subscription, so it never uses Frostbyte AI credits."}},{"@type":"Question","name":"Do collaborators count as paid seats?","acceptedAnswer":{"@type":"Answer","text":"Not on Free, Indie or Studio: you pay one flat price, and it covers 3, 5 or 10 people per project, including you. Your portal's users and voters never count. Business, for bigger teams, is quoted per person."}},{"@type":"Question","name":"What happens if I hit a plan limit?","acceptedAnswer":{"@type":"Answer","text":"Frostbyte stops that one action, like adding a task past 250 on Free, and offers an upgrade. Nothing you already have is changed or deleted."}},{"@type":"Question","name":"Can I cancel or downgrade any time?","acceptedAnswer":{"@type":"Answer","text":"Yes. Cancel from your billing settings, with no contract or exit fee, and your plan runs to the end of the period. On Free your data stays, but you can't add more of anything over Free's limits until you're back under them."}},{"@type":"Question","name":"What's the difference between my agent and the Frostbyte Agent?","acceptedAnswer":{"@type":"Answer","text":"Your agent is the coding agent you already use. It connects over MCP to read the plan and write progress, notes and decisions back. The Frostbyte Agent is the assistant built into Frostbyte, for quick jobs like polishing a task, drafting release notes or tidying the board. It's the one that uses AI credits."}},{"@type":"Question","name":"How do AI credits work?","acceptedAnswer":{"@type":"Answer","text":"Each project owner's plan includes a monthly pool, shared across the projects they own. A Frostbyte Agent reply costs about 1 credit, release notes 0.3 and convert to task 0.2. Unused credits don't roll over. If you run out, AI features pause until your monthly reset and everything else keeps working, including your own agent."}}]}

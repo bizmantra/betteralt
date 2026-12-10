@@ -1,0 +1,293 @@
+#SNAPSHOT {"url":"https://github.com/riseandignite/minimail","finalUrl":"https://github.com/riseandignite/minimail","fetchedAt":"2026-12-10T03:33:24.550Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"da679233c3afb802e6eab3c077eb680d63f53513b60a402b03a80cd210f30749"}
+GitHub - riseandignite/minimail · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ riseandignite
+ minimail
+ Repository navigation
+ Code
+ Issues
+ Pull requests
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ minimail
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 6
+  ( 6
+)
+ Star 69
+  ( 69
+)
+ You must be signed in to star a repository
+ About
+ No description, website, or topics provided.
+ Resources
+ Readme
+ MIT license
+ Security policy
+ Security policy
+ Activity
+ Stars
+ 69 stars
+ Watchers
+ 1 watching
+ Forks
+ 6 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 66 Commits
+ 66 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .claude
+ .claude
+ desktop
+ desktop
+ docs
+ docs
+ server
+ server
+ shared
+ shared
+ src
+ src
+ tests
+ tests
+ .gitignore
+ .gitignore
+ AGENTS.md
+ AGENTS.md
+ CLAUDE.md
+ CLAUDE.md
+ LICENSE
+ LICENSE
+ README.md
+ README.md
+ SECURITY.md
+ SECURITY.md
+ bun.lock
+ bun.lock
+ electrobun.config.ts
+ electrobun.config.ts
+ index.html
+ index.html
+ package.json
+ package.json
+ tsconfig.json
+ tsconfig.json
+ View all files
+ Repository files navigation
+ README
+ MIT license
+ Security
+ More items
+ minimail
+ a minimal mail client for several gmail accounts, and a foundation for the one
+you actually want.
+ what it does
+ one keyboard-driven inbox for all your gmail accounts. ⌘ k finds any
+command by name, x selects threads to archive or snooze together, and z 
+undoes the last change, then the one before.
+ reply to everyone on a thread, forward with attachments, drafts that save
+to gmail as you type, and ten seconds to undo a send.
+ snooze a thread, or have one you sent come back if nobody replies. it
+returns while minimail is running, or the next time it starts.
+ summaries, reply drafts, tags and grammar fixes from claude, with no api key.
+ the mac app counts unread conversations in the dock and notifies you of new
+ones, not of newsletters or receipts. this needs tagging on.
+ claude code, codex and other agents can search and read your mail, send it,
+or leave drafts for you to check and send.
+ mail opens as plain text, and senders can't see that you opened it.
+ unsubscribe from a newsletter in one click, or open subscriptions ( ⌘ k )
+to see every sender from the last six months and leave the ones you pick
+at once. it remembers who you left, and flags anyone still writing after.
+ runs on your mac. no minimail server, account or analytics.
+ try it
+ bun install 
+ bun run demo 
+ open http://localhost:8787
+. invented mail, nothing connected.
+ use it
+ two ways to run it on your mail. both need bun
+, share
+ ~/.minimail , and should not run at the same time.
+ mac app. its own window, keeps running when you close it, can start at
+login.
+ bun run app 
+ builds Minimail.app into /Applications and opens it. run it again after
+pulling changes. the first build adds ~/.hutch/bin to your PATH in
+ ~/.zshrc . settings › mac app can open it in your browser instead of the
+window.
+ browser. no build, nothing installed. runs while the terminal does.
+ bun start 
+ open the link it prints. the link works once; after that,
+ http://127.0.0.1:8787
+ opens it until the server stops.
+ either way, settings walks you through connecting gmail. minimail asks google
+for one permission, gmail.modify .
+ claude and agents
+ summaries, reply drafts ( ⌘ j ), grammar fixes ( ⌘ ; ) and tags run through
+ claude -p on your mac, so there is no api key. run claude once to sign in.
+a grammar fix sends only what you wrote, not the thread or a forwarded
+message, and undo fix puts your text back.
+ settings › agents lets claude code, codex and other mcp clients search, read
+and send your mail. it shows the line to paste.
+ security
+ mail opens as plain text, the sender's pictures stay unloaded, links and
+lookalike domains are checked, and the server answers only on your mac. see
+ SECURITY.md
+, including what is not covered yet.
+ fork it
+ server/mailbox.ts what a mail source must do. gmail.ts and demo.ts implement it
+server/claude.ts every prompt, and how the model is fenced in
+server/mcp.ts the tools agents get
+src/store.ts all interface state, one reducer
+src/styles.css the whole look
+desktop/main.ts the mac app
+ bun dev reloads as you edit. AGENTS.md
+ says how to work on it.
+ license
+ mit. see LICENSE
+.
+ About
+ No description, website, or topics provided.
+ Resources
+ Readme
+ MIT license
+ Security policy
+ Security policy
+ Activity
+ Stars
+ 69 stars
+ Watchers
+ 1 watching
+ Forks
+ 6 
+ forks
+ Report repository
+ Releases
+ Packages
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

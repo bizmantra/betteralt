@@ -1,0 +1,681 @@
+#SNAPSHOT {"url":"https://github.com/opensetlabs/openset-llm","finalUrl":"https://github.com/opensetlabs/openset-llm","fetchedAt":"2026-12-10T03:33:20.693Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"10f194a8ce4296f0427433978152a1f66b1d5db1b2b1115566999fe266e662b8"}
+GitHub - opensetlabs/openset-llm: Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server. · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ opensetlabs
+ openset-llm
+ Repository navigation
+ Code
+ Issues
+ 13
+  ( 13 )
+ Pull requests
+ 17
+  ( 17 )
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ openset-llm
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 420
+  ( 420
+)
+ Star 3.6k
+  ( 3.6k
+)
+ You must be signed in to star a repository
+ About
+ Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
+ Topics
+ ai
+ avx512
+ cpu-inference
+ edge-ai
+ gguf
+ inference-engine
+ llama-cpp
+ llm
+ llm-inference
+ local-ai
+ local-llm
+ no-gpu
+ on-device-ai
+ openai-api
+ openai-compatible
+ quantization
+ qwen
+ self-hosted
+ speculative-decoding
+ ternary
+ Resources
+ Readme
+ MIT license
+ Code of conduct
+ Code of conduct
+ Contributing
+ Contributing
+ Security policy
+ Security policy
+ Activity
+ Custom properties
+ Stars
+ 3.6k stars
+ Watchers
+ 58 watching
+ Forks
+ 420 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 104 Commits
+ 104 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .github
+ .github
+ bench
+ bench
+ data
+ data
+ demo
+ demo
+ docker
+ docker
+ docs
+ docs
+ kernels
+ kernels
+ patches
+ patches
+ scripts
+ scripts
+ tests
+ tests
+ .gitattributes
+ .gitattributes
+ .gitignore
+ .gitignore
+ CHANGELOG.md
+ CHANGELOG.md
+ CODE_OF_CONDUCT.md
+ CODE_OF_CONDUCT.md
+ CONTRIBUTING.md
+ CONTRIBUTING.md
+ Dockerfile
+ Dockerfile
+ LICENSE
+ LICENSE
+ NOTICE
+ NOTICE
+ README.md
+ README.md
+ SECURITY.md
+ SECURITY.md
+ docker-compose.yml
+ docker-compose.yml
+ get.sh
+ get.sh
+ install.sh
+ install.sh
+ serve
+ serve
+ start
+ start
+ View all files
+ Repository files navigation
+ README
+ Code of conduct
+ Contributing
+ MIT license
+ Security
+ More items
+ openset-llm
+ Fast LLM inference on the hardware you already own. No GPU. 8 GB of RAM, or less. 
+ A 27B model at 17–20 tokens per second and a 9B model at 41–44, on a CPU-only machine with 8 cores and 8 GB of RAM.
+That is 3 to 4 times the next-fastest engine we tested on the same box.
+ Quick start
+ ·
+ Models
+ ·
+ Use it from
+ ·
+ Benchmarks
+ ·
+ Docs
+ ·
+ Community
+ ·
+ Changelog
+ curl -fsSL https://raw.githubusercontent.com/opensetlabs/openset-llm/main/get.sh |
+ bash
+openset-llm 
+ Linux (or WSL2), an x86-64 CPU with AVX-512 (fastest) or AVX2. No clone and no compiler: it installs the engine already built, downloads the model, then opens a chat page. The default is the 27B model (8 GB of RAM); smaller ones
+ run in less. 
+ 17–20 tok/s 
+ 41–44 tok/s 
+ 4.2–4.3× / 3.1× 
+ 8 GB, no GPU 
+ 27B model, 8 vCPU / 8 GB Ice Lake Xeon
+ 9B model, 8 vCPU / 8 GB, new in 0.3.8
+ vs ik_llama.cpp, same file and CPU: 27B / 9B
+ a usual 4-bit 27B file is 16–19 GB
+ Where each number comes from, and how to measure your own machine: Benchmarks
+.
+ What's new in 0.3.8
+ More models, one flag. --model 9b , 4b , 2b and 27b-2.5 install next to the default 27B. Each keeps
+its own folder, so switching is instant and a failed download never costs you the model you had.
+ A 9B model at 41–44 tokens per second on 8 cores, in 2.5 GB of memory: the fast tier for agents and
+extraction, and the first model here that fits inside a 4 GB memory limit.
+ Long context without the trade-off on small models: on 8 GB the 9B keeps speculative decoding on up to
+32k tokens of context.
+ openset-llm install --model <id> adds a model to a one-line install, and openset-llm update keeps the
+models you have.
+ Since launch (0.3.0 to 0.3.7): a one-command install with a prebuilt engine and openset-llm update , a container
+image on every release, 256-bit kernels for CPUs without AVX-512 (3.5× the old path there), and dozens of fixes
+from the community. Release notes
+ · Changelog
+ Pick your model
+ Every model is one of PrismML's ternary Bonsai models, run on this engine's kernels and served through the same
+OpenAI-compatible API. Speeds are for one user on an 8 vCPU / 8 GB cloud machine, default settings, measured on
+2026-12-09 ( method and every row
+).
+ --model 
+ Model
+ Download
+ RAM
+ Tokens per second
+ Coding pass@1 · GSM8K-40
+ Pick it for
+ 27b (default)
+ Bonsai 2 27B
+ 7.3 GB
+ 8 GB
+ 17–20 
+ 83.1 % · 39 / 40
+ the best answers: chat, code, analysis
+ 9b 
+ Bonsai 2 9B
+ 4.7 GB
+ 4 GB
+ 41–44 
+ 72.5 % · 36 / 40
+ agents, extraction, long documents; machines with less than 8 GB
+ 4b 
+ Bonsai 2 4B
+ 2.2 GB
+ 4 GB
+ 56–65
+ 63.8 % · 37 / 40
+ simple, high-volume work
+ 2b 
+ Bonsai 2 2B
+ 0.4 GB
+ 2 GB
+ 74–106
+ 42.5 % · 31 / 40
+ the smallest machines; routing, labelling
+ 27b-2.5 
+ Bonsai 2.5 27B
+ 6.2 GB
+ 8 GB
+ same as 27b 
+ 84.4 % · 38 / 40
+ PrismML's newer 27B: level with 27b on our tests, two caveats
+ Each range is measured on 8 vCPU / 8 GB cloud machines, CPU only.
+The 2b model has no draft head, so it runs plain decoding. RAM floors below 8 GB were checked with a memory limit
+on an 8 GB box, not on a small machine.
+ Not sure? Start with the default. Short on memory, or want speed for agents and extraction: 9b . The quality you
+give up is stated in docs/models.md
+, not hidden.
+ Quick start
+ One command, no clone and no compiler (x86-64 Linux or WSL2 with glibc 2.35 or newer: Ubuntu 22.04, Debian 12
+and later). You can read the script first: get.sh
+.
+ #
+ the 27B model (default): ~7.3 GB download, needs 8 GB of RAM
+curl -fsSL https://raw.githubusercontent.com/opensetlabs/openset-llm/main/get.sh |
+ bash
+ #
+ or the 9B model: ~4.7 GB download, needs 4 GB of RAM
+curl -fsSL https://raw.githubusercontent.com/opensetlabs/openset-llm/main/get.sh |
+ OPENSET_LLM_MODEL=9b bash
+openset-llm #
+ opens a chat page at http://127.0.0.1:8080
+ Add another model later, and choose per run:
+ openset-llm install --model 4b #
+ downloads it and makes it the default
+openset-llm serve --model 27b #
+ one run on another installed model
+openset-llm check #
+ which kernels this CPU gets, and whether the RAM is enough
+openset-llm update #
+ move to the next release; models are kept
+ From source (older systems, or a build tuned to your CPU). Needs git, cmake and a C++ compiler; on Ubuntu or
+Debian: sudo apt install -y build-essential cmake git .
+ git clone https://github.com/opensetlabs/openset-llm &&
+ cd
+ openset-llm
+./install.sh --check #
+ optional: CPU path and RAM, before any download
+./install.sh --model 9b #
+ or just ./install.sh for the 27B model
+./serve #
+ chat at http://127.0.0.1:8080, API at /v1
+ ./start does all of it in one go and opens the chat page. Docker, Windows (WSL2), cloud VMs and prebuilt
+binaries: docs/install.md
+. Running it as a service: docs/deployment.md
+.
+ The chat page is experimental, and its very first reply takes several seconds to begin.
+ Use it from
+ The server speaks the OpenAI API at http://127.0.0.1:8080/v1 , so the clients and agents you already use work
+unchanged. Every snippet below was run against this release ( what was run
+).
+ curl 
+ curl http://127.0.0.1:8080/v1/chat/completions -H '
+Content-Type: application/json '
+ \
+ -d '
+{"messages":[{"role":"user","content":"Write a haiku about cache misses."}]} '
+ OpenAI SDK (streaming and tool calls work the same way: examples
+)
+ from
+ openai
+ import
+ OpenAI
+ # pip install openai
+ client
+ =
+ OpenAI
+( base_url
+ =
+ "http://127.0.0.1:8080/v1"
+, api_key
+ =
+ "unused"
+)
+ reply
+ =
+ client
+. chat
+. completions
+. create
+( model
+ =
+ "openset-llm"
+,
+ messages
+ =
+[{ "role"
+: "user"
+, "content"
+: "Write a haiku about cache misses."
+}])
+ print
+( reply
+. choices
+[ 0
+]. message
+. content
+) 
+ A coding agent (aider shown; give an agent more context than the default 4k)
+ openset-llm serve --no-webui --ctx 16384 #
+ the 9B keeps speculative decoding on at 16k on 8 GB
+OPENAI_API_BASE=http://127.0.0.1:8080/v1 OPENAI_API_KEY=unused \
+ aider --model openai/openset-llm --edit-format whole --no-show-model-warnings stats.py 
+ Open WebUI 
+ OPENAI_API_BASE_URL=http://127.0.0.1:8080/v1 OPENAI_API_KEY=unused ENABLE_OLLAMA_API=False \
+ WEBUI_AUTH=False open-webui serve --port 3000 
+ Several requests at once: ./serve --multi 4 decodes four streams together, 2.3× the total tokens per second of
+one stream on short prompts with the 27B model ( docs/tuning.md
+). The server has no
+authentication: keep it on 127.0.0.1 unless something in front of it adds one.
+ Benchmarks
+ All numbers are for one user on an 8 vCPU / 8 GB cloud machine with no GPU, every engine in its fastest setting,
+same prompts, thinking off, ratios paired per prompt on the same box. Cloud hosts differ, so the absolute speed
+moves with the box; the ratios do not.
+ The 27B model: 17–20 tok/s, 4.2–4.3× ik_llama.cpp and 5.9–6.1× PrismML's llama.cpp fork on the same model file
+(24 prompts × 256 tokens on each of 2 boxes, run twice on different boxes, 2026-11-11 and 2026-11-12).
+ The 9B model: 41–44 tok/s, 3.1× ik_llama.cpp on the same file and 3.1–3.3× mainline llama.cpp running the stock
+4-bit build of the same base model with its own speculative decoding (5.2–5.3× without it). 24 prompts × 256 tokens
+on each of 2 boxes, 2026-12-09.
+ 27B
+ 9B
+ openset-llm ./serve , decode tok/s
+ 17.0–19.7 
+ 40.7–43.8 
+ openset-llm ./serve --no-spec 
+ 9.0–10.0
+ 24.7–29.5
+ ik_llama.cpp -rtr , same model file
+ 4.0–4.6; this engine is 4.2–4.3× faster
+ 13.0–14.0; 3.1× 
+ another engine
+ PrismML's fork, same file: 2.7–3.2; 5.9–6.1× 
+ llama.cpp v1.1.0, 4-bit build of the same base model, with its speculation: 12.3–14.3; 3.1–3.3× 
+ server memory at the default 4k context
+ 7.2 GiB
+ 2.5 GiB
+ GSM8K-40 · coding pass@1 (160 problems)
+ 39 / 40 · 83.1 %
+ 36 / 40 · 72.5 %
+ Every model that ships , with its speed on two kinds of host, memory, long context and quality:
+ docs/models.md
+.
+ The quality you give up with a smaller model is measured, not hidden: on the 160 coding problems the 9B solves
+116 and the 27B 133 (p = 0.005). The speed-ups themselves cost nothing measurable: with the 27B model, scores with
+and without them are statistically the same ( details
+).
+ Long context and agent loops (27B): 5.8× faster agent steps than ik_llama.cpp at 16k context on the 8 GB box
+(55 s against 314 s per step), and resume re-reads 19,101 prompt tokens instead of 96,386 over a recorded
+11-request session. With the 9B model a full 32k prompt still decodes at 16–17 tok/s with speculation on.
+ Other CPUs and other models in the same 8 GB: AMD Zen 4 and Zen 5, CPUs without AVX-512, mainline llama.cpp
+on the 27B model, and Inkling 2 Mini are on the benchmark page
+ and the
+ CPU page
+.
+ How it works
+ An LLM is not a sealed box. It is a stack of parts you can rewrite: matmul kernels, decoding, attention, caches. We
+rewired that machinery to change where a model runs: on the ordinary CPUs the world already owns, not only on GPUs.
+Search, extraction and agents then run locally with no per-token fee.
+ openset-llm is a patch set on PrismML's llama.cpp fork (pinned at e3de715 ), applied by install.sh :
+ New kernels for the ternary weights , for generating and for reading prompts: AVX-512, and 256-bit (AVX2 /
+AVX-VNNI) for CPUs without it.
+ Speculative decoding with the model's own multi-token-prediction head: the engine drafts a few tokens ahead
+and the full model checks every one.
+ A fused attention kernel that keeps long contexts fast.
+ Several requests in one pass ( ./serve --multi N ); with the default model every stream's output is
+byte-identical to the same request served alone.
+ Agent loops resume: when a client resends a long prompt with a changed ending, the server continues from where
+the two diverge instead of reading it all again. Replies are byte-identical.
+ Defaults are the fastest settings. Switches: --model ID , --ctx N , --no-spec (plain decoding), --multi N ,
+ --think , --no-resume , and the experimental compact attention caches --kv8 / --kv6 / --kv5 for longer
+context on 8 GB. Memory budget, long context, --multi and LoRA adapters: docs/tuning.md
+.
+ Which CPUs
+ ./install.sh --check (or openset-llm check ) prints the path your machine gets.
+ CPU
+ Path
+ Status
+ Intel Xeon Ice Lake and newer, AMD Zen 4 / Zen 5 (EPYC 9004 / 9005, Ryzen 7000 / 9000)
+ full fast path (AVX-512 VNNI + VBMI)
+ measured on Ice Lake, Zen 4 and Zen 5
+ Intel Xeon Cascade Lake / Cooper Lake
+ partial fast path (AVX-512 VNNI, no VBMI)
+ 0.67–0.82× the full path, measured with that build on Ice Lake / Zen 4 boxes
+ Intel Core (12th gen and newer, and older ones without AVX-512), AMD Zen 1 to 3, Skylake-SP / -X
+ 256-bit kernels (AVX2, AVX-VNNI where present)
+ measured on Ice Lake server VMs with AVX-512 disabled: 0.7× of the AVX-512 path for the 27B model, 3.5× the fork's own kernel
+ ARM64 Linux
+ fallback: the fork's kernel
+ builds; untested
+ Apple Silicon
+ not supported by install.sh yet
+ use PrismML's Metal build; a port is in review ( #177
+)
+ The full table, every measurement and the commands for AVX2 machines: docs/cpus.md
+.
+ Limits
+ Hardware: the fast path needs x86 with AVX-512 VNNI + VBMI. Measured on Intel Ice Lake, AMD Zen 4 and Zen 5;
+the AVX2 path was measured on Ice Lake server VMs with AVX-512 disabled ( docs/cpus.md
+). The 8 vCPU
+of our test boxes behave like 8 physical cores; a typical cloud 8 vCPU (AWS / GCP / Azure) is 4 cores, so expect
+lower absolute speed there.
+ Memory floors are enforced: the installer stops on a machine below a model's floor (8 GB for the 27B models,
+4 GB for 9b and 4b , 2 GB for 2b ), because the system would swap or kill the server.
+ Context is 4,096 tokens by default. With a 27B model on a machine under 12 GB, serve switches to plain
+decoding above 4k (above 8k with --kv8 , 12k with --kv6 , 16k with --kv5 ; the compact caches are experimental
+and were measured with the default model on one CPU class). The smaller models keep speculation on
+at any context up to the 32k we measured on 8 GB.
+ Speculation changes a reply only at near-ties: with the 27B model, greedy replies are byte-identical to plain
+decoding on 17/24 of the benchmark prompts and 75/128 of a broader set; task scores are the same.
+ Speed depends on the text and the machine. Speculative decoding gains most on text the model finds predictable
+(summaries, rewrites, code edits) and less on short open questions; the numbers here are for the benchmark prompts.
+ Resume keeps prompt states on disk. To continue agent loops quickly, the server saves up to 8 prefix states
+(about 0.3 GB each with the 27B model) in ~/.openset-llm/state . Delete that folder to clear them, or run
+ ./serve --no-resume .
+ The models are PrismML's ternary Bonsai models , with thinking off by default ( ./serve --think ). The server
+repacks the weights every time it starts, before it accepts requests (20–45 s for the 27B model on the box we
+measured). How each ternary model compares with its full-precision original is on PrismML's model cards.
+ What was built with the 27B model is only guaranteed there. A --multi stream is byte-identical to the same
+request alone with the default model; with the other models one or two streams in eight differed. The compact
+attention caches, agent-loop resume numbers and LoRA adapters were measured with the default model only
+( what works with which model
+).
+ Reproduce
+ Most tables come from bench/ : box setup, the rival engines built at pinned commits with the flags shown, every arm
+interleaved on the same box, and one script that prints the tables. How to run it, and the few inputs we cannot
+publish: bench/README.md
+. For your own machine, one command prints a ready-to-paste block in about
+five minutes:
+ ./bench/quick.sh --plain #
+ the installed default model
+./bench/quick.sh --plain --model 9b #
+ another installed model
+ Documentation
+ docs/models.md
+ every model: files, memory, speed, quality, what was not measured
+ docs/benchmarks.md
+ the 27B benchmark in full: engines, long context, agent loops, quality
+ docs/install.md
+ Linux, Docker, Windows (WSL2), cloud, prebuilt binaries
+ docs/integrations.md
+ OpenAI SDK, curl, coding agents, Open WebUI
+ docs/tuning.md
+ memory budget, long context, --multi , LoRA adapters
+ docs/cpus.md
+ which CPUs get which kernels, and the AVX2 measurements
+ docs/deployment.md
+ WSL2 memory, systemd service
+ bench/README.md
+ reproduce the numbers
+ Community
+ openset-llm is built in the open. The last three releases (0.3.5 to 0.3.7) were all contributors' fixes, and the
+9B model in this one started as a community proposal. Thank you.
+ Tell us how fast it is on your CPU. Run ./bench/quick.sh --plain and paste the block it prints as a
+ "Measurement on my machine" issue
+. Laptops,
+desktops and AVX2-only chips are the numbers we lack most.
+ Report a bug with the output of ./install.sh --check and the line ./serve prints at start.
+ Send a patch: CONTRIBUTING.md
+. Security issues: SECURITY.md
+.
+ Star the repository if it is useful to you: it is how others find it.
+ Roadmap
+ What is being worked on in the open. No dates: each lands when it is measured and reviewed.
+ macOS on Apple Silicon ( #177
+, #79
+)
+ Native Windows ( #170
+, #161
+)
+ ARM64 kernels ( #11
+)
+ More models ( #156
+)
+ Guides for coding agents, gateways and metrics ( #15
+, #28
+, #196
+)
+ Many-core servers and NUMA ( #23
+, #21
+)
+ Measurements on real AVX2-only laptops and desktops ( #165
+, #160
+)
+ Licence and credits
+ MIT (see LICENSE
+; the ggml authors' copyright is kept). This engine stands on other people's work:
+ ggml / llama.cpp
+, PrismML
+ (the ternary
+Bonsai models, the PTQ1_0 format and the fork this is built on), unsloth (the 27B model's MTP head) and the Qwen team
+(the base models). Credits and model licences are in NOTICE
+. The weights are Apache 2.0 and are
+downloaded from Hugging Face, not redistributed here.
+ About
+ Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
+ Topics
+ ai
+ avx512
+ cpu-inference
+ edge-ai
+ gguf
+ inference-engine
+ llama-cpp
+ llm
+ llm-inference
+ local-ai
+ local-llm
+ no-gpu
+ on-device-ai
+ openai-api
+ openai-compatible
+ quantization
+ qwen
+ self-hosted
+ speculative-decoding
+ ternary
+ Resources
+ Readme
+ MIT license
+ Code of conduct
+ Code of conduct
+ Contributing
+ Contributing
+ Security policy
+ Security policy
+ Activity
+ Custom properties
+ Stars
+ 3.6k stars
+ Watchers
+ 58 watching
+ Forks
+ 420 
+ forks
+ Report repository
+ Releases
+ Packages
+ Used by
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.
