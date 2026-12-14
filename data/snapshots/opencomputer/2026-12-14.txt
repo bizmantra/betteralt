@@ -1,0 +1,297 @@
+#SNAPSHOT {"url":"https://opencomputer.dev","finalUrl":"https://opencomputer.dev/","fetchedAt":"2026-12-14T03:34:11.679Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"a76f7df17bee22b1021f6d0209e9d15d62dcffc0a384ae9de0d83d171157c73d"}
+The open source alternative to Devin. – OpenComputer 
+@Computer · active
+ How it works
+ Self-hosting
+ Pricing
+ Download
+ Docs
+ 2,067
+ Start free
+Read the launch post →
+ The open source 
+ alternative to Devin.
+ Blazing fast coding agents on a persistent cloud 
+ computer. Drive them from the web app. Self‑host on your own cloud, or use ours.
+ Start free
+ Open the web app →
+ Star on GitHub 
+ 2,067
+ Talk to founders
+ Apache-2.0 ·
+ Self-host on AWS, Azure or Google Cloud
+ ·
+ Desktop app for Mac, Windows and Linux
+ Bring your own subscription:
+ Claude Pro or Max
+ ChatGPT Plus or Pro
+or an API key
+ No subscription? Use ours at cost.
+ Thread
+ Payments track
+ I
+ Igor
+ 11:51 AM
+ @
+Computer
+, a customer was charged twice when Stripe retried a webhook. Find out why and fix it.
+ 👀
+2
+ 2 replies 
+ oc
+ Computer
+ APP
+ 11:51 AM
+ ✓
+ Read webhooks/stripe.ts · Wrote a failing test
+ The handler charges on every delivery, so a retry charges again. Now it records each event id and skips the ones it has seen.
+ oc
+ Computer
+ APP
+ 11:52 AM
+ Fix double charge on webhook retry
+ #252
+ Retried events are skipped by id. The new test replays one delivery twice.
+ ✓
+ lint
+ ✓
+ typecheck
+ ✓
+ tests
+ +38
+ −4
+ 🙏
+1
+ Reply…
+ Computer
+ is typing
+ runs on your own cloud
+Payments track · Thursday, 11:51–11:52 AM 
+ 9:06
+ Reminder email for skipped invites
+ 9:41
+ Empty state for new projects
+ 10:04
+ Add CSV export to invoices
+ 10:17
+ Quote commas in CSV rows
+ 11:52
+ Fix double charge on webhook retry
+ 2:31
+ Move invite step to the end
+ 3:08
+ Dark mode for the editor
+ 4:13
+ Black upgrade button on pricing
+ 9:06
+ Reminder email for skipped invites
+ 9:41
+ Empty state for new projects
+ 10:04
+ Add CSV export to invoices
+ 10:17
+ Quote commas in CSV rows
+ 11:52
+ Fix double charge on webhook retry
+ 2:31
+ Move invite step to the end
+ 3:08
+ Dark mode for the editor
+ 4:13
+ Black upgrade button on pricing
+Web app
+ Your agents, on a cloud computer.
+ Every thread runs on a persistent cloud machine with your repos, dependencies and caches already there. Tracks are manager agents that organize your work with persistent context, so the sidebar shows only what's in progress, grouped by Track.
+ Open the web app
+ →
+ app.opencomputer.dev
+ app.opencomputer.dev
+ FIG. 01
+How it works
+ The infinitely scalable computer for agents.
+ One place for agents to run, write code, test, verify and ship it, on compute that grows with them.
+ Run.
+ Agents on an always-on computer, many sessions at once.
+ Write.
+ Every thread gets its own session and copy of your repositories, on a warm disk.
+ Test.
+ New. CI runs on the same computer, each job in its own microVM, 4 to 8 at once.
+ Verify.
+ Preview environments and heavy builds on extra compute, on demand.
+ Ship.
+ A tested pull request, back in your thread.
+ CI on your computer →
+ Self-hosting guide →
+ Your team
+ Threads in the web app
+ GitHub Actions
+ runs-on: opencomputer
+ Your computer · always on
+ Agents
+ Claude Code, Codex, a session per thread
+ CI jobs New
+ A microVM each, 4 to 8 at once
+ when it's busy
+ Extra compute, on demand
+ Preview environments, heavy builds, CI overflow
+ CI on the same computer
+your computer · how it works 
+ Benchmark
+ Task to first push in 24 seconds.
+ As fast as Claude Code on your laptop, and twice as fast as other cloud coding agents on the same task.
+ Read the benchmark →
+ OpenComputer
+ 24s
+ Replicas
+ 53s
+ Capy
+ 55s
+ Hoplite
+ 69s
+ Devin
+ 72s
+ FIG. 02
+It’s fast. Really, really fast.
+ Doesn’t make you wait.
+ It answers while the question is still on your mind.
+ Replies stream in as they are written.
+ Shows every file it opens and every command it runs.
+ UI changes come with a screenshot and a preview link.
+Dana
+Computer
+ 4:12 PM
+ 4:13 PM
+ Thread
+ Web track
+ D
+ Dana
+ 4:12 PM
+ @
+Computer
+ pricing card should look more like this, the upgrade button gets lost 
+ upgrade
+ sketch.png 
+ oc
+ Computer
+ APP
+ 4:13 PM
+ ✓
+ Read PricingCard.tsx · Edit +6 −3 · Screenshot
+ before →
+ full width, black 
+ Opened #231
+.
+ ●
+ Checks running
+ 🚀
+2
+ 🙏
+1
+ Reply…
+ Computer
+ is typing
+ started from a sketch
+Web track · Tuesday, 4:12–4:13 PM 
+ FIG. 03
+For the team
+ Built for multiplayer.
+ Everyone in the thread sees the work and can reply to it.
+ Anyone in the thread can give it direction, not only the person who asked.
+ Conventions one person explains apply to everyone's later requests.
+ The thread records who asked for each change, what changed and why.
+Mira
+Igor
+Utpal
+Computer
+ Wed 2:31 PM
+ Thu 9:06 AM
+ Thread
+ M
+ I
+ U
+Onboarding track
+ M
+ Mira
+ 2:31 PM
+ @
+Computer
+, new users skip the invite step. Can we make it the last step instead of the first?
+ 4 replies 
+ oc
+ Computer
+ APP
+ 2:31 PM
+ ✓
+ Edit src/onboarding/steps.ts
+ Moved it to the end. Preview is up on the branch.
+ I
+ Igor
+ 2:40 PM
+ keep the skip link, some teams are solo
+Thursday 
+ U
+ Utpal
+ 9:05 AM
+ @
+Computer
+, lots of teams still skip it. Add a reminder email a few days after signup.
+ oc
+ Computer
+ APP
+ 9:06 AM
+ ✓
+ Edit src/emails/inviteReminder.tsx
+ Added on the same branch, so it only goes to teams that used Igor's skip link.
+ ✅
+3
+ Reply…
+ Computer
+ is typing
+ picked up the next morning
+Onboarding track · three people, two days 
+Pricing
+ One computer, always on. $20 your first month.
+ $20
+ first month
+ then $200/month · no trial
+ Start for $20 →
+ Always-on computer for your agents and CI
+ Your Claude or ChatGPT plan or API key, or our tokens at API prices
+ 4 CI jobs in parallel, up to 8
+ 2, 4 or 8 vCPU per CI job
+ 100 min
+ overflow included
+ $0.0012
+ per min after, per 2 vCPU
+ Your cap
+ overflow stops there
+ Enterprise
+ More computers, more parallel jobs, your own cloud.
+ Talk to founders
+ Overflow comes from prepaid credits: packs of $10, $50, $200, with optional auto top-up. Nothing is billed after the fact.
+ Ship your next change from the cloud.
+ Start a thread in the web app. Your agent runs on a cloud computer that’s already warm.
+ Start free
+ Open the web app →
+ Talk to founders
+ Or run it yourself: self-hosting guide
+ · source on GitHub
+ © 2026 OpenComputer
+ Web app
+ Desktop app
+ Docs
+ Compare
+ GitHub
+Computer is typing
+ Set in Inter, Geist Mono and Newsreader. Drawn in the cloud.
+ Hold ⌥ to inspect
+ Inspect
+ Press g for the grid
+ Grid
+ @
+Computer
+ @
+Computer
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://opencomputer.dev/#website","name":"OpenComputer","url":"https://opencomputer.dev/","description":"OpenComputer is an open-source cloud computer for coding agents: start a thread in the web app and it runs Claude Code or Codex on a persistent cloud machine and opens a pull request.","publisher":{"@id":"https://opencomputer.dev/#organization"}},{"@type":"Organization","@id":"https://opencomputer.dev/#organization","name":"OpenComputer","url":"https://opencomputer.dev/","logo":"https://opencomputer.dev/favicon.ico","description":"OpenComputer builds an open-source cloud coding agent that runs Claude Code and Codex on persistent cloud machines, from the web app, an API and a CLI, hosted or self-hosted.","legalName":"DGGR Inc.","address":{"@type":"PostalAddress","streetAddress":"535 Mission Street, 14th Floor","addressLocality":"San Francisco","addressRegion":"CA","postalCode":"94105","addressCountry":"US"},"parentOrganization":{"@type":"Organization","name":"Digger","legalName":"DGGR Inc.","url":"https://digger.dev/"},"sameAs":["https://github.com/diggerhq/opencomputer"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","email":"utpal@opencomputer.dev","url":"https://opencomputer.dev/contact/","availableLanguage":"en"}]},{"@type":"SoftwareApplication","@id":"https://opencomputer.dev/#software","name":"OpenComputer","url":"https://opencomputer.dev/","description":"Cloud computer for coding agents that runs Claude Code and Codex on a persistent cloud Linux machine per workspace. Start a thread in the web app and get a tested pull request. Open source and self-hostable.","applicationCategory":"DeveloperApplication","operatingSystem":"Web","offers":[{"@type":"Offer","name":"OpenComputer","price":"200","priceCurrency":"USD","description":"An always-on computer per workspace for your agents and CI: $20 the first month, then $200 a month, no trial. CI overflow: 100 minutes included, then $0.0012 a minute per 2 vCPU.","url":"https://opencomputer.dev/#pricing"}],"publisher":{"@id":"https://opencomputer.dev/#organization"},"softwareHelp":{"@type":"CreativeWork","url":"https://docs.opencomputer.dev/"},"applicationSubCategory":"AI coding agent"}]}
