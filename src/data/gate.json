@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T03:53:28.090Z",
+ "generatedAt": "2026-12-14T03:55:10.872Z",
  "maxAgeDays": 14,
  "linkCheck": "293 links checked, 1 dead",
  "tools": {
@@ -131,8 +131,8 @@
   },
   "lovable": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/lovable/2026-12-14.txt"
+   "checkedAt": "2026-11-30",
+   "snapshot": "data/snapshots/lovable/2026-11-30.txt"
   },
   "bolt": {
    "verified": true,
@@ -284,8 +284,8 @@
   },
   "rytr": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/rytr/2026-12-14.txt"
+   "checkedAt": "2026-12-03",
+   "snapshot": "data/snapshots/rytr/2026-12-03.txt"
   },
   "writer": {
    "verified": true,
@@ -311,8 +311,8 @@
   },
   "prowritingaid": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/prowritingaid/2026-12-14.txt"
+   "checkedAt": "2026-12-07",
+   "snapshot": "data/snapshots/prowritingaid/2026-12-07.txt"
   },
   "hemingway": {
    "verified": true,
@@ -369,10 +369,10 @@
   },
   "canva": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/canva/2026-12-14.txt",
-   "inCheckedAt": "2026-12-14",
-   "inSnapshot": "data/snapshots/canva/2026-12-14.in.txt"
+   "checkedAt": "2026-12-07",
+   "snapshot": "data/snapshots/canva/2026-12-07.txt",
+   "inCheckedAt": "2026-12-07",
+   "inSnapshot": "data/snapshots/canva/2026-12-07.in.txt"
   },
   "adobe-express": {
    "verified": true,
@@ -452,9 +452,10 @@
    "snapshot": "data/snapshots/kling/2026-12-14.txt"
   },
   "invideo": {
-   "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/invideo/2026-12-14.txt"
+   "verified": false,
+   "checkedAt": "2026-10-29",
+   "snapshot": "data/snapshots/invideo/2026-10-29.txt",
+   "reason": "stale"
   },
   "otter": {
    "verified": true,
@@ -531,9 +532,10 @@
    "snapshot": "data/snapshots/beautiful-ai/2026-12-14.txt"
   },
   "pitch": {
-   "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/pitch/2026-12-14.txt"
+   "verified": false,
+   "checkedAt": "2026-10-29",
+   "snapshot": "data/snapshots/pitch/2026-10-29.txt",
+   "reason": "stale"
   },
   "plus-ai": {
    "verified": true,
@@ -556,9 +558,10 @@
    "snapshot": "data/snapshots/udio/2026-12-14.txt"
   },
   "soundraw": {
-   "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/soundraw/2026-12-14.txt"
+   "verified": false,
+   "checkedAt": "2026-10-29",
+   "snapshot": "data/snapshots/soundraw/2026-10-29.txt",
+   "reason": "stale"
   },
   "aiva": {
    "verified": true,
@@ -686,9 +689,10 @@
    "reason": "never-verified"
   },
   "tidio": {
-   "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/tidio/2026-12-14.txt"
+   "verified": false,
+   "checkedAt": "2026-11-19",
+   "snapshot": "data/snapshots/tidio/2026-11-19.txt",
+   "reason": "stale"
   },
   "shopify-magic": {
    "verified": true,
@@ -774,9 +778,10 @@
    "snapshot": "data/snapshots/loom/2026-12-14.txt"
   },
   "cap": {
-   "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/cap/2026-12-14.txt"
+   "verified": false,
+   "checkedAt": "2026-11-26",
+   "snapshot": "data/snapshots/cap/2026-11-26.txt",
+   "reason": "stale"
   },
   "tella": {
    "verified": true,
@@ -785,8 +790,8 @@
   },
   "krea": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/krea/2026-12-14.txt"
+   "checkedAt": "2026-12-03",
+   "snapshot": "data/snapshots/krea/2026-12-03.txt"
   },
   "logseq": {
    "verified": true,
@@ -907,8 +912,8 @@
   },
   "itsaplan": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/itsaplan/2026-12-14.txt"
+   "checkedAt": "2026-12-07",
+   "snapshot": "data/snapshots/itsaplan/2026-12-07.txt"
   },
   "genoffice": {
    "verified": true,
@@ -1202,8 +1207,8 @@
   },
   "opencomputer": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/opencomputer/2026-12-14.txt"
+   "checkedAt": "2026-12-10",
+   "snapshot": "data/snapshots/opencomputer/2026-12-10.txt"
   },
   "agent-desktop": {
    "verified": true,
@@ -1420,9 +1425,14 @@
    "kind": "price-source"
   }
  ],
- "hard": 37,
+ "hard": 0,
  "soft": [
   "[max-age] mem: newest snapshot 2026-11-16 is older than 14 days → shown as not yet verified",
+  "[max-age] invideo: newest snapshot 2026-10-29 is older than 14 days → shown as not yet verified",
+  "[max-age] pitch: newest snapshot 2026-10-29 is older than 14 days → shown as not yet verified",
+  "[max-age] soundraw: newest snapshot 2026-10-29 is older than 14 days → shown as not yet verified",
+  "[max-age] tidio: newest snapshot 2026-11-19 is older than 14 days → shown as not yet verified",
+  "[max-age] cap: newest snapshot 2026-11-26 is older than 14 days → shown as not yet verified",
   "[dead-link] pippin: price-source https://pippin.chat/agents.md (http 404) → hidden"
  ]
 }
