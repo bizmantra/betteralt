@@ -1,0 +1,396 @@
+#SNAPSHOT {"url":"https://github.com/LeoStehlik/no-slop-ui","finalUrl":"https://github.com/LeoStehlik/no-slop-ui","fetchedAt":"2026-12-16T19:20:09.117Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"4804a14ac64b28aa7ae5cda35c5dd1001f86e6e8c6a9bad3b5abe461f45e7615"}
+GitHub - LeoStehlik/no-slop-ui: Spot buried actions and hard-to-scan tables in AI-generated UI. A frontend design and review skill for Codex, Claude Code, OpenClaw and Cursor. · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ LeoStehlik
+ no-slop-ui
+ Repository navigation
+ Code
+ Issues
+ Pull requests
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ no-slop-ui
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 12
+  ( 12
+)
+ Star 212
+  ( 212
+)
+ You must be signed in to star a repository
+ About
+ Spot buried actions and hard-to-scan tables in AI-generated UI. A frontend design and review skill for Codex, Claude Code, OpenClaw and Cursor.
+ no-slop-ui.dev/
+ Topics
+ accessibility
+ agent-skills
+ ai-agents
+ ai-generated-ui
+ ai-ui
+ claude-code
+ codex
+ cursor
+ design-review
+ design-systems
+ developer-tools
+ frontend
+ frontend-ai
+ frontend-design
+ no-slop-ui
+ openclaw
+ ui-design
+ ui-review
+ usability
+ Resources
+ Readme
+ MIT license
+ Contributing
+ Contributing
+ Activity
+ Stars
+ 212 stars
+ Watchers
+ 0 watching
+ Forks
+ 12 
+ forks
+ Report repository
+ master
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 46 Commits
+ 46 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .agent/
+ tasks/
+ no-slop-ui-v03-conversion
+ .agent/
+ tasks/
+ no-slop-ui-v03-conversion
+ .github/
+ workflows
+ .github/
+ workflows
+ assets
+ assets
+ docs
+ docs
+ examples
+ examples
+ references
+ references
+ scripts
+ scripts
+ AGENTS.md
+ AGENTS.md
+ CHANGELOG.md
+ CHANGELOG.md
+ CONTRIBUTING.md
+ CONTRIBUTING.md
+ LICENSE
+ LICENSE
+ README.md
+ README.md
+ SKILL.md
+ SKILL.md
+ View all files
+ Repository files navigation
+ README
+ Contributing
+ MIT license
+ More items
+ no-slop-ui
+ A frontend design and UI review skill for Codex, Claude Code, OpenClaw and Cursor. 
+ Use no-slop-ui to catch generic AI slop in dashboards, forms and tables. It gives your coding agent concrete design rules and a checklist to show whether the screen works for the person using it.
+ Try the release queue
+ or install the skill
+.
+ Explore the dashboard
+, invite form
+ and empty states
+.
+ Before and after
+ Find the blocked release and its owner. Try the first draft
+ and the redesign
+ with the same eight sample releases.
+ At 1280 × 800, the first draft shows three complete cards. The redesign shows all eight releases. Neither starts with a release selected. See the original Show HN redesign and what changed
+.
+ For a different kind of task, choose a walk in the Place17 field guide
+. Try switching between the list and the map after selecting a route. These examples include human design decisions and edits.
+ Try a UI review
+ How to fix generic AI-generated UI in Claude Code and Codex
+ walks through the same review with screenshots and a prompt you can use without installation.
+ Pick a screen your agent has built. Give it the rules
+ and this prompt.
+ Review this screen before changing it. What is the user's main task?
+Check it at phone, tablet and desktop widths. Flag anything clipped,
+any missing state and any decoration that competes with the task.
+Use the no-slop-ui checklist. Show the smallest useful fix and give
+a PASS, REVISE or ESCALATE verdict with evidence.
+ Review checklist
+ Prompts for Codex, Claude Code and Cursor
+ Local example
+ Install the skill
+ Choose one method. Review the skill
+ and references
+ before installing.
+ OpenClaw via ClawHub
+ openclaw skills install @leostehlik/no-slop-ui 
+ Codex, Claude Code and other supported agents via skills.sh
+ Requires Node.js 22.20 or newer. Run this in the project where you want the skill.
+ npx skills@1.10.1 add https://github.com/LeoStehlik/no-slop-ui --skill no-slop-ui 
+ Recent Work
+ See how the rules work in two shipped interfaces
+.
+ WrenLore website
+ The homepage shows the actual wiki editor. A visitor can judge how legible a busy page is before installing anything. See the layout decisions
+ or try editing a page
+.
+ DoubleMint pool dashboard
+ A dense operational interface rebuilt around real mining, network, block, payout and health data. The charts and metrics exist because miners use them.
+ What It Blocks
+ Glassmorphism and frosted panels
+ Decorative gradient backgrounds, gradient text, and glow
+ Huge rounded cards and floating shells
+ Hero sections inside internal dashboards
+ Fake metric grids that fill space but do not support the task
+ Eyebrow labels and vague SaaS filler copy
+ Transform, bounce, scale, or spring hover effects
+ One-hue purple/blue-dark palettes that read as generic AI output
+ Full list: references/banned-patterns.md 
+.
+ Works With
+ No Slop UI is framework-agnostic. It is a rule set and review surface, not a component library.
+ Surface
+ Use it how
+ Codex
+ Add SKILL.md to repo instructions or the task brief before UI work starts.
+ Claude Code
+ Add the skill rules to project memory or paste the quick prompt from docs/agent-snippets.md 
+.
+ OpenClaw
+ Install as a workspace skill and invoke it for frontend implementation or review.
+ Cursor / custom agents
+ Paste the short guardrail prompt and require the checklist verdict in the final response.
+ Frontend stacks it fits: React, Next.js, Vue, Svelte, Tailwind, shadcn/ui, plain HTML/CSS dashboards, and internal tools.
+ Tiny Agent Snippets
+ Copy the relevant snippet from docs/agent-snippets.md 
+:
+ Codex repo instruction
+ Claude Code project instruction
+ OpenClaw skill usage
+ Cursor/custom-agent prompt
+ Pull-request review prompt
+ Review Checklist
+ Use examples/review-checklist.md 
+ after an agent generates or edits UI.
+ Revise for a hard visual ban or two failed checks. Escalate conflicts with accessibility, product constraints or the existing design system.
+ Run the example locally
+ git clone https://github.com/LeoStehlik/no-slop-ui.git
+ cd
+ no-slop-ui
+python3 scripts/validate_skill_repo.py 
+ Open examples/before-after.html
+ in your browser and resize the window. The project validator checks local links and metadata. Use the review checklist
+ for the interface itself.
+ Repository Map
+ no-slop-ui/
+├── SKILL.md Core rules and activation boundary
+├── references/
+│ ├── banned-patterns.md Full banned list with examples
+│ ├── colour-palettes.md Conservative palettes when no system exists
+│ └── stack-recipes.md Tested stack compositions and selection rules
+├── examples/
+│ ├── before-after.html Browser-openable before/after demo
+│ ├── recent-work.md Real WrenLore and DoubleMint implementation notes
+│ ├── review-checklist.md Fast acceptance checklist
+│ └── README.md Example index
+├── docs/
+│ ├── agent-snippets.md Copy-paste setup snippets
+│ └── conversion-proof.md Cards and rows walkthrough
+├── assets/
+│ ├── no-slop-ui-before-after.svg Static review queue comparison
+│ └── recent-work/ Screenshots from shipped interfaces
+└── scripts/
+ └── validate_skill_repo.py Link and metadata validator
+ The Standard
+ Start with the task and a screen that already works in your product. Keep what makes the product recognisable. Ask about a missing decision only if it would change the design.
+ For a work screen without an established design system, start with the following defaults.
+ Stable sidebar or toolbar dimensions
+ Clear type hierarchy with normal product-scale text
+ Solid surfaces, subtle borders, restrained shadows
+ Buttons with 6-10px radius, no gradients, no pills everywhere
+ Tables, forms, menus, filters, and tabs that behave like familiar software
+ Responsive constraints that stop text and controls from overlapping
+ Direct labels and headings that describe the user task
+ Share a review
+ If the checklist caught a real issue, open an issue
+ with the task, viewport and a small, anonymised example. A GitHub star helps other developers find the skill.
+ Inspiration
+ Inspired by Uncodixfy
+ by cyxzdev. This version focuses on agent-generated production interfaces.
+ License
+ MIT - see LICENSE
+.
+ About
+ Spot buried actions and hard-to-scan tables in AI-generated UI. A frontend design and review skill for Codex, Claude Code, OpenClaw and Cursor.
+ no-slop-ui.dev/
+ Topics
+ accessibility
+ agent-skills
+ ai-agents
+ ai-generated-ui
+ ai-ui
+ claude-code
+ codex
+ cursor
+ design-review
+ design-systems
+ developer-tools
+ frontend
+ frontend-ai
+ frontend-design
+ no-slop-ui
+ openclaw
+ ui-design
+ ui-review
+ usability
+ Resources
+ Readme
+ MIT license
+ Contributing
+ Contributing
+ Activity
+ Stars
+ 212 stars
+ Watchers
+ 0 watching
+ Forks
+ 12 
+ forks
+ Report repository
+ Releases
+ Packages
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

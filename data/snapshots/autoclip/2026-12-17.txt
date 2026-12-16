@@ -1,0 +1,636 @@
+#SNAPSHOT {"url":"https://github.com/zhouxiaoka/autoclip","finalUrl":"https://github.com/zhouxiaoka/autoclip","fetchedAt":"2026-12-16T19:19:56.671Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"2ae39ba35663daa2e527183e4c2933a896502c0eb8f318dfd4c7ba7d78e0a53b"}
+GitHub - zhouxiaoka/autoclip: AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ zhouxiaoka
+ autoclip
+ Repository navigation
+ Code
+ Issues
+ 29
+  ( 29 )
+ Pull requests
+ 4
+  ( 4 )
+ Discussions
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ autoclip
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 3.1k
+  ( 3.1k
+)
+ Star 24.4k
+  ( 24.4k
+)
+ You must be signed in to star a repository
+ About
+ AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
+ autoclip.tv/
+ Topics
+ ai-agent
+ ai-video-editor
+ claude-code
+ content-repurposing
+ desktop-app
+ douyin
+ instagram-reels
+ local-first
+ mcp
+ mcp-server
+ open-source
+ opusclip-alternative
+ podcast
+ subtitles
+ tiktok
+ video-clipping
+ video-editing-software
+ whisper
+ xiaohongshu
+ youtube-shorts
+ Resources
+ Readme
+ MIT license
+ Contributing
+ Contributing
+ Security policy
+ Security policy
+ Activity
+ Stars
+ 24.4k stars
+ Watchers
+ 73 watching
+ Forks
+ 3.1k 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 2,016 Commits
+ 2,016 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .claude-plugin
+ .claude-plugin
+ .github
+ .github
+ backend
+ backend
+ docker
+ docker
+ docs
+ docs
+ frontend
+ frontend
+ packaging
+ packaging
+ prompt
+ prompt
+ scripts
+ scripts
+ skills
+ skills
+ src-tauri
+ src-tauri
+ templates-catalog
+ templates-catalog
+ .coderabbit.yaml
+ .coderabbit.yaml
+ .dockerignore
+ .dockerignore
+ .gitattributes
+ .gitattributes
+ .gitignore
+ .gitignore
+ .mcp.json
+ .mcp.json
+ AGENTS.md
+ AGENTS.md
+ CLAUDE.md
+ CLAUDE.md
+ CODE_SIGNING_POLICY.md
+ CODE_SIGNING_POLICY.md
+ Dockerfile
+ Dockerfile
+ LICENSE
+ LICENSE
+ MANIFEST.in
+ MANIFEST.in
+ README.md
+ README.md
+ docker-compose.yml
+ docker-compose.yml
+ env.example
+ env.example
+ pyproject.toml
+ pyproject.toml
+ requirements.txt
+ requirements.txt
+ server.json
+ server.json
+ setup.py
+ setup.py
+ View all files
+ Repository files navigation
+ README
+ Contributing
+ MIT license
+ Security
+ More items
+ AutoClip
+ Turn any video, link, or live stream into ready-to-post clips.
+ The open-source OpusClip alternative — local-first AI clipping for podcasts, interviews, and gaming streams with smart reframing, captions, covers, titles, and built-in MCP for AI agents . Zero subscriptions, no paywall.
+ macOS (Homebrew): brew install --cask autoclip 
+ Watch finished clips
+ · Quick start
+ · Docs
+ · Releases
+ English · 简体中文
+ · 繁體中文
+ · 日本語
+ · 한국어
+ · Español
+ · Português
+ · Русский
+ · Français
+ · Bahasa Indonesia
+ · Türkçe
+ · Tiếng Việt
+ · Deutsch
+ · Italiano
+ · Polski
+ · ไทย
+ · Nederlands
+ · Українська
+ · हिन्दी
+ · العربية
+ Overview
+ Drop in a link, local video, or live stream replay — AutoClip finds the best moments, tracks the speaker, burns in captions, generates covers, and exports ready-to-post clips for TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu, and Bilibili.
+ Local-first by design: cutting and rendering run directly on your computer with no upload queues and no monthly fee. Bring your own API key or run 100% offline with Ollama / LM Studio + Whisper / SenseVoice .
+ Paste a link or drop in a file → Choose a platform and start a task → Track progress on the home screen → Open the finished clips → Edit captions in Studio → Schedule posts. Processing is sped up. Progress and dates are illustrative. 
+ Watch the film · 0:52
+ · See how a replay becomes a short. Compare three reference styles with the vertical clips AutoClip made from an interview, then see a sample publishing week.
+ Choose Watch a sample to explore the bundled project without a key. AutoClip is MIT-licensed. Cloud providers may charge for usage.
+ 🤝 Sponsor / Partner with AutoClip 
+ Put your AI API or creator tool in front of AutoClip users worldwide (cloud dynamic provider listing supported, zero client release needed) · christine_zhouye@163.com
+ Examples
+ Play each full AutoClip export or open the source for comparison. Vertical clips are reframed with English captions. Landscape clips keep the original Chinese subtitles.
+ Vertical · Streams, interviews and podcasts
+ The last minute 
+Gaming · Split screen
+ ▶ Play 1:08
+ · Source
+ Can AI crack encryption? 
+Interview · Kinetic captions
+ ▶ Play 0:46
+ · Source
+ What’s a software factory? 
+Podcast · Two speakers
+ ▶ Play 0:52
+ · Source
+ Landscape · Original aspect ratio
+ What changes from 20 to 50? 
+Interview · Chinese
+ ▶ Play 0:41
+ · Source
+ A choice for days you don’t want to run 
+Podcast · Chinese
+ ▶ Play 1:02
+ · Source
+ See 16 more clips 
+ Bill Gates 
+Interview · Douyin · ZH
+ ▶ Play 1:01
+ · Source
+ AI Experts Debate 
+Interview · Shorts · EN
+ ▶ Play 1:25
+ · Source
+ Tony Robbins 
+Podcast · Douyin · ZH
+ ▶ Play 1:45
+ · Source
+ Garfield × Poehler 
+Podcast · Shorts · EN
+ ▶ Play 1:01
+ · Source
+ 佟丽娅 × 鲁豫 · 16:9 · Bilibili · ZH
+ ▶ Play 1:41
+ · Source
+ Sam Altman · 16:9 · Bilibili · ZH
+ ▶ Play 2:02
+ · Source
+ Adam Neumann 
+Podcast · TikTok · EN
+ ▶ Play 0:59
+ · Source
+ 小奇 × 鲁豫 
+Interview · Douyin · ZH
+ ▶ Play 0:50
+ · Source
+ 郭柯宇 × 鲁豫 
+Interview · Douyin · ZH
+ ▶ Play 1:11
+ · Source
+ Willem Dafoe 
+Podcast · TikTok · EN
+ ▶ Play 1:07
+ · Source
+ TIM × 罗永浩 
+Interview · Douyin · ZH
+ ▶ Play 1:05
+ · Source
+ Jensen Huang 
+Interview · Xiaohongshu · ZH
+ ▶ Play 1:17
+ · Source
+ Andrej Karpathy 
+Interview · Douyin · ZH
+ ▶ Play 0:43
+ · Source
+ A20 Pro 
+Interview · Xiaohongshu · ZH
+ ▶ Play 2:00
+ · Source
+ Sylvester Stallone 
+Interview · Douyin · ZH
+ ▶ Play 1:39
+ · Source
+ MrBeast 
+Podcast · TikTok · EN
+ ▶ Play 1:42
+ · Source
+ From recording to publishing calendar
+ Step
+ What you can do
+ Choose the passage 
+ Paste a timestamped link, pick a chapter when available or set a range manually. For a podcast, start with one question and its answer.
+ Find the cut 
+ Use an SRT file or transcribe the audio. Review the highlights, adjust the cut points and reframe for 9:16 or keep the original aspect ratio.
+ Reach a second audience 
+ Choose a translation language and keep the original line. Apply the same caption style across clips or export a clean version for another editor.
+ Reuse your look 
+ Give Style Cloner
+ a reference you have permission to use. Preview its caption styling on your footage and save the look for your next clip. You can also start with a template
+.
+ For stream highlights
+, import a replay or connect OBS. For automated workflows, use the CLI or MCP
+.
+ Schedule the clips · Select finished clips, choose posting days and review the queue in the publishing calendar. Scheduling requires a connected account and a supported platform.
+ Inside AutoClip
+ Import a link or a local file 
+ Choose a live replay source 
+ Track progress on the project card 
+ Review the finished vertical clips 
+ Adjust framing in Studio 
+ Add a reference video in Clone Style 
+ Review the cover and post copy 
+ Check the weekly publishing schedule 
+ Quick Start
+ Use case
+ Recommended setup
+ Requirements
+ Desktop app (easiest) 
+ Download AutoClip
+ or brew install --cask autoclip (macOS)
+ Apple Silicon macOS or Windows 10/11 x64 (Python & FFmpeg bundled)
+ AI agents / CLI / MCP 
+ uvx autoclip-mcp or npx skills add zhouxiaoka/autoclip 
+ Python 3.10+ (3.11 recommended) & FFmpeg
+ Self-hosted / Linux / Intel Mac 
+ docker compose up -d --build 
+ Docker & Compose v2
+ 1. Desktop App
+ macOS (Apple Silicon): run brew install --cask autoclip (official Homebrew Cask), or visit the AutoClip website
+ to download the macOS or Windows installer. For previous versions or checksums, see GitHub Releases
+.
+ Open Settings , pick a cloud provider (or start Ollama / LM Studio), test the connection, and save — or click Watch a sample with no API key.
+ Paste a video link, drop a file, or switch to Live Replay to connect OBS or import a stream recording. Pick your platforms and click Generate .
+ New to AutoClip? Follow the 2-Minute Desktop Quickstart (with UI GIFs) →
+ — step-by-step setup with zero paid configuration needed.
+ Installers are built publicly on GitHub Actions ( Desktop Build ) with build-provenance.json SHA-256 verification. macOS (Apple Silicon) is Apple Developer ID signed & notarized — drag to Applications and double-click to open directly. Windows x64 is currently unsigned: click More info → Run anyway on SmartScreen. See Code Signing & Verification Guide
+ and Code Signing Policy
+ (Windows signing tracked in #119
+).
+ 2. CLI & MCP (Claude Code, Cursor, Codex, OpenCode & scripts)
+ Let AI coding agents clip videos directly from your terminal ( claude mcp add autoclip -- uvx autoclip-mcp ). Full MCP setup guides: English
+ · 简体中文
+ · 日本語
+ · 한국어
+ · Español
+ · Deutsch
+.
+ uvx autoclip-mcp
+pip install autoclip-mcp
+npx skills add zhouxiaoka/autoclip
+autoclip --version
+autoclip produce talk.mp4 --srt talk.srt --platform tiktok --portrait-style podcast --json
+autoclip outputs PROJECT_ID --export-kits 
+ The repository's Claude Code plugin manifest
+ registers the autoclip 
+ and template-cloner 
+ skills plus an .mcp.json 
+ that starts uvx autoclip-mcp and forwards AUTOCLIP_API_KEY from the environment (leave it unset if the desktop app already has a model key or when using the zero-key split workflow). Claude Code: /plugin marketplace add zhouxiaoka/autoclip , then install the autoclip plugin.
+ Offline wheel, source install & MCPB packaging 
+ #
+ Install from a downloaded CLI/MCP release ZIP wheel
+python3 -m venv .venv &&
+ source
+ .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pip install --force-reinstall --no-deps autoclip_mcp- *
+-py3-none-any.whl
+ #
+ Or install from source
+python -m pip install --no-deps .
+ Keep the original .whl filename when installing offline (do not shorten or rename it, or pip will report Invalid wheel filename ).
+ To build a local MCPB bundle without publishing, run python scripts/pack_mcpb.py (never run smithery mcp publish automatically).
+ 3. Docker / Web
+ git clone https://github.com/zhouxiaoka/autoclip.git
+ cd
+ autoclip
+cp env.example .env
+mkdir -p data logs uploads
+docker compose up -d --build 
+ Open the web UI at http://localhost:3000 (API docs at http://localhost:8000/docs ). See Docker Guide
+ for bind-mount permissions and custom origins.
+ Benchmarks
+ Measured on an Apple Silicon Mac (LLM cost estimated with qwen-plus ; excludes cloud ASR and AI image generation; check your provider bill for exact usage):
+ Input
+ Source
+ Time & Output
+ Est. LLM Cost
+ With existing subtitles 
+ Jensen Huang · 1h 43m (EN → Xiaohongshu)
+ 7.5 min / 10 clips 
+ ¥0.09 
+ No subtitles (local Whisper) 
+ TIM × Luo Yonghao · 2h 52m (ZH → Douyin)
+ 29.5 min / 10 clips
+ ¥0.20
+ Sponsor ❤️
+ Thanks to ModelGo 
+ for flagship sponsoring AutoClip! ModelGo is an all-in-one AI model gateway for developers, teams, and enterprises — offering Claude, GPT, Gemini, DeepSeek, and the latest image, audio, and video multimodal models. Compatible with both OpenAI and Anthropic protocols with 99.99% uptime , 24/7 engineering support, per-call billing visibility, and budget spend caps.
+ 🎁 Sign up via this exclusive AutoClip link 
+ for 40% off DeepSeek V4.1 Flash and up to $25 bonus credit on your first top-up · Setup Guide
+ MetaSota 
+ Video Generation API · MetaSota (秘塔科技) 
+ [MiniMax H3] High-value video generation backed by 8,000 GPUs : from ¥0.01/sec (768P) and ¥0.016/sec (1080P) . Supports direct 30-second video output with OpenAI-compatible API and ComfyUI integration — cheaper than self-hosting.
+ [HappyWan] Limited-time offer: 42% off !
+ 🎁 Sign up via this exclusive AutoClip link 
+ to claim free starter credits and exclusive discounts.
+ CogFoundry 
+ CogFoundry is a Singapore-based, production-grade AI execution platform that gives developers and teams single-key access to leading text, image, video, and audio models, with built-in queue and rate-limit scheduling. We are building the foundation to turn AI capabilities into repeatable, predictable outcomes.
+ 🎁 Exclusive perk for AutoClip users: Sign up via this exclusive link 
+ to claim a $1 welcome bonus and unlock our limited-time Launch Offer — 5% bonus credit on your first top-up, 0% platform fee , and no top-up minimum .
+ APIMart 
+ Thanks to APIMart for sponsoring AutoClip! APIMart is a low-cost API platform for AI image & video generation — GPT-Image-2 from $0.006/image ( 160+ images per dollar). One async API covers both image and video: submit a task, get an ID, fetch results via polling or callback. Batch tens of thousands of images without timeouts and switch models without changing code. Pay-as-you-go with no monthly fee — sign up here
+.
+ SSY Cloud 
+ Thanks to SSY Cloud (胜算云) for sponsoring AutoClip! SSY Cloud is an all-in-one OpenAI-compatible AI model router gateway — one API key unlocks leading language, vision, image, and video models, with the endpoint pre-configured in AutoClip. Sign up via this AutoClip referral link
+ to receive ¥5 free credit .
+ Open-Source Infrastructure & Supporters
+ Grateful to the open-source and startup programs powering AutoClip's engineering, CI security, documentation, and global localization:
+ Sentry 
+ Error Monitoring 
+ PostHog 
+ Product Analytics 
+ Cloudflare 
+ Edge, DNS & R2 
+ Mintlify 
+ Docs Platform 
+ Algolia 
+ DocSearch 
+ Crowdin 
+ Localization 
+ CodeRabbit 
+ AI PR Reviews 
+ Snyk 
+ Security CI 
+ Codecov 
+ Test Coverage 
+ GitHub Copilot 
+ OSS Maintainer AI 
+ FAQ
+ Is AutoClip free? Do I need an API key? 
+ Yes — AutoClip is free and MIT-licensed. Cloud analysis, transcription, and AI covers use your own API keys at provider rates (local cover layout is free by default). Ollama and LM Studio require no cloud key. Direct publishing uses your own Bilibili or Upload-Post
+ account.
+ Does my video get uploaded to the cloud? 
+ Cutting and rendering run locally. Cloud analysis only sends transcript text; vision models only receive sampled frames; cloud ASR uploads audio. Running local LLMs + Whisper / SenseVoice keeps everything offline. Analytics and crash reports can be turned off in Settings. See Privacy
+.
+ What kind of videos work best? 
+ Podcasts, interviews, talks, courses, and gaming live stream replays (OBS / Twitch / YouTube / Kick / Discord). Sources with existing subtitles are fastest; otherwise use local Whisper / SenseVoice or cloud ASR. For gameplay or low-dialogue streams, enable a vision-capable model.
+ Why weren't any clips generated? 
+ Check the failed stage: subtitles/transcription, model connection, FFmpeg, disk space, or platform length limits (YouTube long-form requires ≥180s; use Shorts, TikTok, or Bilibili for shorter clips). If it still fails, open an issue with autoclip --version , OS, model, and redacted logs, or check Known Issues (#96)
+.
+ Troubleshooting
+ · Known Issues
+ Documentation
+ Topic
+ Guide
+ Install & first clips
+ 2-Minute Quickstart (with GIFs)
+ · Installation Guide
+ Self-hosting & agents
+ Docker
+ · MCP & AI Agents
+ ( ZH
+ · JA
+ · KO
+ · ES
+ · DE
+) · Agent Skill
+ (ZH) · OpenCode
+ Models & troubleshooting
+ Multi-LLM Setup
+ (ZH) · FAQ
+ Releases & privacy
+ Changelog
+ · Code Signing
+ · Code Signing Policy
+ · Roadmap
+ (ZH) · Community Board
+ (ZH) · Privacy
+ Research
+ Pick the Moment, Not the Effect
+ · 中文
+ Contributing & i18n
+ Contributing
+ (ZH) · Translating AutoClip
+ · Translation Guide
+ (ZH)
+ Contribute
+ PRs, bug reports, sample clips, and translations are welcome. If AutoClip saves you time, a ⭐ star helps!
+ Community: GitHub Discussions
+ · First-Clip Q&A
+ · Feature Ideas
+ Bug reports: use the issue template
+ with OS, version, model, repro steps, and redacted logs
+ Partnerships: christine_zhouye@163.com
+ AutoClip is maintained solo — please expect async replies (no live or 1-on-1 setup support).
+ Built with FastAPI, React, Tauri, FFmpeg, yt-dlp, Whisper, and FunASR. MIT License
+.
+ About
+ AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
+ autoclip.tv/
+ Topics
+ ai-agent
+ ai-video-editor
+ claude-code
+ content-repurposing
+ desktop-app
+ douyin
+ instagram-reels
+ local-first
+ mcp
+ mcp-server
+ open-source
+ opusclip-alternative
+ podcast
+ subtitles
+ tiktok
+ video-clipping
+ video-editing-software
+ whisper
+ xiaohongshu
+ youtube-shorts
+ Resources
+ Readme
+ MIT license
+ Contributing
+ Contributing
+ Security policy
+ Security policy
+ Activity
+ Stars
+ 24.4k stars
+ Watchers
+ 73 watching
+ Forks
+ 3.1k 
+ forks
+ Report repository
+ Releases
+ Packages
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

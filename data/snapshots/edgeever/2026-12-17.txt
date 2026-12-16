@@ -1,0 +1,205 @@
+#SNAPSHOT {"url":"https://edgeever.org/en","finalUrl":"https://edgeever.org/en/","fetchedAt":"2026-12-16T19:19:38.128Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"b36984f98e608a4c8602ed7fec101001332e5289097f715b93880140cf557d28"}
+EdgeEver | AI-native open-source notes app EdgeEver
+ Features
+ Showcase
+ Deploy
+ Cloudflare
+ Docker
+ Blog
+ Contact
+ English
+ 简体中文
+ 繁體中文
+ English
+ ✓
+ Español
+ Deutsch
+ Français
+ 日本語
+ Polski
+ Русский
+ GitHub
+ Demo
+ Features
+ Showcase
+ Deploy
+ Cloudflare
+ Docker
+ Blog
+ Contact
+ English
+ 简体中文
+ 繁體中文
+ English
+ ✓
+ Español
+ Deutsch
+ Français
+ 日本語
+ Polski
+ Русский
+ Demo
+ GitHub
+ AI-native open-source cloud notes
+ Instant all-platform sync in a classic three-pane workspace, with rich visual notes and native MCP & ACP. Free on Cloudflare or self-hosted via Docker.
+ macOS
+ Windows
+ Linux
+ iOS
+ Android
+ Web
+ DEMO
+ Clipper
+ Electron + Rust + local SQLite, multi-window & native ACP
+ Download for macOS
+ Firefox
+ Try Live Demo
+ GitHub
+ --
+ 100% Open Source
+ AGPL-3.0 · Transparent stack
+ Unlimited Devices
+ Native apps · Offline SQLite
+ Zero-Cost Hosting
+ Cloudflare Free Tier or Docker
+ Migrate from third-party apps
+ — One-click import from Evernote, Obsidian, Notion, SiYuan, flomo, Joplin & Markdown
+ →
+ Write naturally
+ No ads, no device caps, and no subscription lock-in. EdgeEver brings back the effortless focus of a classic three-pane notebook—upgraded with open data and native AI agents.
+ Classic three-pane writing
+ Familiar tree view, note list, and distraction-free editor that stays fast even past 10,000+ notes, with multi-window editing on desktop.
+ Switch seamlessly between WYSIWYG rich text and Markdown source, with templates, foldable outlines, and revision history.
+ Unlimited nested notebooks, tags, relaxed full-text search, and per-notebook custom typography and color palettes.
+ MCP + ACP
+ AI-native collaboration
+ Built-in Remote MCP with per-notebook whitelist permissions, plus external connectors for Notion, Feishu Docs, and IMAP email.
+ Desktop ACP drives local agents—Codex, Claude Code, Antigravity, and more—directly alongside your knowledge base.
+ Companion AI sidebar with BYOK support (OpenAI, Anthropic, Gemini & custom endpoints) for summaries, edits, and translations.
+ Remote MCP & Local ACP
+ Rich visual notes & publishing
+ Go beyond plain prose with AI multi-dimensional tables, public forms, Excalidraw whiteboards, mind maps, diagrams, infographics, and canvas posters.
+ Copy as styled rich text to paste straight into WeChat, Substack, X Articles, and blogs with images preserved.
+ Publish entire notebooks as standalone knowledge-base websites, or export curated long-image posters, Markdown, HTML, and PDF.
+ All-platform sync & ownership
+ Official apps for Web, macOS, Windows, Linux, iOS, Android, and Chrome/Edge/Firefox Web Clipper in 9 UI languages.
+ Offline-first SQLite mirrors with scheduled desktop backups, optional .edgeever.enc encryption, and WebDAV off-site sync.
+ Lossless plaintext Markdown + attachment ZIP archives, plus one-click GUI migration from Evernote, Obsidian, Notion, and more.
+ .zip / .enc
+ ·
+ SQLite + WebDAV
+ And so much more
+ Thoughtful power features that stay out of your way until the moment you need them.
+ Copy as rich text. Preserve headings, formatting, and images when pasting into blogs, newsletters, and social editors.
+ Resumable large attachments. 5 MiB multipart uploads up to 1 GiB, inline PDF/Word previews, and automatic native-app edit writeback.
+ Publish sites & share links. Turn notebooks into password-optional static sites, or share single notes with custom slugs, expiry dates, and raw Markdown.
+ Multi-account & TOTP 2FA. Isolated workspaces per account, internal read-only sharing, rate limiting, and active session control.
+ AI audio & video transcription. Client-side audio extraction and chunking wired directly to OpenAI-compatible speech models.
+ AI Mind Maps & Diagrams
+ Generate interactive mind maps and live Mermaid flowcharts, sequence, and architecture diagrams from a prompt.
+ AI Tables & Public Forms
+ Prompt-to-database tables with views, multi-field sorting, CSV/XLSX import, and login-free collection forms.
+ 20+ Platform Web Clipper
+ Structured parsers for X, Reddit, GitHub, YouTube, Medium, Substack, Xiaohongshu, Zhihu, Feishu Docs, and more.
+ EdgeEver Web Clipper
+ Whiteboards & Canvas Posters
+ Built-in Excalidraw infinite canvas for freehand sketching, plus editable canvas posters and AI infographics.
+ Plugins & Codeless Themes
+ Extend sidebars, commands, and scheduled tasks via @edgeever/plugin-api, or style the workspace with JSON themes.
+ Math Formulas & Code
+ Crisp KaTeX math and chemical formulas alongside syntax-highlighted code blocks that preserve raw source.
+ The Basel problem
+ Since p = 2 > 1, the series converges . Euler worked out its exact value:
+ Free & self-hosted
+ Zero subscription fees and zero locked features. Run the exact same open-source stack where you want.
+ Cloudflare Serverless
+ Recommended · Zero VPS
+ No VPS to rent, patch, or manage SSL certificates for
+ Fits comfortably in Cloudflare’s free tier (~150k short notes & ~50k images)
+ Deploy via an AI Agent prompt or a 7-step browser walkthrough
+ Automatic upstream release sync via GitHub Actions
+ Attach your custom domain and optional S3-compatible object storage
+ Full multi-device sync, web workspace, and Remote MCP included
+ $0
+ / month
+ Powered by Cloudflare Workers, D1 & R2 free allowances
+ Deploy with AI Agent
+ Manual 7-step guide →
+ Docker Self-Hosted
+ VPS / NAS
+ Exact same frontend, API, auth, migrations, and MCP server as Cloudflare
+ One-line installer generates credentials and starts Docker Compose
+ SQLite + local disk or S3-compatible attachment storage with no hard caps
+ Native amd64 & arm64 images for any VPS, NAS, or home server
+ Automatic daily updates by default, or run ~/edgeever/update.sh anytime
+ Built for massive archives, large files, and fully private networks
+ Quick start command
+ Copy
+ curl -fsSL https://edgeever.org/install.sh | bash Update anytime with ~/edgeever/update.sh on your server
+ Read full Docker guide
+ Guides & community
+ Explore 20 real-device showcases, migration playbooks, or join the community on GitHub and Telegram.
+ GitHub
+ /
+ Telegram
+ /
+ Roadmap
+ /
+ Live Demo
+ Choose how to deploy EdgeEver
+ Use an AI Agent or manual setup for Cloudflare, or run a one-line Docker installer on a VPS or NAS.
+ Read deployment guide
+ →
+ Migrate from Third-Party Notes
+ Native one-click import for Evernote, Obsidian, and Joplin, or leverage AI Agent & MCP for Notion, flomo, and Memos.
+ Read migration guide
+ →
+ 20 Real-World Workflows
+ Visual walkthrough of three-pane editing, omnichannel clipping, AI diagrams & databases, local ACP agents, and poster design.
+ View showcase
+ →
+ AI Agent advanced play
+ Turn real notes into knowledge maps, tag cleanup plans, and higher-level personal knowledge workflows through MCP.
+ Explore workflows
+ →
+ Explore 20 real-device showcases
+ Compare open-source notes apps with cross-device sync
+ →
+ Built with a modern, efficient technology stack
+ React
+ Cloudflare
+ Docker
+ Rust
+ Electron
+ Swift
+ Expo
+ Bun
+ Tailwind CSS
+ SQLite
+ Hono
+ EdgeEver
+ AI-native, open-source notes and personal knowledge base. Free on Cloudflare or self-hosted via Docker.
+ Product
+ Features
+ Showcase
+ Demo
+ Releases
+ Guides
+ Cloudflare
+ Docker
+ Note Migration Guide
+ Evernote alternative
+ Blog
+ Community
+ GitHub
+ Telegram
+ Roadmap
+ Contact
+ Privacy
+ Copyright © 2026 EdgeEver. Open Source under AGPL-3.0.
+ Thanks
+ ·
+ Product Hunt
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://edgeever.org/#organization","name":"EdgeEver","url":"https://edgeever.org/","logo":{"@type":"ImageObject","url":"https://edgeever.org/icon-512.png","width":512,"height":512},"sameAs":["https://github.com/tianma-if/edgeever","https://play.google.com/store/apps/details?id=org.edgeever.mobile","https://apps.apple.com/us/app/edgeever/id6792625631","https://chromewebstore.google.com/detail/edgeever-web-clipper/gjadpfmanienmlofajibkfkkpfdkclgo","https://addons.mozilla.org/firefox/addon/edgeever-web-clipper/","https://www.producthunt.com/products/edgeever","https://leeefreader.org/"]},{"@type":"WebSite","@id":"https://edgeever.org/#website","name":"EdgeEver","alternateName":["EdgeEver Evernote Alternative","EdgeEver Notes"],"url":"https://edgeever.org/en/","inLanguage":"en-US","description":"EdgeEver is an AI-native, open-source alternative to Evernote and Obsidian, with built-in MCP, desktop ACP, instant sync, and a web clipper. Deploy on Cloudflare’s free tier or self-host with Docker.","keywords":["Evernote alternative","Obsidian alternative","open-source notes app","self-hosted notes app","AI notes app","MCP notes"],"publisher":{"@id":"https://edgeever.org/#organization"}},{"@type":"SoftwareApplication","@id":"https://edgeever.org/#app","name":"EdgeEver","alternateName":"EdgeEver Open-Source Notes App","description":"EdgeEver is an AI-native, open-source alternative to Evernote and Obsidian, with built-in MCP, desktop ACP, instant sync, and a web clipper. Deploy on Cloudflare’s free tier or self-host with Docker.","applicationCategory":"ProductivityApplication","applicationSubCategory":"Note-Taking Application","operatingSystem":"macOS, Windows, Linux, iOS, Android, Web, Chrome, Edge, Firefox","softwareVersion":"2.57.0","license":"https://www.gnu.org/licenses/agpl-3.0.en.html","isAccessibleForFree":true,"inLanguage":"en-US","url":"https://edgeever.org/en/","codeRepository":"https://github.com/tianma-if/edgeever","downloadUrl":"https://github.com/tianma-if/edgeever/releases/latest","installUrl":"https://github.com/tianma-if/edgeever/releases/latest","image":"https://edgeever.org/icon-512.png","author":{"@id":"https://edgeever.org/#organization"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://github.com/tianma-if/edgeever","https://play.google.com/store/apps/details?id=org.edgeever.mobile","https://apps.apple.com/us/app/edgeever/id6792625631","https://chromewebstore.google.com/detail/edgeever-web-clipper/gjadpfmanienmlofajibkfkkpfdkclgo","https://addons.mozilla.org/firefox/addon/edgeever-web-clipper/","https://www.producthunt.com/products/edgeever"],"keywords":["Evernote alternative","Obsidian alternative","open-source notes app","self-hosted notes app","AI notes app","MCP notes"],"featureList":["Classic three-pane workspace with dual-mode rich-text & Markdown editor, multi-window editing, outline folding, and revision history","Multi-modal rich notes: AI multi-dimensional tables & public forms, Excalidraw whiteboards, mind maps, Mermaid diagrams, infographics, and canvas posters","Browser Web Clipper for 20+ platforms, Notion & Feishu/Lark connectors, desktop IMAP email ingestion, and one-click import from Evernote, Obsidian, Notion, SiYuan, flomo, and Joplin","Built-in native Remote MCP and desktop ACP protocols for Claude Code, Codex, Antigravity, and other AI agents","Offline-first instant sync across Web, macOS, Windows, Linux, iOS, and Android; free to host on Cloudflare or self-host via Docker"]}]}

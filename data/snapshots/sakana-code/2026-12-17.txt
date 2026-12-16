@@ -1,0 +1,344 @@
+#SNAPSHOT {"url":"https://sakana.ai/code","finalUrl":"https://sakana.ai/code/","fetchedAt":"2026-12-16T19:20:05.075Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"f39c134c8848aa62a504efa5ce3f6c4142bf9517ffcc2912e36a16c22855be10"}
+Sakana Code — A coding agent built for Sakana Fugu Max 
+ At a glance
+ 特徴
+ Where it runs
+ 使える場所
+ For developers
+ 開発者向け
+ Models
+ モデル
+ Docs 
+ GitHub 
+ Select language
+ English
+ 日本語
+ 日本語
+ English
+ Open navigation menu
+ At a glance
+ 特徴
+ Where it runs
+ 使える場所
+ For developers
+ 開発者向け
+ Models
+ モデル
+ Download
+ ダウンロード
+ Developers
+ Docs 
+ GitHub 
+ Products
+ Sakana Fugu
+ Sakana Namazu
+ Sakana Marlin
+ Follow us
+ 日本語
+ /
+ English
+ Early Access
+ アーリーアクセス
+ Sakana Code
+ Born in our daily workflow. Built to fit yours.
+ 私たちが毎日使っているものを、あなたの開発にも。
+ A coding agent built for Sakana Fugu Max
+. Local by default, open by design.
+ Sakana Fugu Max
+ のために作られたコーディングエージェント。ローカルで動作し、オープンに設計されています。
+ Download for macOS
+ macOS 版をダウンロード
+ Install the CLI
+ CLI をインストール
+ Dec 2026 · macOS and Linux
+ 2026 年 12 月 · macOS / Linux 対応
+ Projects
+ プロジェクト
+ social-listening
+ Issue #20 サカナAI
+ Chats
+ チャット
+ No chats yet
+ チャットはまだありません
+ Settings
+ 設定
+ Issue #20 サカナAI
+ ~/repo/social-listening
+ Add a comment to issue #20 saying we’ll cover spelling variants such as 「サカナＡＩ」 (full-width) and 「サカナ AI」 (with a space), then open a PR. Write the commit message in Japanese.
+ issue #20 にコメントで『「サカナＡＩ」（全角）や「サカナ AI」（スペースあり）のような表記ゆれを追加』を追記して、PR を作って。コミットメッセージは日本語で。
+ I’ll write the comment and open a PR. First, I’ll check the config tests and see how the keywords are used.
+ コメントを書き、PR を作ります。まず、設定ファイルのテストと、キーワードの使われ方を確認します。
+ Activity · 2 events
+ アクティビティ · 2 件
+ Creating a branch and adding the variants to config/topics.json and config/products.json .
+ ブランチを作り、 config/topics.json と config/products.json に表記ゆれを追加します。
+ Activity · 2 events
+ アクティビティ · 2 件
+ Pushed the change with a Japanese commit message; the tests pass. Next, I’ll comment on the issue and open the PR.
+ 変更を日本語のコミットメッセージで push し、テストも通りました。続けて Issue にコメントし、PR を作成します。
+ Activity · 1 event
+ アクティビティ · 1 件
+ I commented
+ on issue #20 that we’re adding 「サカナＡＩ」 (full-width) and 「サカナ AI」 (with a space), and opened PR #21
+.
+ Issue #20 に、「サカナＡＩ」（全角）と「サカナ AI」（スペースあり）を追加する旨を コメント
+し、 PR #21
+ を作成しました。
+ Message fugu-max…
+ fugu-max にメッセージ…
+ Workspace Write
+ ワークスペース書き込み
+ 1%
+ fugu-max
+ High
+ 高
+ At a glance
+ Why Sakana Code
+ Sakana Code
+ の強み
+ 01
+ Built for Sakana Fugu Max
+ Sakana Fugu Max
+ 向けにつくられた
+ Fugu Max
+ orchestrates a pool of expert models for each step. Sakana Code
+ is the harness tuned to that system.
+ Fugu Max
+ が各ステップで専門モデルを編成します。 Sakana Code
+ は、その仕組みに合わせて調整されたハーネスです。
+ Sakana Fugu Max
+ 02
+ Used daily at Sakana AI
+ Sakana AI で毎日使われています
+ Built in-house, tested on real work every day, and now open to the wider community.
+ 社内で開発し、日々の実務で試してきたツールを、より広く公開します。
+ 03
+ Open by design
+ 設計の段階からオープン
+ The core and CLI are open source under Apache 2.0. Read the code, follow development on GitHub, and help shape what comes next.
+ コアと CLI は Apache 2.0 ライセンスの下でオープンソースとして公開しています。コードを読み、GitHub で開発を追い、次のアップデートづくりに参加できます。
+ Where it runs
+ Where it runs
+ 使える場所
+ Desktop
+ デスクトップ
+ macOS
+ Apple Silicon / Intel
+ CLI
+ macOS / Linux
+ x86_64 / aarch64
+ Permissions
+ 権限
+ Runs locally
+ ローカルで動作
+ It runs locally under your account, in the project you open.
+ お客様のアカウント権限で、開いたプロジェクトを対象にローカルで動作します。
+ Three permission modes
+ 3 つの権限モード
+ Choose Read Only, Workspace Write, or Full Access depending on the task.
+ タスクに応じて、Read Only、Workspace Write、Full Access から選べます。
+ Project-scoped by default
+ 既定はプロジェクト内
+ Workspace Write is the default. File changes stay in the project and shell commands run in a sandbox. Full Access removes the sandbox.
+ 既定は Workspace Write です。ファイル変更はプロジェクト内に留まり、シェルコマンドはサンドボックス内で実行されます。Full Access はサンドボックスを解除します。
+ For developers
+ Start in minutes
+ 数分で始められます
+ Already using another coding agent? Install Sakana Code
+ alongside it and try it on your next task. The app and CLI are free; you only pay for model usage.
+ ほかのコーディングエージェントと並行して使えます。 Sakana Code
+ をインストールし、次のタスクで試してみてください。アプリと CLI は無料で、課金はモデルの利用分のみです。
+ Get started
+ はじめ方
+ 01
+ Install
+ インストール
+ curl
+ $
+ curl -fsSL https://dl.code.sakana.ai/cli/install.sh | sh 
+ 02
+ Sign in
+ サインイン
+ $
+ sakana login 
+ 03
+ Start a session
+ 起動
+ $
+ sakana 
+ Resources
+ リソース
+ Docs 
+ Setup, models, and permissions
+ セットアップ、モデル、権限
+ GitHub 
+ Source code and issues
+ ソースコードと Issue
+ Models
+ Models for the work you do
+ 用途に合わせて選べるモデル
+ Choose Fugu Max for everyday work or Namazu for Japanese-language and business tasks. Both are available through the same API.
+The app and CLI are free. Model usage is pay-as-you-go. See Sakana API Platform pricing
+.
+ 日々の作業は Fugu Max、日本語の業務は Namazu。どちらも同じ API から利用できます。
+アプリと CLI は無料です。モデルの利用は従量課金です。 Sakana API Platform の料金
+をご覧ください。
+ Sakana Fugu Max
+ Default
+ 既定
+ Orchestrates a large pool of expert models to push the cost-performance frontier. The default for everyday coding and reasoning.
+ 多数の専門モデルをオーケストレーションし、コストと性能のパレートフロンティアを押し広げます。日常的なコーディングと推論の既定モデルです。
+ Sakana Namazu
+ A Japanese-specialized LLM built for complex business work. Combines strong reasoning with integrated web search.
+ 日本語に特化した LLM。複雑な業務に向き、高い推論能力と Web 検索を組み合わせています。
+ Start building with Sakana Code
+ Sakana Code
+ で開発を始める
+ Download for macOS
+ View on GitHub 
+ Dec 2026 · Apple Silicon and Intel
+ 2026 年 12 月 · Apple Silicon / Intel 対応
+ Credits
+ About the launch credits
+ ローンチクレジットについて
+ $10 in credits
+ $10 分のクレジット
+ Once per account. New and existing accounts are both eligible.
+ 1 アカウントにつき 1 回。新規・既存のアカウントどちらも対象です。
+ Until January 31, 2027
+ 2027 年 1 月 31 日まで
+ From December 15, 2026
+, until 23:59 JST
+ on January 31
+.
+ 2026 年 12 月 15 日
+から、 1 月 31 日 23:59
+（日本時間）まで。
+ First 5,000 accounts
+ 先着 5,000 アカウント
+ Grants end once the limit is reached, even within the period.
+ 上限に達した時点で、期間の途中でも終了します。
+ Conditions
+ 条件
+ From December 15, 2026 through January 31, 2027 (23:59 JST), accounts that sign in to the Sakana API Platform from Sakana Code
+ and meet the conditions we set receive $10 in credits, once per account.
+ 2026 年 12 月 15 日から 2027 年 1 月 31 日 23:59（日本時間）までの期間中に、 Sakana Code
+ から Sakana API Platform のアカウントでサインインし、当社の定める条件を満たしたアカウントに、$10 分のクレジットを 1 アカウントにつき 1 回付与します。
+ New and existing accounts are both eligible.
+ 新規のアカウントも既存のアカウントも対象です。
+ The credits are valid for one month from the date they are granted and are held in your account balance on console.sakana.ai.
+ クレジットの有効期限は付与日から 1 か月で、console.sakana.ai のアカウント残高としてお使いいただけます。
+ Grants are limited to the first 5,000 accounts and end before the end of the period once that number has been reached.
+ 付与は先着 5,000 アカウントまでで、上限に達した時点で、期間の途中でも終了します。
+ Eligibility is determined by Sakana AI, and we may not be able to explain the criteria or individual determinations.
+ 対象の判定は当社が行い、判定の基準や個別の結果についてはお答えできない場合があります。
+ Credits are subject to the Sakana API Platform Supplemental Credit Terms
+.
+ クレジットの取扱いは Sakana API Platform クレジット補則
+ に従います。
+ FAQ
+ Frequently asked questions
+ よくあるご質問
+ 01
+ Can I try Sakana Code for free?
+ 無料で試せますか？
+ The app and CLI are free. Model usage is billed on a pay-as-you-go basis through the Sakana API Platform. Eligible accounts receive $10 in launch credits to get started; eligibility is determined by Sakana AI. If the credits do not appear, you can add credits in the Console and start right away. See Sakana API Platform pricing
+ for per-token prices and About the launch credits
+ for the conditions.
+ アプリと CLI は無料です。モデルの利用には Sakana API Platform の従量課金が適用されます。条件を満たしたアカウントには $10 分のローンチクレジットを付与します。対象の判定は当社が行います。クレジットが付与されなかった場合は、Console でクレジットを追加すればすぐに始められます。トークン単価は Sakana API Platform の料金
+、条件は 「ローンチクレジットについて」
+をご覧ください。
+ 02
+ What data leaves my machine?
+ どのデータがマシンの外に出ますか？
+ Requests. To answer a message, Sakana Code sends your message, the conversation, the contents of the files the agent reads, and its tool results to the Sakana AI model API. Depending on the task, requests may be processed by other model providers under their own policies.
+ Training. Under the API terms, inputs and outputs may be used by default to train and improve models, and human reviewers may inspect them. You can opt out in your Sakana AI account settings: Settings → General → Data training → Open console settings.
+ Usage data. Optional desktop usage data is separate from your code and off by default; you can change the setting in Settings → General → Usage data. See the Sakana Code privacy policy
+ for details.
+ リクエスト ：メッセージへの回答を作るため、Sakana Code はメッセージ、会話、エージェントが読んだファイルの内容、およびツールの実行結果を Sakana AI のモデル API に送ります。タスクによっては、他のモデルプロバイダーが処理し、各社のポリシーに従ってデータを保持する場合があります。
+ 学習 ：API の利用規約に基づき、入力と出力は既定でモデルの学習や改善に利用されることがあり、人によるレビューが行われる場合があります。Sakana AI アカウントの設定（「設定」→「一般」→「学習データ利用」→「Console の設定を開く」）からオプトアウトできます。
+ 利用データ ：デスクトップアプリの利用データはコードとは別で、既定でオフです。「設定」→「一般」→「使い方のデータ」から変更できます。詳しくは Sakana Code のプライバシーポリシー
+をご覧ください。
+ 03
+ What can Sakana Code access on my machine?
+ Sakana Code はマシン上の何にアクセスできますか？
+ It runs locally under your account and works in the project you open. Permission modes control what it can read, edit, and execute.
+ Read Only lets the agent inspect files in the workspace.
+ Workspace Write (the default) lets it edit files in the project and run sandboxed shell commands.
+ Full Access is unrestricted across the machine, including the network.
+Use the most restrictive mode that still lets you complete the task.
+ お客様のアカウント権限でローカルに動作し、開いたプロジェクトを対象にします。何を読み、編集し、実行できるかは、権限モードで制御します。
+ Read Only はワークスペース内のファイルを閲覧できます。
+ Workspace Write （既定）はプロジェクト内のファイル編集とサンドボックス化されたシェルコマンドの実行ができます。
+ Full Access はネットワークを含めマシン全体に制限なくアクセスできます。
+タスクを完了できる範囲で、最も制限の厳しいモードを使ってください。
+ 04
+ Can I use it with repositories or files that contain personal or sensitive data?
+ 個人情報や機微な情報を含むリポジトリやファイルで使えますか？
+ For now, please do not give Sakana Code personal, health, or financial information. This applies to files in the repository, as well as text you paste into messages, attached files, and content imported from Google Workspace. Under the Sakana API Platform Terms of Use ( Article 5.1
+), such data must not be sent to the API. Sakana Code sends the contents of the files the agent reads and any attachments to the API, and there is not yet a setting to exclude specific files from what is sent.
+ 現時点では、個人情報、健康情報、金融情報を Sakana Code に渡さないでください。リポジトリ内のファイルだけでなく、メッセージに貼り付けた内容、添付したファイル、Google Workspace から取り込んだ内容も含みます。Sakana API Platform の利用規約（ 第 5.1 条
+）により、こうしたデータを API に送ってはなりません。Sakana Code はエージェントが読んだファイルの内容や添付内容を API に送り、特定のファイルを送信から除外する設定はまだありません。
+ 05
+ Where does it run? Is there a Windows version?
+ どの環境で動きますか？Windows 版はありますか？
+ The desktop app runs on macOS (Apple Silicon and Intel), and the CLI runs on macOS and Linux. Windows is not supported yet.
+ デスクトップアプリは macOS（Apple Silicon / Intel）、CLI は macOS と Linux で動作します。Windows 版は現在ご利用いただけません。
+ 06
+ Do I need a Sakana API key?
+ Sakana API キーは必要ですか？
+ Your Sakana API Platform key is created for you automatically. Go to Settings → Account in the app and click Sign in, or run sakana login in the CLI; the Console issues a new key and Sakana Code stores it on your device. If you already have a Sakana API key issued in the Console, paste it on the Account page. Over SSH, or on a machine without a browser, sakana login --manual lets you paste one instead.
+ Sakana API Platform のキーは、サインイン時に自動で作成されます。アプリでは「設定」→「アカウント」で「サインイン」をクリックするか、CLI では sakana login を実行すると、Console が新しいキーを発行し、Sakana Code がデバイスに保存します。Console で発行済みの Sakana API キーがある場合は、アカウント画面の API キー欄に貼り付けられます。SSH などブラウザを使えない環境では、 sakana login --manual でキーを貼り付けられます。
+ 07
+ Which models can I use with Sakana Code?
+ Sakana Code ではどのモデルを使えますか？
+ The current release supports Fugu Max
+ and Namazu
+. Fugu Max is the default for everyday coding and reasoning, while Namazu is built for Japanese-language and business work. Fugu Ultra and the other Fugu models are not available in Sakana Code
+ yet. We are developing a future version of Fugu Ultra optimized for Sakana Code
+ and will share more when it is ready.
+ 現在の Sakana Code
+ では、 Fugu Max
+ と Namazu
+ をご利用いただけます。Fugu Max は日常的なコーディングと推論の既定モデル、Namazu は日本語や業務タスクに適したモデルです。Fugu Ultra をはじめとする他の Fugu モデルは、現時点ではご利用いただけません。 Sakana Code
+ 向けに最適化した Fugu Ultra の開発も進めており、準備ができ次第お知らせします。
+ 08
+ I already use Codex or Claude Code. How is Sakana Code different?
+ Codex や Claude Code を使っています。Sakana Code はどう違いますか？
+ Sakana Code
+ is purpose-built for Sakana Fugu Max
+. The harness shapes how a task is split and framed, and Fugu Max uses that structure to coordinate the right models for each step. The core and CLI are open source, and permissions are set locally. If you already use Codex or Claude Code, install Sakana Code
+ alongside it and compare on the same repository.
+ Sakana Code
+ は Sakana Fugu Max
+ のために設計されたハーネスです。タスクをどう分解し、どう指示するかによって、Fugu Max が組み合わせるモデルも変わります。コアと CLI はオープンソースで、権限はローカルで設定できます。Codex や Claude Code をお使いの方は、 Sakana Code
+ を並行してインストールし、同じリポジトリで比較してみてください。
+ 09
+ Where should I ask questions or report problems?
+ 使い方の質問や不具合はどこに送ればよいですか？
+ Start with the User Guide
+. Report bugs and request features in GitHub Issues
+, or use Settings → Contact us in the app to send a report with diagnostics attached. For security vulnerabilities, follow SECURITY.md
+ instead of opening a public issue.
+ 使い方は ユーザーガイド
+をご覧ください。不具合と要望は GitHub Issues
+ へ、アプリの設定 → お問い合わせからも診断情報を添えて送れます。脆弱性の報告は公開の Issue を使わず、 SECURITY.md
+ の手順に沿ってご連絡ください。
+ Product
+ Sakana Code
+ Sakana Fugu 
+ Sakana Namazu 
+ API Console 
+ Developers
+ Docs 
+ GitHub 
+ Company
+ About 
+ Research 
+ Careers 
+ Contact 
+ Legal
+ License 
+ Privacy
+ Terms 
+ © 2026 Sakana AI 株式会社

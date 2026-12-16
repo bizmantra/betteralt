@@ -1,0 +1,266 @@
+#SNAPSHOT {"url":"https://www.eigent.ai/pricing","finalUrl":"https://www.eigent.ai/pricing","fetchedAt":"2026-12-16T19:20:10.265Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"79e31f9ddad18995df33803f6108dc60e8b107c96b1a3b38545a3fedb9cbd044"}
+Eigent Pricing 
+ Product 
+ Enterprise 
+ Environments 
+ Resources 
+ Pricing
+ 15.0K
+ Login
+ Download 
+ AI workspace
+ Overview
+ See the whole workspace.
+ Spaces and Sessions
+ Keep each project&#x27;s files and work together.
+ Skills & Connectors
+ Teach agents your way of working. Connect your tools.
+ Automations
+ Run Tasks on a schedule or a trigger.
+ Remote Control
+ Check in from your browser or phone.
+ Use cases
+ See real work, finished.
+ Updates
+ Changelog
+ Catch up on the latest releases.
+ Roadmap
+ Follow what comes next.
+ Windows
+ Download Eigent for Windows.
+ Mac
+ Download Eigent for macOS.
+ Linux
+ Download Eigent for Linux.
+ Open Source
+ Inspect, adapt, and make it yours.
+ Enterprise
+ Roll Eigent out across your company.
+ Enterprise
+ Overview
+ An AI workspace for every team, in your environment.
+ Monitoring
+ See every run, step by step.
+ Governance
+ Set who can build, run, and approve.
+ Control
+ Limit what agents can reach.
+ Security and trust
+ How we protect your data.
+ Enterprise services
+ We build it with you, then hand it over to your team.
+ Talk to sales
+ Plan a proof of concept for your company.
+ Environments
+ Overview
+ Train and test agents on real work.
+ Environment catalog
+ Browse 30 categories of environments.
+ Request an environment
+ Tell us what your agents need to learn.
+ AgenticRL-Bench
+ Can agents do agentic RL? See the leaderboard.
+ (opens in a new tab)
+ Env-Lab
+ Custom RL environments, training data, and benchmarks for real work.
+ (opens in a new tab)
+ Learn
+ Docs
+ Get started and go deeper.
+ Blog
+ Ideas, releases, and stories.
+ Support
+ Find answers and get help.
+ Company
+ About
+ Meet the people behind Eigent.
+ Careers
+ Join the team building Eigent.
+ Community
+ CAMEL-AI 
+ The multi-agent research community behind Eigent.
+ (opens in a new tab)
+ Product 
+ AI workspace
+ Overview
+ See the whole workspace.
+ Spaces and Sessions
+ Keep each project&#x27;s files and work together.
+ Skills & Connectors
+ Teach agents your way of working. Connect your tools.
+ Automations
+ Run Tasks on a schedule or a trigger.
+ Remote Control
+ Check in from your browser or phone.
+ Use cases
+ See real work, finished.
+ Updates
+ Changelog
+ Catch up on the latest releases.
+ Roadmap
+ Follow what comes next.
+ Windows
+ Download Eigent for Windows.
+ Mac
+ Download Eigent for macOS.
+ Linux
+ Download Eigent for Linux.
+ Open Source
+ Inspect, adapt, and make it yours.
+ Enterprise
+ Roll Eigent out across your company.
+ Enterprise 
+ Enterprise
+ Overview
+ An AI workspace for every team, in your environment.
+ Monitoring
+ See every run, step by step.
+ Governance
+ Set who can build, run, and approve.
+ Control
+ Limit what agents can reach.
+ Security and trust
+ How we protect your data.
+ Enterprise services
+ We build it with you, then hand it over to your team.
+ Talk to sales
+ Plan a proof of concept for your company.
+ Environments 
+ Environments
+ Overview
+ Train and test agents on real work.
+ Environment catalog
+ Browse 30 categories of environments.
+ Request an environment
+ Tell us what your agents need to learn.
+ AgenticRL-Bench
+ Can agents do agentic RL? See the leaderboard.
+ (opens in a new tab)
+ Env-Lab
+ Custom RL environments, training data, and benchmarks for real work.
+ (opens in a new tab)
+ Resources 
+ Learn
+ Docs
+ Get started and go deeper.
+ Blog
+ Ideas, releases, and stories.
+ Support
+ Find answers and get help.
+ Company
+ About
+ Meet the people behind Eigent.
+ Careers
+ Join the team building Eigent.
+ Community
+ CAMEL-AI 
+ The multi-agent research community behind Eigent.
+ (opens in a new tab)
+ Pricing 
+ Login
+ Download 
+ Pricing
+ Monthly
+ Yearly
+ 2 months free
+ Free
+ $
+ 19.99
+ / Month
+ Download
+ Includes :
+ Model access: BYOK and local models to use Eigent for free
+ Support: Email + community forum
+ 16 supported models
+ (including Eigent, GPT-6 Astra, GPT-6 Sol, GPT-6 Luna, Gemini 3.8 Flash, Gemini 3.1 Pro Preview, Muse Spark 1.3, DeepSeek V4 Pro, DeepSeek V4 Flash, MiniMax M3, Hy3, GLM 5.3, GLM 5.3 Flash, Ling 2.6 1T, Qwen3.8 Max, Kimi K3)
+ Plus
+ $
+ 19.99
+ / Month
+ $0 today. Then $19.99/month after your 7-day free trial. We&#x27;ll email you before billing. Renews automatically; cancel anytime.
+ Start 7 day free trial 
+ Everything in Free, plus :
+ Task credits: 2,000 / month
+ Free trial usage limit: 300 credits / day, 1,000 credits total
+ Support: Priority Email + Community Forum
+ Claude Sonnet 5
+ Claude Fable 5.1
+ Claude Opus 5.5
+ Grok 4.7
+ Pro
+ $
+ 99.99
+ / Month
+ $0 today. Then $99.99/month after your 7-day free trial. We&#x27;ll email you before billing. Renews automatically; cancel anytime.
+ Start 7 day free trial 
+ Everything in Plus, plus :
+ Task credits: 10,000 / month
+ Free trial usage limit: 300 credits / day, 1,000 credits total
+ Support: High-priority user support
+ Business Plans
+ Perfect for teams looking to collaborate and share resources.
+ Teams
+ Coming Soon
+ Coming Soon 
+ Everything in Plus, plus :
+ Shared library: shared chats, commands, and rules
+ Centralized billing: team billing + seat management
+ Enterprise
+ Custom
+ Contact Sales 
+ Everything in Teams, plus
+ Local deployment + enterprise-grade security
+ Custom features & integrations
+ Custom agent RL environment (Agent training/evaluation environments, datasets, verifiers)
+ Invoice / PO billing
+ Priority support + account management
+ Supporting Open Source
+ 10% of every subscription goes back to the open-source community - building on CAMEL-AI.org &#x27;s research to find the Scaling Laws of Agents.
+ Sponsor Us 
+ Learn More 
+ Own your AI workspace
+ Open source and free to run on your own machine, with your own API keys or local models.
+ View on GitHub 
+ Subscribe 
+ Get the latest updates, tutorials, and releases on AI workforce automation.
+ Thank you for subscribing!
+ Subscribe another email
+ Product
+ Eigent
+ Environments
+ Pricing
+ Enterprise
+ Explore
+ Solutions
+ Use cases
+ Skills
+ Plugins
+ Blog
+ Changelog
+ Developers
+ Docs
+ GitHub
+ CAMEL-AI
+ Open Source Fund
+ Partner
+ Download
+ For Mac M chip
+ For Mac Intel chip
+ For Windows
+ For Linux
+ For open source
+ Company
+ About
+ Brand
+ Careers
+ Support
+ Terms of Use
+ Privacy Policy
+ Security & Trust
+ Cookie Policy
+ Refund & Trial Policy
+ All rights reserved © 2026 EIGENT UK LTD
+ English
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@type":"Organization","name":"Eigent AI","url":"https://www.eigent.ai/","datePublished":"2025-07-29T08:13:10.107Z","description":"Open Source Cowork is a desktop multi-agent workforce by Eigent AI that connects to your context and can control the browser and desktop apps to automate real work.","logo":"https://www.eigent.ai/thumbnail.png","contactPoint":{"@type":"ContactPoint","email":"support@eigent.ai","contactType":"business cooperation"}}

@@ -1,115 +1,115 @@
 {
- "generatedAt": "2026-12-16T04:45:53.733Z",
+ "generatedAt": "2026-12-16T19:22:09.160Z",
  "maxAgeDays": 14,
  "linkCheck": "305 links checked, 1 dead",
  "tools": {
   "chatgpt": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/chatgpt/2026-12-14.txt",
-   "inCheckedAt": "2026-12-14",
-   "inSnapshot": "data/snapshots/chatgpt/2026-12-14.in.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/chatgpt/2026-12-17.txt",
+   "inCheckedAt": "2026-12-17",
+   "inSnapshot": "data/snapshots/chatgpt/2026-12-17.in.txt"
   },
   "claude": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/claude/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/claude/2026-12-17.txt"
   },
   "gemini": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/gemini/2026-12-14.txt",
-   "inCheckedAt": "2026-12-14",
-   "inSnapshot": "data/snapshots/gemini/2026-12-14.in.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/gemini/2026-12-17.txt",
+   "inCheckedAt": "2026-12-17",
+   "inSnapshot": "data/snapshots/gemini/2026-12-17.in.txt"
   },
   "perplexity": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/perplexity/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/perplexity/2026-12-17.txt"
   },
   "mistral-le-chat": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/mistral-le-chat/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/mistral-le-chat/2026-12-17.txt"
   },
   "grok": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/grok/2026-12-14.txt",
-   "inCheckedAt": "2026-12-14",
-   "inSnapshot": "data/snapshots/grok/2026-12-14.in.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/grok/2026-12-17.txt",
+   "inCheckedAt": "2026-12-17",
+   "inSnapshot": "data/snapshots/grok/2026-12-17.in.txt"
   },
   "deepseek": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/deepseek/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/deepseek/2026-12-17.txt"
   },
   "open-webui": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/open-webui/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/open-webui/2026-12-17.txt"
   },
   "lm-studio": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/lm-studio/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/lm-studio/2026-12-17.txt"
   },
   "ollama": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/ollama/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/ollama/2026-12-17.txt"
   },
   "jan": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/jan/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/jan/2026-12-17.txt"
   },
   "librechat": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/librechat/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/librechat/2026-12-17.txt"
   },
   "poe": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/poe/2026-12-14.txt",
-   "inCheckedAt": "2026-12-14",
-   "inSnapshot": "data/snapshots/poe/2026-12-14.in.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/poe/2026-12-17.txt",
+   "inCheckedAt": "2026-12-17",
+   "inSnapshot": "data/snapshots/poe/2026-12-17.in.txt"
   },
   "openrouter": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/openrouter/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/openrouter/2026-12-17.txt"
   },
   "cursor": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/cursor/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/cursor/2026-12-17.txt"
   },
   "windsurf": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/windsurf/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/windsurf/2026-12-17.txt"
   },
   "github-copilot": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/github-copilot/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/github-copilot/2026-12-17.txt"
   },
   "cline": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/cline/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/cline/2026-12-17.txt"
   },
   "continue": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/continue/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/continue/2026-12-17.txt"
   },
   "zed": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/zed/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/zed/2026-12-17.txt"
   },
   "tabnine": {
    "verified": false,
@@ -117,13 +117,13 @@
   },
   "aider": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/aider/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/aider/2026-12-17.txt"
   },
   "claude-code": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/claude-code/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/claude-code/2026-12-17.txt"
   },
   "replit": {
    "verified": false,
@@ -137,120 +137,120 @@
   },
   "bolt": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/bolt/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/bolt/2026-12-17.txt"
   },
   "v0": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/v0/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/v0/2026-12-17.txt"
   },
   "bolt-diy": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/bolt-diy/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/bolt-diy/2026-12-17.txt"
   },
   "base44": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/base44/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/base44/2026-12-17.txt"
   },
   "dyad": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/dyad/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/dyad/2026-12-17.txt"
   },
   "midjourney": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/midjourney/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/midjourney/2026-12-17.txt"
   },
   "chatgpt-images": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/chatgpt-images/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/chatgpt-images/2026-12-17.txt"
   },
   "leonardo": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/leonardo/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/leonardo/2026-12-17.txt"
   },
   "ideogram": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/ideogram/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/ideogram/2026-12-17.txt"
   },
   "stable-diffusion-webui": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/stable-diffusion-webui/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/stable-diffusion-webui/2026-12-17.txt"
   },
   "comfyui": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/comfyui/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/comfyui/2026-12-17.txt"
   },
   "adobe-firefly": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/adobe-firefly/2026-12-14.txt",
-   "inCheckedAt": "2026-12-14",
-   "inSnapshot": "data/snapshots/adobe-firefly/2026-12-14.in.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/adobe-firefly/2026-12-17.txt",
+   "inCheckedAt": "2026-12-17",
+   "inSnapshot": "data/snapshots/adobe-firefly/2026-12-17.in.txt"
   },
   "flux": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/flux/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/flux/2026-12-17.txt"
   },
   "elevenlabs": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/elevenlabs/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/elevenlabs/2026-12-17.txt"
   },
   "murf": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/murf/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/murf/2026-12-17.txt"
   },
   "coqui-tts": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/coqui-tts/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/coqui-tts/2026-12-17.txt"
   },
   "piper": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/piper/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/piper/2026-12-17.txt"
   },
   "resemble": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/resemble/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/resemble/2026-12-17.txt"
   },
   "speechify": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/speechify/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/speechify/2026-12-17.txt"
   },
   "notion-ai": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/notion-ai/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/notion-ai/2026-12-17.txt"
   },
   "obsidian": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/obsidian/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/obsidian/2026-12-17.txt"
   },
   "appflowy": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/appflowy/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/appflowy/2026-12-17.txt"
   },
   "affine": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/affine/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/affine/2026-12-17.txt"
   },
   "mem": {
    "verified": false,
@@ -260,28 +260,28 @@
   },
   "clickup-brain": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/clickup-brain/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/clickup-brain/2026-12-17.txt"
   },
   "coda": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/coda/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/coda/2026-12-17.txt"
   },
   "jasper": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/jasper/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/jasper/2026-12-17.txt"
   },
   "copy-ai": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/copy-ai/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/copy-ai/2026-12-17.txt"
   },
   "writesonic": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/writesonic/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/writesonic/2026-12-17.txt"
   },
   "rytr": {
    "verified": true,
@@ -290,25 +290,25 @@
   },
   "writer": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/writer/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/writer/2026-12-17.txt"
   },
   "grammarly": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/grammarly/2026-12-14.txt",
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/grammarly/2026-12-17.txt",
    "inCheckedAt": "2026-12-14",
    "inSnapshot": "data/snapshots/grammarly/2026-12-14.in.txt"
   },
   "languagetool": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/languagetool/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/languagetool/2026-12-17.txt"
   },
   "quillbot": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/quillbot/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/quillbot/2026-12-17.txt"
   },
   "prowritingaid": {
    "verified": true,
@@ -317,18 +317,18 @@
   },
   "hemingway": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/hemingway/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/hemingway/2026-12-17.txt"
   },
   "wordtune": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/wordtune/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/wordtune/2026-12-17.txt"
   },
   "zapier": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/zapier/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/zapier/2026-12-17.txt"
   },
   "n8n": {
    "verified": true,
@@ -341,23 +341,23 @@
   },
   "activepieces": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/activepieces/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/activepieces/2026-12-17.txt"
   },
   "pipedream": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/pipedream/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/pipedream/2026-12-17.txt"
   },
   "windmill": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/windmill/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/windmill/2026-12-17.txt"
   },
   "huginn": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/huginn/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/huginn/2026-12-17.txt"
   },
   "dify": {
    "verified": false,
@@ -365,8 +365,8 @@
   },
   "flowise": {
    "verified": true,
-   "checkedAt": "2026-12-10",
-   "snapshot": "data/snapshots/flowise/2026-12-10.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/flowise/2026-12-17.txt"
   },
   "canva": {
    "verified": true,
@@ -377,55 +377,55 @@
   },
   "adobe-express": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/adobe-express/2026-12-14.txt",
-   "inCheckedAt": "2026-12-14",
-   "inSnapshot": "data/snapshots/adobe-express/2026-12-14.in.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/adobe-express/2026-12-17.txt",
+   "inCheckedAt": "2026-12-17",
+   "inSnapshot": "data/snapshots/adobe-express/2026-12-17.in.txt"
   },
   "figma": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/figma/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/figma/2026-12-17.txt"
   },
   "penpot": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/penpot/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/penpot/2026-12-17.txt"
   },
   "microsoft-designer": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/microsoft-designer/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/microsoft-designer/2026-12-17.txt"
   },
   "kittl": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/kittl/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/kittl/2026-12-17.txt"
   },
   "visme": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/visme/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/visme/2026-12-17.txt"
   },
   "synthesia": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/synthesia/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/synthesia/2026-12-17.txt"
   },
   "heygen": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/heygen/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/heygen/2026-12-17.txt"
   },
   "colossyan": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/colossyan/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/colossyan/2026-12-17.txt"
   },
   "d-id": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/d-id/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/d-id/2026-12-17.txt"
   },
   "elai": {
    "verified": true,
@@ -434,23 +434,23 @@
   },
   "runway": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/runway/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/runway/2026-12-17.txt"
   },
   "pika": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/pika/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/pika/2026-12-17.txt"
   },
   "luma": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/luma/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/luma/2026-12-17.txt"
   },
   "kling": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/kling/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/kling/2026-12-17.txt"
   },
   "invideo": {
    "verified": false,
@@ -460,48 +460,48 @@
   },
   "otter": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/otter/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/otter/2026-12-17.txt"
   },
   "fireflies": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/fireflies/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/fireflies/2026-12-17.txt"
   },
   "fathom": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/fathom/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/fathom/2026-12-17.txt"
   },
   "tldv": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/tldv/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/tldv/2026-12-17.txt"
   },
   "granola": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/granola/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/granola/2026-12-17.txt"
   },
   "read-ai": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/read-ai/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/read-ai/2026-12-17.txt"
   },
   "whisper": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/whisper/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/whisper/2026-12-17.txt"
   },
   "descript": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/descript/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/descript/2026-12-17.txt"
   },
   "riverside": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/riverside/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/riverside/2026-12-17.txt"
   },
   "capcut": {
    "verified": false,
@@ -509,28 +509,28 @@
   },
   "opus-clip": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/opus-clip/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/opus-clip/2026-12-17.txt"
   },
   "veed": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/veed/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/veed/2026-12-17.txt"
   },
   "kdenlive": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/kdenlive/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/kdenlive/2026-12-17.txt"
   },
   "gamma": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/gamma/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/gamma/2026-12-17.txt"
   },
   "beautiful-ai": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/beautiful-ai/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/beautiful-ai/2026-12-17.txt"
   },
   "pitch": {
    "verified": false,
@@ -540,23 +540,23 @@
   },
   "plus-ai": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/plus-ai/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/plus-ai/2026-12-17.txt"
   },
   "presenton": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/presenton/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/presenton/2026-12-17.txt"
   },
   "suno": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/suno/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/suno/2026-12-17.txt"
   },
   "udio": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/udio/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/udio/2026-12-17.txt"
   },
   "soundraw": {
    "verified": false,
@@ -566,28 +566,28 @@
   },
   "aiva": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/aiva/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/aiva/2026-12-17.txt"
   },
   "mubert": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/mubert/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/mubert/2026-12-17.txt"
   },
   "audiocraft": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/audiocraft/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/audiocraft/2026-12-17.txt"
   },
   "character-ai": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/character-ai/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/character-ai/2026-12-17.txt"
   },
   "sillytavern": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/sillytavern/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/sillytavern/2026-12-17.txt"
   },
   "replika": {
    "verified": false,
@@ -599,8 +599,8 @@
   },
   "nomi": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/nomi/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/nomi/2026-12-17.txt"
   },
   "talkie": {
    "verified": false,
@@ -608,82 +608,82 @@
   },
   "microsoft-excel": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/microsoft-excel/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/microsoft-excel/2026-12-17.txt"
   },
   "google-sheets": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/google-sheets/2026-12-14.txt",
-   "inCheckedAt": "2026-12-14",
-   "inSnapshot": "data/snapshots/google-sheets/2026-12-14.in.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/google-sheets/2026-12-17.txt",
+   "inCheckedAt": "2026-12-17",
+   "inSnapshot": "data/snapshots/google-sheets/2026-12-17.in.txt"
   },
   "rows": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/rows/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/rows/2026-12-17.txt"
   },
   "airtable": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/airtable/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/airtable/2026-12-17.txt"
   },
   "julius": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/julius/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/julius/2026-12-17.txt"
   },
   "nocodb": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/nocodb/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/nocodb/2026-12-17.txt"
   },
   "adobe-photoshop": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/adobe-photoshop/2026-12-14.txt",
-   "inCheckedAt": "2026-12-14",
-   "inSnapshot": "data/snapshots/adobe-photoshop/2026-12-14.in.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/adobe-photoshop/2026-12-17.txt",
+   "inCheckedAt": "2026-12-17",
+   "inSnapshot": "data/snapshots/adobe-photoshop/2026-12-17.in.txt"
   },
   "photopea": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/photopea/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/photopea/2026-12-17.txt"
   },
   "gimp": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/gimp/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/gimp/2026-12-17.txt"
   },
   "pixlr": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/pixlr/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/pixlr/2026-12-17.txt"
   },
   "krita": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/krita/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/krita/2026-12-17.txt"
   },
   "zendesk": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/zendesk/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/zendesk/2026-12-17.txt"
   },
   "intercom-fin": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/intercom-fin/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/intercom-fin/2026-12-17.txt"
   },
   "freshdesk": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/freshdesk/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/freshdesk/2026-12-17.txt"
   },
   "chatwoot": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/chatwoot/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/chatwoot/2026-12-17.txt"
   },
   "gorgias": {
    "verified": false,
@@ -697,23 +697,23 @@
   },
   "shopify-magic": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/shopify-magic/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/shopify-magic/2026-12-17.txt"
   },
   "klaviyo": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/klaviyo/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/klaviyo/2026-12-17.txt"
   },
   "khanmigo": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/khanmigo/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/khanmigo/2026-12-17.txt"
   },
   "magicschool": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/magicschool/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/magicschool/2026-12-17.txt"
   },
   "quizlet": {
    "verified": false,
@@ -721,53 +721,53 @@
   },
   "wolfram-alpha": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/wolfram-alpha/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/wolfram-alpha/2026-12-17.txt"
   },
   "linear": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/linear/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/linear/2026-12-17.txt"
   },
   "productboard": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/productboard/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/productboard/2026-12-17.txt"
   },
   "dovetail": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/dovetail/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/dovetail/2026-12-17.txt"
   },
   "miro": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/miro/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/miro/2026-12-17.txt"
   },
   "codex": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/codex/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/codex/2026-12-17.txt"
   },
   "gemini-cli": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/gemini-cli/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/gemini-cli/2026-12-17.txt"
   },
   "opencode": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/opencode/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/opencode/2026-12-17.txt"
   },
   "openhands": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/openhands/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/openhands/2026-12-17.txt"
   },
   "devin": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/devin/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/devin/2026-12-17.txt"
   },
   "manus": {
    "verified": false,
@@ -775,8 +775,8 @@
   },
   "loom": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/loom/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/loom/2026-12-17.txt"
   },
   "cap": {
    "verified": false,
@@ -786,8 +786,8 @@
   },
   "tella": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/tella/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/tella/2026-12-17.txt"
   },
   "krea": {
    "verified": true,
@@ -796,41 +796,41 @@
   },
   "logseq": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/logseq/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/logseq/2026-12-17.txt"
   },
   "framer": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/framer/2026-12-14.txt",
-   "inCheckedAt": "2026-12-14",
-   "inSnapshot": "data/snapshots/framer/2026-12-14.in.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/framer/2026-12-17.txt",
+   "inCheckedAt": "2026-12-17",
+   "inSnapshot": "data/snapshots/framer/2026-12-17.in.txt"
   },
   "webflow": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/webflow/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/webflow/2026-12-17.txt"
   },
   "microsoft-word": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/microsoft-word/2026-12-14.txt",
-   "inCheckedAt": "2026-12-14",
-   "inSnapshot": "data/snapshots/microsoft-word/2026-12-14.in.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/microsoft-word/2026-12-17.txt",
+   "inCheckedAt": "2026-12-17",
+   "inSnapshot": "data/snapshots/microsoft-word/2026-12-17.in.txt"
   },
   "microsoft-powerpoint": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/microsoft-powerpoint/2026-12-14.txt",
-   "inCheckedAt": "2026-12-14",
-   "inSnapshot": "data/snapshots/microsoft-powerpoint/2026-12-14.in.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/microsoft-powerpoint/2026-12-17.txt",
+   "inCheckedAt": "2026-12-17",
+   "inSnapshot": "data/snapshots/microsoft-powerpoint/2026-12-17.in.txt"
   },
   "google-docs": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/google-docs/2026-12-14.txt",
-   "inCheckedAt": "2026-12-14",
-   "inSnapshot": "data/snapshots/google-docs/2026-12-14.in.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/google-docs/2026-12-17.txt",
+   "inCheckedAt": "2026-12-17",
+   "inSnapshot": "data/snapshots/google-docs/2026-12-17.in.txt"
   },
   "mailchimp": {
    "verified": false,
@@ -838,78 +838,78 @@
   },
   "trello": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/trello/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/trello/2026-12-17.txt"
   },
   "brevo": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/brevo/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/brevo/2026-12-17.txt"
   },
   "beehiiv": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/beehiiv/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/beehiiv/2026-12-17.txt"
   },
   "listmonk": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/listmonk/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/listmonk/2026-12-17.txt"
   },
   "mautic": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/mautic/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/mautic/2026-12-17.txt"
   },
   "plane": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/plane/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/plane/2026-12-17.txt"
   },
   "voicestudio": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/voicestudio/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/voicestudio/2026-12-17.txt"
   },
   "voicebox": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/voicebox/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/voicebox/2026-12-17.txt"
   },
   "photocraft": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/photocraft/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/photocraft/2026-12-17.txt"
   },
   "compositor": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/compositor/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/compositor/2026-12-17.txt"
   },
   "concat": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/concat/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/concat/2026-12-17.txt"
   },
   "filmcraft": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/filmcraft/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/filmcraft/2026-12-17.txt"
   },
   "instatic": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/instatic/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/instatic/2026-12-17.txt"
   },
   "mailcheap": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/mailcheap/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/mailcheap/2026-12-17.txt"
   },
   "edgeever": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/edgeever/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/edgeever/2026-12-17.txt"
   },
   "itsaplan": {
    "verified": true,
@@ -918,293 +918,293 @@
   },
   "genoffice": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/genoffice/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/genoffice/2026-12-17.txt"
   },
   "wordcraft": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/wordcraft/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/wordcraft/2026-12-17.txt"
   },
   "open-codesign": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/open-codesign/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/open-codesign/2026-12-17.txt"
   },
   "anythingllm": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/anythingllm/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/anythingllm/2026-12-17.txt"
   },
   "localai": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/localai/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/localai/2026-12-17.txt"
   },
   "llama-cpp": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/llama-cpp/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/llama-cpp/2026-12-17.txt"
   },
   "msty": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/msty/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/msty/2026-12-17.txt"
   },
   "hob": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/hob/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/hob/2026-12-17.txt"
   },
   "openseo": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/openseo/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/openseo/2026-12-17.txt"
   },
   "gridcraft": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/gridcraft/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/gridcraft/2026-12-17.txt"
   },
   "deckcraft": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/deckcraft/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/deckcraft/2026-12-17.txt"
   },
   "figcraft": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/figcraft/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/figcraft/2026-12-17.txt"
   },
   "pdfcraft": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/pdfcraft/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/pdfcraft/2026-12-17.txt"
   },
   "openfilm": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/openfilm/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/openfilm/2026-12-17.txt"
   },
   "dossier": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/dossier/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/dossier/2026-12-17.txt"
   },
   "digup": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/digup/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/digup/2026-12-17.txt"
   },
   "learnharness": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/learnharness/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/learnharness/2026-12-17.txt"
   },
   "doory": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/doory/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/doory/2026-12-17.txt"
   },
   "desigma": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/desigma/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/desigma/2026-12-17.txt"
   },
   "mausbot": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/mausbot/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/mausbot/2026-12-17.txt"
   },
   "mika": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/mika/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/mika/2026-12-17.txt"
   },
   "freefield": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/freefield/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/freefield/2026-12-17.txt"
   },
   "openjutsu": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/openjutsu/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/openjutsu/2026-12-17.txt"
   },
   "sheet": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/sheet/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/sheet/2026-12-17.txt"
   },
   "opentempl": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/opentempl/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/opentempl/2026-12-17.txt"
   },
   "folio": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/folio/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/folio/2026-12-17.txt"
   },
   "warmbly": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/warmbly/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/warmbly/2026-12-17.txt"
   },
   "37studio": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/37studio/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/37studio/2026-12-17.txt"
   },
   "wavefunction": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/wavefunction/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/wavefunction/2026-12-17.txt"
   },
   "kensaku": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/kensaku/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/kensaku/2026-12-17.txt"
   },
   "geoinflow": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/geoinflow/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/geoinflow/2026-12-17.txt"
   },
   "kanzo": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/kanzo/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/kanzo/2026-12-17.txt"
   },
   "mintype": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/mintype/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/mintype/2026-12-17.txt"
   },
   "survival-llm": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/survival-llm/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/survival-llm/2026-12-17.txt"
   },
   "craft-anything": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/craft-anything/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/craft-anything/2026-12-17.txt"
   },
   "rea-video": {
    "verified": true,
-   "checkedAt": "2026-12-10",
-   "snapshot": "data/snapshots/rea-video/2026-12-10.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/rea-video/2026-12-17.txt"
   },
   "cicada": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/cicada/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/cicada/2026-12-17.txt"
   },
   "rerun": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/rerun/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/rerun/2026-12-17.txt"
   },
   "pinky": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/pinky/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/pinky/2026-12-17.txt"
   },
   "poki": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/poki/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/poki/2026-12-17.txt"
   },
   "ember": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/ember/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/ember/2026-12-17.txt"
   },
   "phonon": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/phonon/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/phonon/2026-12-17.txt"
   },
   "gputaskman": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/gputaskman/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/gputaskman/2026-12-17.txt"
   },
   "cinecode": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/cinecode/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/cinecode/2026-12-17.txt"
   },
   "opencut": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/opencut/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/opencut/2026-12-17.txt"
   },
   "open-notebook": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/open-notebook/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/open-notebook/2026-12-17.txt"
   },
   "yogurt": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/yogurt/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/yogurt/2026-12-17.txt"
   },
   "handy": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/handy/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/handy/2026-12-17.txt"
   },
   "open-code-review": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/open-code-review/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/open-code-review/2026-12-17.txt"
   },
   "freebuff": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/freebuff/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/freebuff/2026-12-17.txt"
   },
   "edge0": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/edge0/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/edge0/2026-12-17.txt"
   },
   "agentes-chat": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/agentes-chat/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/agentes-chat/2026-12-17.txt"
   },
   "agentrun": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/agentrun/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/agentrun/2026-12-17.txt"
   },
   "hikaku": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/hikaku/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/hikaku/2026-12-17.txt"
   },
   "lastbook": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/lastbook/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/lastbook/2026-12-17.txt"
   },
   "phone-use": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/phone-use/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/phone-use/2026-12-17.txt"
   },
   "boring-marketing-skills": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/boring-marketing-skills/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/boring-marketing-skills/2026-12-17.txt"
   },
   "kitesurf": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/kitesurf/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/kitesurf/2026-12-17.txt"
   },
   "opencomputer": {
    "verified": true,
@@ -1213,138 +1213,138 @@
   },
   "agent-desktop": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/agent-desktop/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/agent-desktop/2026-12-17.txt"
   },
   "openmotion": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/openmotion/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/openmotion/2026-12-17.txt"
   },
   "rakazo": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/rakazo/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/rakazo/2026-12-17.txt"
   },
   "neonclipping": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/neonclipping/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/neonclipping/2026-12-17.txt"
   },
   "peakcut": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/peakcut/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/peakcut/2026-12-17.txt"
   },
   "scarlet": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/scarlet/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/scarlet/2026-12-17.txt"
   },
   "amuse": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/amuse/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/amuse/2026-12-17.txt"
   },
   "pibot": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/pibot/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/pibot/2026-12-17.txt"
   },
   "tuff": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/tuff/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/tuff/2026-12-17.txt"
   },
   "diderot": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/diderot/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/diderot/2026-12-17.txt"
   },
   "superbot": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/superbot/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/superbot/2026-12-17.txt"
   },
   "firevoice": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/firevoice/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/firevoice/2026-12-17.txt"
   },
   "firecrawl": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/firecrawl/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/firecrawl/2026-12-17.txt"
   },
   "foolscap": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/foolscap/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/foolscap/2026-12-17.txt"
   },
   "autoclip": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/autoclip/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/autoclip/2026-12-17.txt"
   },
   "paca": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/paca/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/paca/2026-12-17.txt"
   },
   "doop": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/doop/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/doop/2026-12-17.txt"
   },
   "clipy": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/clipy/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/clipy/2026-12-17.txt"
   },
   "gomodel": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/gomodel/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/gomodel/2026-12-17.txt"
   },
   "opengame": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/opengame/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/opengame/2026-12-17.txt"
   },
   "kokon": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/kokon/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/kokon/2026-12-17.txt"
   },
   "open-artifact": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/open-artifact/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/open-artifact/2026-12-17.txt"
   },
   "open-net-worth": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/open-net-worth/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/open-net-worth/2026-12-17.txt"
   },
   "draftmux": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/draftmux/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/draftmux/2026-12-17.txt"
   },
   "webbrain": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/webbrain/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/webbrain/2026-12-17.txt"
   },
   "openset-llm": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/openset-llm/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/openset-llm/2026-12-17.txt"
   },
   "kwant": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/kwant/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/kwant/2026-12-17.txt"
   },
   "pippin": {
    "verified": false,
@@ -1354,128 +1354,128 @@
   },
   "openwork": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/openwork/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/openwork/2026-12-17.txt"
   },
   "keystone": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/keystone/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/keystone/2026-12-17.txt"
   },
   "zword": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/zword/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/zword/2026-12-17.txt"
   },
   "openaeo": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/openaeo/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/openaeo/2026-12-17.txt"
   },
   "wacrm": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/wacrm/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/wacrm/2026-12-17.txt"
   },
   "sculta": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/sculta/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/sculta/2026-12-17.txt"
   },
   "magic-patterns": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/magic-patterns/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/magic-patterns/2026-12-17.txt"
   },
   "frostbyte": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/frostbyte/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/frostbyte/2026-12-17.txt"
   },
   "clara": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/clara/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/clara/2026-12-17.txt"
   },
   "offlaneai": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/offlaneai/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/offlaneai/2026-12-17.txt"
   },
   "editroom": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/editroom/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/editroom/2026-12-17.txt"
   },
   "guitarist-tools": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/guitarist-tools/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/guitarist-tools/2026-12-17.txt"
   },
   "minimail": {
    "verified": true,
-   "checkedAt": "2026-12-14",
-   "snapshot": "data/snapshots/minimail/2026-12-14.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/minimail/2026-12-17.txt"
   },
   "freefall": {
    "verified": true,
-   "checkedAt": "2026-12-16",
-   "snapshot": "data/snapshots/freefall/2026-12-16.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/freefall/2026-12-17.txt"
   },
   "opensky": {
    "verified": true,
-   "checkedAt": "2026-12-16",
-   "snapshot": "data/snapshots/opensky/2026-12-16.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/opensky/2026-12-17.txt"
   },
   "lumo-code": {
    "verified": true,
-   "checkedAt": "2026-12-16",
-   "snapshot": "data/snapshots/lumo-code/2026-12-16.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/lumo-code/2026-12-17.txt"
   },
   "sakana-code": {
    "verified": true,
-   "checkedAt": "2026-12-16",
-   "snapshot": "data/snapshots/sakana-code/2026-12-16.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/sakana-code/2026-12-17.txt"
   },
   "grad": {
    "verified": true,
-   "checkedAt": "2026-12-16",
-   "snapshot": "data/snapshots/grad/2026-12-16.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/grad/2026-12-17.txt"
   },
   "ace-music-flash": {
    "verified": true,
-   "checkedAt": "2026-12-16",
-   "snapshot": "data/snapshots/ace-music-flash/2026-12-16.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/ace-music-flash/2026-12-17.txt"
   },
   "mrnote": {
    "verified": true,
-   "checkedAt": "2026-12-16",
-   "snapshot": "data/snapshots/mrnote/2026-12-16.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/mrnote/2026-12-17.txt"
   },
   "openwaka": {
    "verified": true,
-   "checkedAt": "2026-12-16",
-   "snapshot": "data/snapshots/openwaka/2026-12-16.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/openwaka/2026-12-17.txt"
   },
   "hermes-agent": {
    "verified": true,
-   "checkedAt": "2026-12-16",
-   "snapshot": "data/snapshots/hermes-agent/2026-12-16.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/hermes-agent/2026-12-17.txt"
   },
   "eigent": {
    "verified": true,
-   "checkedAt": "2026-12-16",
-   "snapshot": "data/snapshots/eigent/2026-12-16.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/eigent/2026-12-17.txt"
   },
   "droidpod": {
    "verified": true,
-   "checkedAt": "2026-12-16",
-   "snapshot": "data/snapshots/droidpod/2026-12-16.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/droidpod/2026-12-17.txt"
   },
   "no-slop-ui": {
    "verified": true,
-   "checkedAt": "2026-12-16",
-   "snapshot": "data/snapshots/no-slop-ui/2026-12-16.txt"
+   "checkedAt": "2026-12-17",
+   "snapshot": "data/snapshots/no-slop-ui/2026-12-17.txt"
   }
  },
  "dead": [
