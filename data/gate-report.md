@@ -1,14 +1,15 @@
-# Gate report 2026-12-14T03:55:10.872Z
+# Gate report 2026-12-16T04:45:53.733Z
 
-- tools: 278, verified after gate: 259
-- links: 293 links checked, 1 dead
+- tools: 290, verified after gate: 270
+- links: 305 links checked, 1 dead
 - hard violations: 0
-- soft findings: 7
+- soft findings: 8
 
 ## Hard
 - none
 
 ## Soft
+- [max-age] lovable: newest snapshot 2026-11-30 is older than 14 days → shown as not yet verified
 - [max-age] mem: newest snapshot 2026-11-16 is older than 14 days → shown as not yet verified
 - [max-age] invideo: newest snapshot 2026-10-29 is older than 14 days → shown as not yet verified
 - [max-age] pitch: newest snapshot 2026-10-29 is older than 14 days → shown as not yet verified

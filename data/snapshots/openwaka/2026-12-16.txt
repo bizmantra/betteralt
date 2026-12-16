@@ -1,0 +1,616 @@
+#SNAPSHOT {"url":"https://github.com/openwaka/openwaka","finalUrl":"https://github.com/openwaka/openwaka","fetchedAt":"2026-12-16T04:44:48.095Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"23bbfa96b5ffefeb8b2c2b232cadb2344c2273b615c8ba71f09f1e3d118ef95b"}
+GitHub - openwaka/openwaka: Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor. · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ openwaka
+ openwaka
+ Repository navigation
+ Code
+ Issues
+ 12
+  ( 12 )
+ Pull requests
+ 9
+  ( 9 )
+ Discussions
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ openwaka
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 9
+  ( 9
+)
+ Star 131
+  ( 131
+)
+ You must be signed in to star a repository
+ About
+ Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.
+ go.openwaka.com/github
+ Topics
+ ai-agent
+ ai-coworker
+ grok-bot
+ mcp
+ nextjs
+ self-hosted
+ slack-bot
+ telegram-bot
+ typescript
+ vercel
+ viktor
+ whatsapp-bot
+ Resources
+ Readme
+ License
+ Code of conduct
+ Code of conduct
+ Contributing
+ Contributing
+ Security policy
+ Security policy
+ Activity
+ Custom properties
+ Stars
+ 131 stars
+ Watchers
+ 0 watching
+ Forks
+ 9 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 35 Commits
+ 35 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .github
+ .github
+ apps/
+ web
+ apps/
+ web
+ docker
+ docker
+ docs
+ docs
+ knowledge
+ knowledge
+ packages
+ packages
+ patches
+ patches
+ scripts
+ scripts
+ skills
+ skills
+ .dockerignore
+ .dockerignore
+ .env.example
+ .env.example
+ .gitignore
+ .gitignore
+ .gitleaks.toml
+ .gitleaks.toml
+ AGENTS.md
+ AGENTS.md
+ CLAUDE.md
+ CLAUDE.md
+ CODE_OF_CONDUCT.md
+ CODE_OF_CONDUCT.md
+ CONTRIBUTING.md
+ CONTRIBUTING.md
+ DESIGN.md
+ DESIGN.md
+ Dockerfile
+ Dockerfile
+ LICENSE
+ LICENSE
+ PRODUCT.md
+ PRODUCT.md
+ README.md
+ README.md
+ README.pt-BR.md
+ README.pt-BR.md
+ README.zh-CN.md
+ README.zh-CN.md
+ SECURITY.md
+ SECURITY.md
+ THIRD-PARTY-NOTICES.md
+ THIRD-PARTY-NOTICES.md
+ knip.json
+ knip.json
+ package.json
+ package.json
+ pnpm-lock.yaml
+ pnpm-lock.yaml
+ pnpm-workspace.yaml
+ pnpm-workspace.yaml
+ pnpmfile.cjs
+ pnpmfile.cjs
+ renovate.json
+ renovate.json
+ View all files
+ Repository files navigation
+ README
+ Code of conduct
+ Contributing
+ License
+ Security
+ More items
+ OpenWaka
+ The Open Source Alternative to Viktor 
+ Hi, I’m Waka, your team’s AI employee. Hire me where your team works and connect your apps.
+Tell me what you need. I’ll do the work and deliver the results.
+ openwaka-demo.mp4
+ If you find me useful, please give me a star ⭐ 
+. It really helps!
+ Try OpenWaka
+ · Get started
+ · Run with Docker
+ · Documentation
+ · Integrations
+ · 简体中文
+ · Português (Brasil)
+ Why OpenWaka?
+ One AI employee per team, not one bot per person. Skills, Docs, files and connected apps are set up once, and every member's conversations use them.
+ Private conversations. Each member talks to Waka on their own. History never crosses members or teams, even in a shared Slack thread.
+ Asks before anything hard to undo. Sending, posting, deleting, paying and recurring tasks wait for a member's approval in the chat ( what needs approval
+).
+ From the agent to the team console, you can inspect the code, change how Waka works and deploy your own copy
+ on Vercel.
+ Comparison
+ OpenWaka
+ Viktor
+ Cost 
+ Open source · $0 license fee for one self-hosted team under the OpenWaka License
+.
+ Free tier available. Paid Team plans start at $50/month (20,000 shared credits), with higher tiers such as $100/month (40,000 shared credits).
+ Source code 
+ Fork the repo and customize the agent and console.
+ Set up a workspace in Viktor’s hosted service.
+ Market research 
+ Combine your sales data with 6,000+ external data APIs
+ covering prices, ads, search demand and more.
+ Research the web and use connected business apps.
+ Integrations 
+ 1,700+ apps
+ through OpenConnector
+, plus any remote MCP server your team adds.
+ 9,800+ integrations.
+ Chat 
+ Web, Slack, WhatsApp and Telegram
+ Web, Slack, Microsoft Teams, Discord and email
+ Hosting and model usage cost extra. Keep the Waka branding and copyright notices in the frontend. Hosting multiple teams in one deployment requires a commercial license. Viktor details from viktor.com in December 2026; product names belong to their owners. 
+ Built for Teams on 
+ Mention Waka in a Slack thread or send a direct message on WhatsApp or Telegram. Waka brings the result back to the same conversation.
+ Founders and operators get a weekly breakdown of revenue and spending before Monday’s meeting.
+ E-commerce and support teams check orders, return policies and past conversations before replying.
+ Media buyers and growth teams compare their campaigns with competitors’ ads and offers.
+ Sales teams see which leads to call first and why.
+ Agencies and account managers turn a signed proposal into a delivery plan with owners and deadlines.
+ Sample conversations from the openwaka.com homepage 
+ Web chat
+ Slack
+ WhatsApp
+ Telegram
+ Setup
+ None
+ A team admin clicks Add to Slack 
+ The deployment connects one Meta Cloud API number
+ The deployment adds one bot token
+ How members join
+ Console sign-in
+ Matched by verified email, or added on first message as a full workspace member
+ One-time link code
+ /start link code
+ Where to ask
+ Their own conversation
+ DMs, @mentions in channels and replies in threads Waka follows
+ Private chat
+ Private chat
+ Replies
+ Streamed
+ Posted when complete
+ Posted when complete
+ Live draft, then final message
+ Approvals
+ Checkboxes and buttons
+ Block Kit buttons
+ Numbered text reply
+ Inline buttons
+ Details, including files and scheduled results outside WhatsApp's 24-hour window: Channels
+.
+ WhatsApp AI policy
+ Before enabling WhatsApp, self-hosters must confirm that Meta’s WhatsApp Business Solution Terms
+ permit their AI assistant in each market they serve. By default, OpenWaka checks the sender’s country and allows AI chat in the EU, Iceland, Liechtenstein, Norway, Brazil and Türkiye. Setting WHATSAPP_AI_REGION_RESTRICTION=false (case-insensitive) disables that check. See the market list and per-number exceptions
+.
+ What Can OpenWaka Do For You?
+ Start in web chat
+ with a file or a question. In Chat apps
+, members can link WhatsApp or Telegram and admins can connect Slack for the team.
+ Scenario and features
+ Prompt to try
+ Catch up in Slack 
+ Chat
+ · Scheduled tasks
+ Summarize this thread. Who agreed to do what, and what’s still undecided? Remind me here tomorrow at 10 AM to check on the open items.
+ Monday sales report 
+ Scheduled tasks
+ · Integrations
+ Every Monday at 9 AM New York time, compare last week’s Stripe payments and Google Ads spend with the week before. Reply in this Slack thread with a spreadsheet.
+ Ad performance review 
+ Files and sandbox
+ · Google Ads
+ Run a script in the sandbox to compare this Google Ads CSV with last week’s export in our team files. Flag campaigns with higher spend and fewer clicks. Send me the workbook.
+ Competitor research 
+ Docs
+ · External data
+ Compare Nike and Adidas running shoes in the US. Update our team Doc with prices, ad offers and buyer complaints. Cite each source and send me the new version as a PDF.
+ Sales prospecting 
+ Files and sandbox
+ · Company data
+ Which companies in this CSV sell to independent retailers in Canada? Add a source for each match. Save the shortlist and three draft emails in my personal files.
+ Returns and refunds 
+ Integrations
+ · Approvals
+ Match the weekend’s Zendesk tickets to Shopify orders. Draft replies using our return policy. Flag exceptions and wait for my approval before sending anything.
+ Repeatable client kickoffs 
+ Skills
+ · Docs
+ Turn the kickoff process we just used into a team skill. For each new client, read the signed proposal and publish a 30-day plan as a team Doc with owners and deadlines.
+ Admins can create skills from chat
+, upload a ZIP or install a skill from a public repository. Doc creators and admins can restore earlier versions
+, keep a Doc private to the team or share it publicly.
+ Team features
+ Approvals
+ — Outgoing and destructive connector actions, MCP tools that are not read-only, paid lookups over the budget, most new scheduled tasks and session spending wait for a member. A scheduled run cannot approve anything, so those actions are refused there.
+ Built-in skills
+ — Word, Excel, PowerPoint and PDF, plus research on ad libraries, Amazon categories, B2B leads, influencer outreach, competitor sites, keywords, social trends, demand signals, customer reviews, account tracking, Chinese social content and AI search visibility.
+ Memory
+ — Team, personal and channel memory, so what one member teaches Waka helps the team without exposing private facts.
+ Models
+ — Any model on Vercel AI Gateway, set with WAKA_MODEL . The default is Claude Sonnet 5.5.
+ Teams
+ — Admins can invite members, assign roles and connect internal tools via custom MCP servers
+. Choose sign-in methods
+ at deployment.
+ Credits
+ — When billing is enabled, check the shared prepaid balance and usage in Billing . Admins can manage top-ups when Stripe is configured.
+ Localized console
+ — Choose English, Simplified Chinese, Brazilian Portuguese or German in Profile . Waka replies in the language of your latest message.
+ See the web chat, scheduled tasks and an approval 
+ Scheduled tasks 
+ An approval before a destructive action (sample) 
+ Apps & Data Ecosystem
+ 1,700+ app integrations
+ Connect the accounts your team uses across 14 categories. Waka can pull orders from Shopify, match payments in Stripe and bring a weekly report back to Slack. Each account can be private or shared with the team.
+ App integrations are powered by OpenConnector
+, the open source connector gateway from OOMOL
+. OpenWaka uses OOMOL's hosted service, so self-hosted deployments need an OOMOL API key ( connector setup guide
+). Available actions depend on account permissions. The count comes from OOMOL's app catalog
+.
+ 6,000+ external data APIs
+ Bring market research into the same conversation. Compare prices on Amazon, check offers in the Meta Ad Library, and see what buyers say on Reddit. Ask Waka for links so you can check the evidence.
+ For self-hosted deployments, set AISA_API_KEY ( environment variables
+) to enable external data tools. The count comes from the Data tab of the AIsa catalog
+.
+ How to hire an AI employee
+ I want to…
+ Start here
+ Give Waka a task right away
+ Start free on OpenWaka.com → 
+ Sign in and open web chat. We handle hosting and updates.
+ Run the open source version for my team
+ Deploy on Vercel 
+ for a production URL and control over your code, storage and settings.
+ Try the full stack on my own machine
+ Run with Docker Compose 
+ to start the app, the database, storage and the sandbox with one command.
+ Deploy on Vercel
+ Vercel is the only supported production host for the open source version. You can deploy directly from GitHub without running OpenWaka locally first.
+ Create the project. Choose your Vercel team and Git account. Vercel copies the repository. Keep Root Directory set to apps/web and enable Include files outside the root directory in the Build Step .
+ Connect storage. Add Neon Postgres and Amazon S3 from the Vercel Marketplace when prompted. They supply the environment variables for the build. If WAKA_S3_* variables are missing, reconnect the S3 bucket
+.
+ Create the admin account. The build applies database migrations. When it finishes, open the production URL and sign up with a password. The first account becomes the team admin.
+ Enable AI replies. Make sure your Vercel team has AI Gateway credits. On a new account, add a payment card in AI Gateway . The project authenticates via OIDC, so you can leave AI_GATEWAY_API_KEY unset.
+ Send your first message at /chat . You can also connect Slack, Telegram or WhatsApp
+ and set up email
+ for sign-in codes and invitations.
+ Full deployment guide
+ · Environment variables
+ Run with Docker Compose
+ The easiest way to try OpenWaka on your own machine is Docker Compose
+. It starts the app, PostgreSQL, S3-compatible storage and the agent’s sandbox together, with nothing else to install.
+ Before you start, make sure your machine has:
+ Docker
+ with a running daemon and Docker Compose
+ 2.24 or later
+ About 10 GB of free disk space
+ A Vercel AI Gateway API key
+ for AI replies
+ git clone https://github.com/openwaka/openwaka.git
+ cd
+ openwaka/docker
+cp .env.example .env #
+ set AI_GATEWAY_API_KEY
+docker compose up -d
+docker compose logs -f web #
+ wait for "start OpenWaka"
+ The first start builds the image and the agent’s sandbox, which takes several minutes. Once the services are running, open http://localhost:3000/login
+ and sign up with a password. The first account becomes the team admin. The stack generates its own secrets, so no other configuration is required.
+ For settings, services and limits, see the Docker Compose guide
+. If you run into problems, ask in GitHub Discussions
+ or on Discord
+.
+ This stack is for trial and evaluation. For production, deploy on Vercel
+. If you’d like to contribute to OpenWaka or work on the code, see how to run it from source
+.
+ Documentation
+ I want to…
+ Guides
+ Get my team started
+ Product docs
+ · First steps
+ · Chat channels
+ · Accounts and roles
+ Automate work
+ Integrations and MCP
+ · Skills
+ · Scheduled tasks
+ Manage a deployment
+ Vercel
+ · Docker Compose
+ · Environment variables
+ · Billing
+ Review data access
+ Security and approvals
+ · Privacy and telemetry
+ · Observability
+ Work on the code
+ CONTRIBUTING.md
+ · Architecture
+ · Agent and sandbox
+ · Testing
+ · AGENTS.md
+ FAQ
+ Why Vercel only? Can I run it with Docker or on a VPS?
+ Docker works for local development
+, and Docker Compose
+ runs the full stack on one machine for a trial. Production depends on Vercel services. Eve
+ runs each turn as a durable session on Vercel Workflow and uses Vercel Schedules for recurring work. Other hosts would need equivalents for both, plus sandbox file mounts
+ and credentials for AI Gateway and S3. There are no current plans to support other production hosts. If you need one, open an issue or discussion.
+ Compare Vercel and local development 
+ Service
+ Production on Vercel
+ Local development
+ Sandbox
+ Vercel Sandbox runs bash and file tools with team and member files mounted from S3.
+ Docker provides only /workspace , without those mounts.
+ AI Gateway
+ The project uses OIDC. WAKA_MODEL selects a gateway model.
+ Set AI_GATEWAY_API_KEY . Direct provider access is unsupported.
+ OIDC
+ Grants AI Gateway access, assumes the AWS role for S3 and identifies the plan for scheduling.
+ Unavailable.
+ Storage
+ Amazon S3 stores team and member files, skills and published Docs.
+ Use a local directory or a development S3 bucket with AWS credentials.
+ Scheduled tasks
+ Vercel Schedules checks for tasks even when your computer is off.
+ Tasks run while the dev server is up.
+ Sign-in protection
+ BotID checks and WAF rate limits by IP
+.
+ Vercel protections are unavailable.
+ How do I fix a missing S3 connection?
+ If the first build reports missing WAKA_S3_* variables, the one-click setup may have omitted the WAKA prefix. Neon also sets AWS_REGION , which can leave the S3 bucket disconnected. Open Vercel Dashboard → Storage → aws-s3-* → Connect Project , set Connection Name to WAKA and click Redeploy . Check the connection
+.
+ Why can I open the console but get no reply?
+ With Docker Compose , check AI_GATEWAY_API_KEY in docker/.env and run docker compose up -d again. From source , check it in the repository-root .env and restart pnpm dev:all . On Vercel , if you see “Waka’s AI needs a payment method before it can reply,” ask your admin to add a card in AI Gateway and check the team’s credits.
+ Community and contributing
+ Questions and ideas: GitHub Discussions
+ Chat with the team and other users: Discord
+ Bugs: GitHub Issues
+ News: X
+ and LinkedIn
+ Contributions of all kinds are welcome:
+ Code: read CONTRIBUTING.md
+ for setup, commands and the project layout, then pick a good first issue
+.
+ Skills: add a built-in skill under skills/ 
+ ( format
+).
+ Translations: console strings live in apps/web/messages/ 
+ and product docs in knowledge/locales/ 
+.
+ Acknowledgements
+ Thanks to OOMOL
+ for OpenConnector
+, which powers Waka's app integrations
+.
+ Security
+ Report vulnerabilities privately through GitHub's private vulnerability reporting, as described in SECURITY.md
+. Do not report them in public issues, discussions or pull requests. How the agent is contained: Security overview
+.
+ License
+ OpenWaka uses the OpenWaka License
+: the Apache License 2.0 with additional conditions. In short:
+ You want to
+ Allowed?
+ Run OpenWaka for your own business or team, including commercially
+ Yes
+ Run a separate deployment for each client, with one team in each
+ Yes
+ Host more than one team in one deployment, for example as a multi-team service
+ Needs a commercial license from AIsa
+ Remove or change the Waka logo or copyright information in the console or web chat
+ Needs a commercial license from AIsa (applies when you use the web frontend)
+ For commercial licensing inquiries, email developer@aisa.one
+.
+ By contributing, you agree that AIsa may change the license and may use your contributions commercially, including in its hosted service. The LICENSE
+ file is the binding text. Third-party code and assets keep their own licenses; see THIRD-PARTY-NOTICES.md
+.
+ Built by AIsa
+. 
+ About
+ Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.
+ go.openwaka.com/github
+ Topics
+ ai-agent
+ ai-coworker
+ grok-bot
+ mcp
+ nextjs
+ self-hosted
+ slack-bot
+ telegram-bot
+ typescript
+ vercel
+ viktor
+ whatsapp-bot
+ Resources
+ Readme
+ License
+ Code of conduct
+ Code of conduct
+ Contributing
+ Contributing
+ Security policy
+ Security policy
+ Activity
+ Custom properties
+ Stars
+ 131 stars
+ Watchers
+ 0 watching
+ Forks
+ 9 
+ forks
+ Report repository
+ Releases
+ Packages
+ Used by
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

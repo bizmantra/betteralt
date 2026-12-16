@@ -1,0 +1,122 @@
+[
+  {
+    "archived": false,
+    "created": "2026-12-15T00:03:35Z",
+    "defaultBranch": "main",
+    "lastCommit": "2026-12-16T04:05:27Z",
+    "pushed": "2026-12-16T04:05:30Z",
+    "repo": "https://github.com/walidboulanouar/freefall",
+    "spdx": "MIT",
+    "stars": 9037
+  },
+  {
+    "archived": false,
+    "created": "2026-12-14T22:23:08Z",
+    "defaultBranch": "main",
+    "lastCommit": "2026-12-16T03:07:11Z",
+    "pushed": "2026-12-16T03:07:11Z",
+    "repo": "https://github.com/saadkamal/opensky",
+    "spdx": "MIT",
+    "stars": 1105
+  },
+  {
+    "archived": false,
+    "created": "2026-12-10T10:27:51Z",
+    "defaultBranch": "main",
+    "lastCommit": "2026-12-15T18:45:28Z",
+    "pushed": "2026-12-15T19:25:00Z",
+    "repo": "https://github.com/ProtonLumo/lumo-code",
+    "spdx": "GPL-3.0",
+    "stars": 250
+  },
+  {
+    "archived": false,
+    "created": "2026-12-10T03:59:47Z",
+    "defaultBranch": "main",
+    "lastCommit": "2026-12-16T02:01:57Z",
+    "pushed": "2026-12-16T02:24:39Z",
+    "repo": "https://github.com/SakanaAI/SakanaCode",
+    "spdx": "Apache-2.0",
+    "stars": 175
+  },
+  {
+    "archived": false,
+    "created": "2026-11-26T23:13:51Z",
+    "defaultBranch": "main",
+    "lastCommit": "2026-12-16T03:52:02Z",
+    "pushed": "2026-12-16T03:52:04Z",
+    "repo": "https://github.com/Gradiated/grad",
+    "spdx": "MIT",
+    "stars": 1090
+  },
+  {
+    "archived": false,
+    "created": "2026-12-11T04:21:45Z",
+    "defaultBranch": "main",
+    "lastCommit": "2026-12-16T03:09:42Z",
+    "pushed": "2026-12-16T03:09:42Z",
+    "repo": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "spdx": "Apache-2.0",
+    "stars": 2745
+  },
+  {
+    "archived": false,
+    "created": "2026-12-02T12:46:30Z",
+    "defaultBranch": "main",
+    "lastCommit": "2026-12-12T22:48:36Z",
+    "pushed": "2026-12-12T22:49:07Z",
+    "repo": "https://github.com/mrnote-ai/MRNote",
+    "spdx": "AGPL-3.0",
+    "stars": 3168
+  },
+  {
+    "archived": false,
+    "created": "2026-12-14T07:22:55Z",
+    "defaultBranch": "main",
+    "lastCommit": "2026-12-16T03:22:48Z",
+    "pushed": "2026-12-16T04:04:02Z",
+    "repo": "https://github.com/openwaka/openwaka",
+    "spdx": "NOASSERTION",
+    "stars": 131
+  },
+  {
+    "archived": false,
+    "created": "2025-07-22T22:22:28Z",
+    "defaultBranch": "main",
+    "lastCommit": "2026-12-16T04:41:04Z",
+    "pushed": "2026-12-16T04:42:42Z",
+    "repo": "https://github.com/NousResearch/hermes-agent",
+    "spdx": "NOASSERTION",
+    "stars": 273128
+  },
+  {
+    "archived": false,
+    "created": "2025-07-29T15:56:02Z",
+    "defaultBranch": "main",
+    "lastCommit": "2026-12-14T14:21:37Z",
+    "pushed": "2026-12-15T17:30:45Z",
+    "repo": "https://github.com/eigent-ai/eigent",
+    "spdx": "Apache-2.0",
+    "stars": 16022
+  },
+  {
+    "archived": false,
+    "created": "2026-12-10T03:10:12Z",
+    "defaultBranch": "main",
+    "lastCommit": "2026-12-16T04:38:14Z",
+    "pushed": "2026-12-16T04:38:14Z",
+    "repo": "https://github.com/HyunSeob/droidpod",
+    "spdx": "MIT",
+    "stars": 394
+  },
+  {
+    "archived": false,
+    "created": "2026-03-30T13:33:41Z",
+    "defaultBranch": "master",
+    "lastCommit": "2026-12-13T11:01:37Z",
+    "pushed": "2026-12-13T11:01:38Z",
+    "repo": "https://github.com/LeoStehlik/no-slop-ui",
+    "spdx": "MIT",
+    "stars": 209
+  }
+]

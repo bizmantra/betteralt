@@ -1,0 +1,88 @@
+#SNAPSHOT {"url":"https://mr-note.com/en/pricing","finalUrl":"https://mr-note.com/en/office/about","fetchedAt":"2026-12-16T04:44:47.398Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"6ac317fd77d59eed5e21d68034d290cf3776a36eec5a6fd7e5bd0f757599e789"}
+Edit Word, Excel, PowerPoint and PDF files in your browser · MR Note 
+ Loading…
+ Loading…
+ Office
+ Developers
+ Download for Mac, Windows and Linux
+ Start editing
+ Edit Word, Excel, PowerPoint and PDF files in your browser
+ Open a file from your computer, edit it, and export it back in the same format. Documents, spreadsheets, presentations, PDFs, code and handwriting, all in one place and free to use.
+ Start editing
+ Download for Mac, Windows and Linux
+ Documents
+ Headings, tables, images and comments, laid out page by page as in Word.
+ Spreadsheets
+ Formulas, charts, filters and conditional formatting, with Excel files kept intact.
+ Presentations
+ Layouts, shapes, charts and speaker notes, and the show plays right in the browser.
+ PDF
+ Read, highlight and comment on a PDF, and edit its text.
+ Code
+ Write code and run Python right in the browser.
+ Handwriting
+ Write and draw on a page with a pen or a finger.
+ Your Office files, as they are
+ Open .docx, .xlsx, .pptx and PDF files from your computer, edit them, and export them back in the same format.
+ AI when you want it
+ Ask it to draft, rewrite or summarise, to work through a table, or to turn a document into slides.
+ Also on your computer
+ The desktop app for Mac, Windows and Linux opens files straight from your folders and keeps working offline. Download for Mac, Windows and Linux
+ For developers
+ Embed MR Office in your product
+ Real Word, Excel, PowerPoint and PDF editing inside your own app. Your server keeps the file; MR Office opens it, your users edit it together, and it is saved back as a real Office file.
+ 1
+ Real Office files
+ Opens and saves .docx, .xlsx, .pptx and PDF. What nobody changed stays byte for byte; every save reaches your server with a signed callback.
+ 2
+ A few lines to start
+ One script, MROffice.open(), and one server route that signs a token. Self-serve in the developer console, free to start.
+ 3
+ Yours to control
+ Sessions scoped to one file and one person, framed only by your origins; turn off export, print or comments, and keep files in your storage.
+ Read the embed guide
+ Try the live demo
+ npm install mroffice-embed 
+ Watch the tour ↗
+ your-app.com/contracts/42
+ Your page
+ <script src="https://mroffice.ai/embed/v1/embed.js"></script>
+<script>
+ MROffice.open({
+ container: "#editor",
+ appId: "YOUR_APP_ID",
+ token: () => fetch("/editor-token").then((r) => r.json()).then((b) => b.token),
+ });
+</script> 
+ MCP
+ Works with your AI
+ MR Office&#x27;s MCP server puts the same editors in your AI apps: they open, read and edit real Office files, and you see every change.
+ All AI apps and one-click installs →
+ Claude claude mcp add --transport http mroffice https://mcp.mroffice.ai/mcp 
+ ChatGPT Settings › Connectors › add https://mcp.mroffice.ai/mcp 
+ Cursor One-click install ↗
+ Codex codex mcp add mroffice --url https://mcp.mroffice.ai/mcp 
+ MR Office at a glance
+ Price Free. Paid plans add storage and a larger AI allowance. 
+ Account None to open and edit Word, Excel, PowerPoint, CSV and PDF files. A free account adds saving, export, 5 GB of storage and a daily AI allowance. 
+ File formats 53 file types, from .docx, .xlsx and .pptx to .numbers, .odt, .wps and PDF. Saves as Office, PDF and OpenDocument. 
+ Runs on Any modern browser on Windows, Mac, Linux, Chromebooks and tablets, and a desktop app for Mac, Windows and Linux. 
+ AI An assistant in every editor that drafts, rewrites, summarises, works through tables and turns documents into slides. 
+ Made by MR. Lattivity, the team behind MR Note. Not affiliated with Microsoft. 
+ Every format
+ A Google Docs alternative for Office files
+ Word, Excel and PowerPoint files, free in the browser
+ Open Office files without Office
+ LibreOffice files, in the browser
+ A WPS Office alternative, in the browser
+ An online Office with AI built in
+ A free alternative to Microsoft 365
+ An ONLYOFFICE alternative, hosted for you
+ AI writing help inside a Word document
+ AI help inside an Excel workbook
+ Turn a document into slides with AI
+ Embed an Office editor in your own app
+ DOC vs DOCX: what&#x27;s the difference
+ LaTeX vs Word
+ © MR. Lattivity
+ Developers
