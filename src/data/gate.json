@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T19:22:09.160Z",
+ "generatedAt": "2026-12-17T03:38:19.728Z",
  "maxAgeDays": 14,
  "linkCheck": "305 links checked, 1 dead",
  "tools": {
@@ -297,8 +297,8 @@
    "verified": true,
    "checkedAt": "2026-12-17",
    "snapshot": "data/snapshots/grammarly/2026-12-17.txt",
-   "inCheckedAt": "2026-12-14",
-   "inSnapshot": "data/snapshots/grammarly/2026-12-14.in.txt"
+   "inCheckedAt": "2026-12-17",
+   "inSnapshot": "data/snapshots/grammarly/2026-12-17.in.txt"
   },
   "languagetool": {
    "verified": true,

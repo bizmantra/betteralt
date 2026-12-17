@@ -1866,7 +1866,7 @@
         "india": {
           "summary": "Free plan; Plus ₹392/member/mo billed annually (India pricing)",
           "sourceUrl": "https://www.grammarly.com/plans",
-          "lastChecked": "2026-12-14"
+          "lastChecked": "2026-12-17"
         },
         "currency": "USD",
         "lastChangedAt": "2026-10-18",
@@ -9150,14 +9150,14 @@
         "self-hostable"
       ],
       "pricing": {
-        "summary": "Free: open-source desktop app (MIT), bring your own keys, self-host free for up to 5 users; Team $10 per user/mo (unlimited users, SSO); Enterprise custom",
+        "summary": "Free: open-source desktop app (MIT), bring your own keys, self-host free for up to 5 users; Team $10 per user/mo (unlimited users, SSO); Enterprise $25 per user/mo",
         "fromUsdMonthly": 10,
         "hasFreePlan": true,
         "verified": true,
         "sourceUrl": "https://openworklabs.com/pricing",
         "lastChecked": "2026-12-17",
         "currency": "USD",
-        "lastChangedAt": "2026-12-09",
+        "lastChangedAt": "2026-12-17",
         "fromBilling": "monthly"
       },
       "openSource": {
@@ -11805,6 +11805,24 @@
         "before": "data/snapshots/veed/2026-12-14.txt",
         "after": "data/snapshots/veed/2026-12-17.txt",
         "note": "India-localised pricing page shows annual Creator rising from ₹490 to ₹500/user/mo (+2.0%) and Pro from ₹1,068 to ₹1,090/user/mo (+2.1%)."
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "openwork",
+      "kind": "new price",
+      "old": "Free: open-source desktop app (MIT), bring your own keys, self-host free for up to 5 users; Team $10 per user/mo (unlimited users, SSO); Enterprise custom",
+      "new": "Free: open-source desktop app (MIT), bring your own keys, self-host free for up to 5 users; Team $10 per user/mo (unlimited users, SSO); Enterprise $25 per user/mo",
+      "sourceUrl": "https://openworklabs.com/pricing",
+      "id": "2026-12-17-openwork",
+      "region": "US",
+      "currency": "USD",
+      "plan": "Enterprise",
+      "type": "vendor_change",
+      "evidence": {
+        "before": "data/snapshots/openwork/2026-12-14.txt",
+        "after": "data/snapshots/openwork/2026-12-17.txt",
+        "note": "The Enterprise plan was listed as \"Custom pricing\" (Talk to us) on 14 Dec 2026. The pricing page now shows Enterprise at $25 per user/month, billed monthly by card, with annual contracts available. Free and Team ($10 per user/month) are unchanged."
       }
     }
   ],
