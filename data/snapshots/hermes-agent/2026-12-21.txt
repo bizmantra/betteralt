@@ -1,0 +1,732 @@
+#SNAPSHOT {"url":"https://github.com/NousResearch/hermes-agent","finalUrl":"https://github.com/NousResearch/hermes-agent","fetchedAt":"2026-12-21T03:34:50.369Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"ed404b857290daf4b60896088c419f020349a218ef22888e99093a850212bf5a"}
+GitHub - NousResearch/hermes-agent: The agent that grows with you · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ NousResearch
+ hermes-agent
+ Repository navigation
+ Code
+ Issues
+ 5k+
+  ( 5k+ )
+ Pull requests
+ 5k+
+  ( 5k+ )
+ Actions
+ Projects
+ Security and quality
+ 4
+  ( 4 )
+ Insights
+ More items
+ hermes-agent
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 62.9k
+  ( 62.9k
+)
+ Star 275k
+  ( 275k
+)
+ You must be signed in to star a repository
+ About
+ The agent that grows with you
+ hermesagent.com
+ Topics
+ ai
+ ai-agent
+ ai-agents
+ anthropic
+ chatgpt
+ claude
+ claude-code
+ codex
+ hermes
+ hermes-agent
+ llm
+ nous-research
+ openai
+ Resources
+ Readme
+ License
+ Contributing
+ Contributing
+ Security policy
+ Security policy
+ Activity
+ Custom properties
+ Stars
+ 274.9k stars
+ Watchers
+ 1.0k watching
+ Forks
+ 62.9k 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 93,058 Commits
+ 93,058 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .github
+ .github
+ acp_adapter
+ acp_adapter
+ agent
+ agent
+ approval
+ approval
+ apps
+ apps
+ assets
+ assets
+ bots
+ bots
+ browser
+ browser
+ contributors
+ contributors
+ cron
+ cron
+ docker
+ docker
+ evals
+ evals
+ gateway
+ gateway
+ hermes_agent
+ hermes_agent
+ hermes_cli
+ hermes_cli
+ hermes_platform
+ hermes_platform
+ hermes_secret_port
+ hermes_secret_port
+ locales
+ locales
+ nix
+ nix
+ optional-skills
+ optional-skills
+ persistence
+ persistence
+ plugin-catalog
+ plugin-catalog
+ plugins
+ plugins
+ pm
+ pm
+ providers
+ providers
+ scripts
+ scripts
+ session_rules
+ session_rules
+ skills
+ skills
+ speech
+ speech
+ terminal_backends
+ terminal_backends
+ tests-js
+ tests-js
+ tests
+ tests
+ tools
+ tools
+ tui_gateway
+ tui_gateway
+ ui-tui
+ ui-tui
+ utils
+ utils
+ web
+ web
+ website/
+ static/
+ api
+ website/
+ static/
+ api
+ .coderabbit.yaml
+ .coderabbit.yaml
+ .dockerignore
+ .dockerignore
+ .env.example
+ .env.example
+ .envrc
+ .envrc
+ .gitattributes
+ .gitattributes
+ .gitignore
+ .gitignore
+ .hadolint.yaml
+ .hadolint.yaml
+ .mailmap
+ .mailmap
+ .npmrc
+ .npmrc
+ .nvmrc
+ .nvmrc
+ .oxfmtrc.json
+ .oxfmtrc.json
+ .python-version
+ .python-version
+ AGENTS.md
+ AGENTS.md
+ CONTRIBUTING.es.md
+ CONTRIBUTING.es.md
+ CONTRIBUTING.md
+ CONTRIBUTING.md
+ Dockerfile
+ Dockerfile
+ LICENSE
+ LICENSE
+ README.es.md
+ README.es.md
+ README.md
+ README.md
+ README.ur-pk.md
+ README.ur-pk.md
+ README.zh-CN.md
+ README.zh-CN.md
+ SECURITY.es.md
+ SECURITY.es.md
+ SECURITY.md
+ SECURITY.md
+ SOUL.md
+ SOUL.md
+ activate
+ activate
+ activate.fish
+ activate.fish
+ activate.ps1
+ activate.ps1
+ batch_runner.py
+ batch_runner.py
+ cli-config.yaml.example
+ cli-config.yaml.example
+ cli.py
+ cli.py
+ docker-compose.windows.yml
+ docker-compose.windows.yml
+ docker-compose.yml
+ docker-compose.yml
+ flake.lock
+ flake.lock
+ flake.nix
+ flake.nix
+ hermes
+ hermes
+ hermes_bootstrap.py
+ hermes_bootstrap.py
+ hermes_constants.py
+ hermes_constants.py
+ hermes_constants_scratch.py
+ hermes_constants_scratch.py
+ hermes_constants_scratch_detach.py
+ hermes_constants_scratch_detach.py
+ hermes_constants_scratch_stuck.py
+ hermes_constants_scratch_stuck.py
+ hermes_dir_acl.py
+ hermes_dir_acl.py
+ hermes_logging.py
+ hermes_logging.py
+ hermes_scope.py
+ hermes_scope.py
+ hermes_startup_watchdog.py
+ hermes_startup_watchdog.py
+ hermes_state.py
+ hermes_state.py
+ hermes_state_common.py
+ hermes_state_common.py
+ hermes_state_loop_guard.py
+ hermes_state_loop_guard.py
+ hermes_state_registry.py
+ hermes_state_registry.py
+ hermes_time.py
+ hermes_time.py
+ hermes_yaml.py
+ hermes_yaml.py
+ justfile
+ justfile
+ lefthook.yml
+ lefthook.yml
+ lineage_adoption.py
+ lineage_adoption.py
+ model_tools.py
+ model_tools.py
+ oxlint.config.shared.mts
+ oxlint.config.shared.mts
+ package.json
+ package.json
+ persistence_assembly.py
+ persistence_assembly.py
+ pnpm-lock.yaml
+ pnpm-lock.yaml
+ pnpm-workspace.yaml
+ pnpm-workspace.yaml
+ process_identity.py
+ process_identity.py
+ pyproject.toml
+ pyproject.toml
+ registration_lifecycle.py
+ registration_lifecycle.py
+ View all files
+ Repository files navigation
+ README
+ Contributing
+ License
+ Security
+ More items
+ Hermes Agent ☤
+ The self-improving AI agent from Nous Research
+ hermesagent.com
+ ·
+ Docs
+ ·
+ Discord
+ ·
+ MIT
+ English · Español
+ · 简体中文
+ · اردو
+ Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run it on your laptop or a server and pick up the conversation from your phone.
+ What can Hermes do? 
+ Use any model you want — Nous Portal
+, OpenRouter, OpenAI, your own endpoint, and many others
+. Switch with hermes model — no code changes, no lock-in.
+ A real terminal interface 
+ Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output.
+ Lives where you do 
+ Telegram, Discord, Slack, WhatsApp, Signal, and CLI — all from a single gateway process. Voice memo transcription, cross-platform conversation continuity.
+ A closed learning loop 
+ Agent-curated memory with periodic nudges. Autonomous skill creation after complex tasks. Skills self-improve during use. FTS5 session search with LLM summarization for cross-session recall. Honcho
+ dialectic user modeling. Compatible with the agentskills.io
+ open standard.
+ Scheduled automations 
+ Built-in cron scheduler with delivery to any platform. Daily reports, nightly backups, weekly audits — all in natural language, running unattended.
+ Delegates and parallelizes 
+ Spawn isolated subagents for parallel workstreams. In Desktop, choose their provider, model, and limits under Settings → Model → Subagents, then Apply the complete route. Write Python scripts that call tools via RPC, collapsing multi-step pipelines into zero-context-cost turns.
+ Runs anywhere, not just your laptop 
+ Six built-in terminal backends — local, Docker, SSH, Modal, Daytona, and Vercel Sandbox — plus plugin backends such as Singularity/Apptainer. Daytona and Modal offer serverless persistence — your agent's environment hibernates when idle and wakes on demand, costing nearly nothing between sessions. Run it on a $5 VPS or a GPU cluster.
+ Research-ready 
+ Batch trajectory generation, trajectory compression for training the next generation of tool-calling models.
+ Quick Install
+ Hermes Desktop 
+ Use the app on macOS, Windows, or Linux.
+ Download Desktop → 
+ Hermes CLI 
+ Work in a terminal, run scripts, or connect over SSH.
+ Install the CLI → 
+ Hermes Mobile 
+ Continue a conversation on iPhone or Android.
+ Get the app → 
+ Hermes CLI
+ Linux, macOS, WSL2
+ curl -fsSL https://hermesagent.com/install.sh |
+ bash 
+ Windows (native, PowerShell)
+ Heads up: Native Windows runs Hermes without WSL — CLI, gateway, TUI, and tools all work natively. If you'd rather use WSL2, the Linux/macOS one-liner above works there too. Found a bug? Please file issues
+.
+ Run this in PowerShell:
+ iex (irm https: //
+ hermesagent.com
+ /
+install.ps1) 
+ The source installer delegates Python 3.14, Node.js, npm, pnpm, ripgrep, FFmpeg,
+and Python dependencies to PM. If Git is absent, it stages the verified Git
+for Windows archive in Hermes' tool store. It does not replace your system Git.
+See installation methods
+for the separate MSIX/App Installer package and its update ownership.
+ Android / Termux: A signed APT repository is available for aarch64 devices, with a stable channel (tagged releases) and a prerelease canary channel. The package includes Python, Node.js, and the TUI. Use the Termux guide
+, not the desktop/server installer script.
+ Windows: Native Windows is fully supported — the PowerShell one-liner above installs everything. If you'd rather use WSL2, the Linux command works there too. Native Windows install lives under %LOCALAPPDATA%\hermes ; WSL2 installs under ~/.hermes as on Linux.
+ After installation:
+ source
+ ~
+/.bashrc #
+ reload shell (or: source ~/.zshrc)
+hermes #
+ start chatting!
+ Troubleshooting
+ Windows Defender or antivirus flags uv.exe as malware
+ If your antivirus (Bitdefender, Windows Defender, etc.) quarantines uv.exe from the Hermes bin folder ( %LOCALAPPDATA%\hermes\bin\uv.exe ), this is a false positive . The file is Astral's uv — the Rust Python package manager Hermes bundles to manage its Python environment. ML-based antivirus engines commonly flag unsigned Rust binaries that download and install packages.
+ To verify your copy is authentic: 
+ #
+ Install GitHub CLI if needed
+winget install --
+id GitHub.cli
+ #
+ Login to GitHub
+gh auth login
+ #
+ Run verification
+ $uv
+ =
+ "
+ $ env:
+LOCALAPPDATA
+\hermes\bin\uv.exe "
+ $ver
+ =
+ ( &
+ $uv
+ --
+version).Split( '
+ '
+)[ 1
+]
+[ Net.ServicePointManager
+]::SecurityProtocol =
+ [ Net.SecurityProtocolType
+]::Tls12
+ $zip
+ =
+ "
+ $ env:
+TEMP
+\uv.zip "
+ Invoke-WebRequest
+ "
+https://github.com/astral-sh/uv/releases/download/ $ver
+/uv-x86_64-pc-windows-msvc.zip "
+ -
+OutFile $zip
+ -
+UseBasicParsing
+gh attestation verify $zip
+ --
+repo astral -
+sh /
+uv
+ Expand-Archive
+ $zip
+ "
+ $ env:
+TEMP
+\uv_x "
+ -
+Force
+( Get-FileHash
+ "
+ $ env:
+TEMP
+\uv_x\uv.exe "
+).Hash -eq
+ ( Get-FileHash
+ $uv
+).Hash 
+ If attestation says "Verification succeeded" and the last line prints True , you're good.
+ To whitelist Hermes: 
+ Windows Defender: Run PowerShell as Admin → Add-MpPreference -ExclusionPath "$env:LOCALAPPDATA\hermes\bin" 
+ Bitdefender: Add an exception in the Bitdefender console (Protection > Antivirus > Settings > Manage Exceptions)
+ Whitelist the folder , not the file hash — Hermes updates uv and the hash changes every version
+ For more context, see the upstream Astral reports: astral-sh/uv#13553
+, astral-sh/uv#15011
+, astral-sh/uv#10079
+.
+ Getting Started
+ hermes #
+ Interactive CLI — start a conversation
+hermes model #
+ Choose your LLM provider and model
+hermes tools #
+ Configure which tools are enabled
+hermes config set
+ #
+ Set individual config values
+hermes config get #
+ Print individual config values
+hermes gateway #
+ Start the messaging gateway (Telegram, Discord, etc.)
+hermes setup #
+ Run the full setup wizard (configures everything at once)
+hermes update #
+ Update to the latest version
+hermes doctor #
+ Diagnose any issues
+ 📖 Full documentation →
+ Skip the API-key collection — Nous Portal
+ Hermes works with whatever provider you want — that's not changing. But if you'd rather not collect five separate API keys for the model, web search, image generation, TTS, and a cloud browser, Nous Portal
+ covers all of them under one subscription:
+ 300+ models — pick any of them with /model <name> 
+ Tool Gateway — web search, image generation (FAL), text-to-speech (OpenAI), cloud browser (Browser Use), all routed through your sub. No extra accounts.
+ One command from a fresh install:
+ hermes setup --portal 
+ That logs you in via OAuth, sets Nous as your provider, and turns on the Tool Gateway. Check what's wired up any time with hermes portal info . Full details on the Tool Gateway docs page
+.
+ You can still bring your own keys per-tool whenever you want — the gateway is per-backend, not all-or-nothing.
+ CLI vs Messaging Quick Reference
+ Hermes has two entry points: start the terminal UI with hermes , or run the gateway and talk to it from Telegram, Discord, Slack, WhatsApp, Signal, or Email. Once you're in a conversation, many slash commands are shared across both interfaces.
+ Action
+ CLI
+ Messaging platforms
+ Start chatting
+ hermes 
+ Run hermes gateway setup + hermes gateway start , then send the bot a message
+ Start fresh conversation
+ /new or /reset 
+ /new or /reset 
+ Change model
+ /model [provider:model] 
+ /model [provider:model] 
+ Set a personality
+ /personality [name] 
+ /personality [name] 
+ Retry or undo the last turn
+ /retry , /undo 
+ /retry , /undo 
+ Compress context / check usage
+ /compress , /usage , /insights [--days N] 
+ /compress , /usage , /insights [days] 
+ Browse skills
+ /skills or /<skill-name> 
+ /<skill-name> 
+ Interrupt current work
+ Ctrl+C or send a new message
+ /stop or send a new message
+ Platform-specific status
+ /platforms 
+ /status , /sethome 
+ For the full command lists, see the CLI guide
+ and the Messaging Gateway guide
+.
+ Documentation
+ All documentation lives at hermesagent.com/docs
+ :
+ Section
+ What's Covered
+ Quickstart
+ Install → setup → first conversation in 2 minutes
+ CLI Usage
+ Commands, keybindings, personalities, sessions
+ Configuration
+ Config file, providers, models, all options
+ Messaging Gateway
+ Telegram, Discord, Slack, WhatsApp, Signal, Home Assistant
+ Security
+ Command approval, DM pairing, container isolation
+ Tools & Toolsets
+ 40+ tools, toolset system, terminal backends
+ Skills System
+ Procedural memory, Skills Hub, creating skills
+ Memory
+ Persistent memory, user profiles, best practices
+ MCP Integration
+ Connect any MCP server for extended capabilities
+ Cron Scheduling
+ Scheduled tasks with platform delivery
+ Context Files
+ Project context that shapes every conversation
+ Architecture
+ Project structure, agent loop, key classes
+ Contributing
+ Development setup, PR process, code style
+ CLI Reference
+ All commands and flags
+ Environment Variables
+ Complete env var reference
+ Migrating from OpenClaw or another agent
+ If you're coming from OpenClaw, Claude Code, Codex CLI or Cursor, Hermes can import your settings, memories and skills (and, for OpenClaw, API keys when you ask for them).
+ During setup: hermes setup asks whether to import from another agent, pre-selects the ones it finds ( ~/.openclaw , ~/.claude , ~/.codex , ~/.cursor ), installs the official agent-importers plugin and runs the import with a preview first.
+ Anytime after install: 
+ hermes plugins install agent-importers #
+ once per profile
+hermes import-agent openclaw #
+ interactive migration (full preset)
+hermes import-agent openclaw --dry-run #
+ preview what would be migrated
+hermes import-agent openclaw --migrate-secrets #
+ also bring allowlisted API keys
+hermes import-agent claude-code #
+ or codex / cursor
+ What gets imported from OpenClaw:
+ SOUL.md — persona file
+ Memories — MEMORY.md and USER.md entries
+ Skills — user-created skills → ~/.hermes/skills/openclaw-imports/ 
+ Command allowlist — approval patterns
+ Messaging settings — platform configs, allowed users, working directory
+ API keys — allowlisted secrets (Telegram, OpenRouter, OpenAI, Anthropic, ElevenLabs), only with --migrate-secrets 
+ TTS assets — workspace audio files
+ Workspace instructions — AGENTS.md (with --workspace-target )
+ hermes claw migrate still works as the older spelling. See the OpenClaw migration guide
+ and Import from Other Agents
+.
+ Contributing
+ We welcome contributions! See the Contributing Guide
+ for development setup, code style, and PR process.
+ Start with the PM developer workflow
+for activation, daily use, dependency changes, and leaving the environment.
+ Development Setup
+ covers the separate test environment and verification commands.
+ Community
+ 💬 Discord
+ 📚 Skills Hub
+ 🐛 Issues
+ 🔌 computer-use-linux
+ — Linux desktop-control MCP server for Hermes and other MCP hosts, with AT-SPI accessibility trees, Wayland/X11 input, screenshots, and compositor window targeting.
+ 🔌 HermesClaw
+ — Community WeChat bridge: Run Hermes Agent and OpenClaw on the same WeChat account.
+ License
+ MIT — see LICENSE
+.
+ Forks & third-party credentials: Open-source forks and redistributions of Hermes Agent need their own Google Cloud OAuth client and must not reuse Nous Research's Client ID. A fork's own client will not get Connect with Gemini access unless Google approves it.
+ Built by Nous Research
+.
+ About
+ The agent that grows with you
+ hermesagent.com
+ Topics
+ ai
+ ai-agent
+ ai-agents
+ anthropic
+ chatgpt
+ claude
+ claude-code
+ codex
+ hermes
+ hermes-agent
+ llm
+ nous-research
+ openai
+ Resources
+ Readme
+ License
+ Contributing
+ Contributing
+ Security policy
+ Security policy
+ Activity
+ Custom properties
+ Stars
+ 274.9k stars
+ Watchers
+ 1.0k watching
+ Forks
+ 62.9k 
+ forks
+ Report repository
+ Releases
+ Packages
+ Used by
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

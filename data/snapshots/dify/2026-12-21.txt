@@ -1,0 +1,342 @@
+#SNAPSHOT {"url":"https://dify.ai/pricing","finalUrl":"https://dify.ai/pricing","fetchedAt":"2026-12-21T03:32:17.266Z","method":"playwright","region":"us","currency":"USD","http":200,"sha256":"7a092ddf077b8488c9e1f6e9dafe65f295df713d5cae42610c4dda28004db611"}
+Dify is Recognized in the 2026 Gartner® Magic Quadrant™ for AI Agent Management Platforms as a Niche Player.
+Learn More
+Products
+Solutions
+Docs
+Pricing
+Company
+Contact Sales
+Log in
+Get Started
+EN
+Pricing
+There's Always a
+Plan for You
+One Platform. Every Deployment. Whether you prefer the simplicity of the cloud or the control of private infrastructure, Dify provides a unified platform to build, deploy, and scale AI applications.
+Dify Cloud
+Prices exclude applicable taxes, which may be added at checkout.
+Monthly
+Annually
+Bill Annually Save 17%
+Professional
+POPULAR
+For independent developers and small teams building production AI apps.
+$590
+$
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+per workspace / year
+Start Building
+No monthly app run limit
+5,000 AI credits / month (basic and selected advanced models)
+3 team members
+Real-time canvas collaboration
+Up to 50 apps
+App version control
+Custom Web App branding
+App log retention and archiving
+500 knowledge documents
+5 GB knowledge base vector storage
+Priority document processing
+20,000 trigger events / month
+Faster workflow execution queue
+LLM API key load balancing
+Ticket support
+SOC 2 Type I report access
+Team
+For medium-sized teams needing collaboration and higher throughput.
+$1590
+$
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+per workspace / year
+Get Started
+No monthly app run limit
+10,000 AI credits / month (basic and selected advanced models)
+50 team members
+Real-time canvas collaboration
+Up to 200 apps
+App version control
+Custom Web App branding
+App log retention and archiving
+5,000 knowledge documents
+20 GB knowledge base vector storage
+Top-priority document processing
+Unlimited trigger events
+Priority workflow execution queue
+LLM API key load balancing
+Priority ticket support
+SOC 2 reports & ISO 27001 certificate access
+Sandbox
+For trying out Dify's core features.
+Free
+Start for Free
+500 app runs / month
+200 AI credits total (basic models)
+1 team member
+Up to 5 apps
+Up to 30 days of app logs
+50 knowledge documents
+50 MB knowledge base vector storage
+Standard document processing
+1,000 trigger events total
+Standard workflow execution queue
+Community & documentation support
+Compare all features →
+Self-Hosted & Enterprise
+Enterprise
+For enterprises requiring advanced security, compliance, governance, and dedicated support.
+Custom
+Contact Sales
+Only Enterprise Includes:
+Enterprise-grade Scalable Deployment Solutions
+Commercial License Authorization
+Exclusive Enterprise Features
+Multiple Workspaces & Enterprise Management
+SSO
+Negotiated SLAs by Dify Partners
+Advanced Security & Controls
+Updates and Maintenance by Dify Officially
+Professional Technical Support
+Community
+For open-source enthusiasts, individual developers, and non-commercial projects.
+Free
+Get Started
+Free Features:
+All Core Features Released Under the Public Repository
+Single Workspace
+Complies with Dify Open Source License
+Compare all features →
+Resources
+Docs
+Blog
+Events
+Support
+Roadmap
+Company
+Talk to Us
+Join Us
+Brand Guidelines
+Programs
+Education
+Partner
+Terms & Policies
+Terms of Service
+Privacy Policy
+Cookie Policy
+Brand Usage Terms
+Data Protection Agreement
+Marketplace Agreement
+End User License Agreement
+Unlock Agentic AI with Dify. Develop, deploy, and manage autonomous agents, RAG pipelines, and more for teams at any scale effortlessly.
+© 2026 LangGenius, Inc.
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@type":"WebPage","name":"Dify Pricing - There’s Always a Plan for You","description":"Explore Dify pricing and find the plan that fits your team — from Dify Cloud to Enterprise.","url":"https://dify.ai/pricing","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Dify","url":"https://dify.ai"}}

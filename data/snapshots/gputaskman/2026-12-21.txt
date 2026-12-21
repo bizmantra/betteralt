@@ -1,0 +1,300 @@
+#SNAPSHOT {"url":"https://github.com/shanselman/gputaskman","finalUrl":"https://github.com/shanselman/gputaskman","fetchedAt":"2026-12-21T03:34:35.857Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"9b42cf16852976ef4a5b496e488acc0702c834861d66e27f6720f96f569744a1"}
+GitHub - shanselman/gputaskman: A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GPU activity, and LLM model/KV-cache insights for NVIDIA, AMD, and Intel GPUs (plus Huawei Ascend on Linux). · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ shanselman
+ gputaskman
+ Repository navigation
+ Code
+ Issues
+ 1
+  ( 1 )
+ Pull requests
+ 4
+  ( 4 )
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ gputaskman
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 216
+  ( 216
+)
+ Star 4.2k
+  ( 4.2k
+)
+ You must be signed in to star a repository
+ About
+ A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GPU activity, and LLM model/KV-cache insights for NVIDIA, AMD, and Intel GPUs (plus Huawei Ascend on Linux).
+ Resources
+ Readme
+ MIT license
+ Code of conduct
+ Code of conduct
+ Security policy
+ Security policy
+ Activity
+ Stars
+ 4.2k stars
+ Watchers
+ 26 watching
+ Forks
+ 216 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 481 Commits
+ 481 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .github/
+ workflows
+ .github/
+ workflows
+ Formula
+ Formula
+ docs/
+ screenshots
+ docs/
+ screenshots
+ src/
+ gputaskman
+ src/
+ gputaskman
+ tests
+ tests
+ tools
+ tools
+ .gitattributes
+ .gitattributes
+ .gitignore
+ .gitignore
+ .python-version
+ .python-version
+ AGENTS.md
+ AGENTS.md
+ DEEP-DIVE.md
+ DEEP-DIVE.md
+ LICENSE
+ LICENSE
+ README.md
+ README.md
+ flake.lock
+ flake.lock
+ flake.nix
+ flake.nix
+ pyproject.toml
+ pyproject.toml
+ uv.lock
+ uv.lock
+ View all files
+ Repository files navigation
+ README
+ Code of conduct
+ MIT license
+ Security
+ More items
+ gputaskman
+ An htop for what's inside your GPU, not just how full it is. 
+ Task Manager says 15 GB of GPU memory is in use. How much belongs to your browser?
+Which model is your local server running? What changed when you doubled the context length?
+ gputaskman is a live terminal monitor for Windows, Linux, WSL, and macOS .
+Pick a process to see its GPU memory, engine activity, and runtime. Running Ollama
+or llama.cpp? You can often see the model name and a breakdown of weights, KV cache,
+and compute buffers.
+ This is experimental software. It distinguishes measured memory from runtime
+reports, inferred owners, and estimates. Missing readings aren't zeros. What you
+can see depends on your GPU and driver. The monitor doesn't dump VRAM, send
+inference requests, or collect telemetry about you.
+ Install
+ With uv
+, install from
+ PyPI
+ and start the monitor. No clone needed.
+ uv tool install gputaskman
+gputaskman 
+ The Python package requires Python 3.11+. You can also use pipx install gputaskman .
+Both give you gtm as a shortcut.
+ Prefer a portable download? Get the x64 or ARM64 archive for your machine
+from Releases
+. No Python needed.
+ Windows: Extract the entire ZIP, keep _internal beside the signed executable,
+and run .\gputaskman.exe in PowerShell from that folder.
+ Linux: Extract the .tar.gz and run ./gputaskman from the extracted folder
+(glibc 2.35 or newer).
+ Homebrew on macOS or Linux:
+ brew tap shanselman/gputaskman https://github.com/shanselman/gputaskman
+brew install shanselman/gputaskman/gputaskman
+gputaskman 
+ Clone and run
+ To run the latest source with Git and uv:
+ git clone https://github.com/shanselman/gputaskman.git
+ cd
+ gputaskman
+uv run --locked gputaskman 
+ uv sets up Python and the project environment on the first run. For the examples
+below, use uv run --locked gputaskman in place of gputaskman from this folder.
+ Try it
+ Use ↑ / ↓ to inspect a process. Press s to change the sort order,
+ ? to explain the counters, or q to quit.
+ To see which processes gained GPU memory when you loaded a model, compare two snapshots:
+ gputaskman --json >
+ before.json
+ #
+ Load the model and send it one request.
+gputaskman --json >
+ after.json
+gputaskman diff before.json after.json 
+ For a quick text snapshot, run gputaskman --once . Review captures before sharing:
+they can include local paths, command-line arguments, and model names.
+ Go deeper
+ The deep dive
+ covers platform support, more install options,
+recording and replay, how models are identified, and what to check when a reading
+looks wrong.
+ Online guide
+ · Contributing
+ · MIT license
+ About
+ A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GPU activity, and LLM model/KV-cache insights for NVIDIA, AMD, and Intel GPUs (plus Huawei Ascend on Linux).
+ Resources
+ Readme
+ MIT license
+ Code of conduct
+ Code of conduct
+ Security policy
+ Security policy
+ Activity
+ Stars
+ 4.2k stars
+ Watchers
+ 26 watching
+ Forks
+ 216 
+ forks
+ Report repository
+ Releases
+ Packages
+ Used by
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

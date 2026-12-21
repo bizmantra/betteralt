@@ -1,0 +1,352 @@
+#SNAPSHOT {"url":"https://instatic.com","finalUrl":"https://instatic.com/","fetchedAt":"2026-12-21T03:34:26.610Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"daf7dcd8dc93020838b610f720cbd9b281644c1599bfbaf49c1e56fe08813048"}
+Instatic 1.0 | The open-source CMS for people and agents 
+ Skip to content
+ instatic
+ Product
+ Pro
+ Templates
+ Docs
+ Changelog
+ 9.1k
+ Match the system theme
+ Light theme
+ Dark theme
+ Get Pro
+ Menu
+ Instatic 1.0
+ Build with an agent.
+ Run it with your team.
+ Instatic is a free, open-source CMS you host yourself. Your agent can build the whole site. Your client can change the layout, invite members and schedule the launch without reopening your chat.
+ Get Instatic Pro
+ Deploy on Railway
+ Watch the 1.0 launch film 4:31 ↗
+ Watch the 1.0 launch film 4:31 ↗
+ Pick up where your agent left off
+ Select a layer, a line of HTML or part of the page. See how the three views fit together.
+ Layers
+ Markup
+ Page
+ Lime & basil.
+ A squeeze of lime, a handful of basil. Serve over ice.
+ Get the recipe
+ More drinks
+ Every layer is yours to edit.
+ In Instatic, you can move the photo, rewrite the headline or change the layout yourself. Your agent can pick up from there.
+ Why keep a CMS after the first draft?
+ Agents
+ Collaborate
+ Design
+ Build
+ Manage
+ Members
+ Mailing
+ Publish
+ Extend
+ Give your agent a branch.
+ A draft for the Tasting Club
+ Your agent starts with a form. You’d rather let members tap a flavor. Try both versions on a branch without changing the live site.
+ We recommend the CLI
+ The CLI uses the same API as the admin. Your agent can do almost anything a teammate with the same permissions can, even with your browser closed. Start in AI → CLI . 
+ Connect the CLI ↗
+ Choose a model
+ Connect Anthropic, OpenAI, OpenRouter, Ollama or a compatible provider under AI → API . 
+ API connectors ↗
+ Edit together over MCP
+ Keep Site or Content open and watch Claude Code, Codex or Cursor make changes alongside you.
+ Set up MCP ↗
+ Finish the page together
+ Pick our next flavor
+ Noa lays out four flavor cards while Sam writes the tasting notes. They can see each other’s changes and undo their own edits.
+ Share a draft
+ Send a preview link to the client. The Tasting Club can stay on its own branch while the rest of the site changes.
+ Follow a teammate’s cursor
+ See which block someone has selected and follow their edits on the canvas.
+ From a date to a guest list
+ Compare the Lisbon teaser with the finished event page. Check the venue and sign-up link. Merge into the main draft when the team agrees. Publishing can wait.
+ Design the layout
+ A recipe, down to the last leaf
+ Edit the recipe on desktop and phone side by side. Change the spacing or type and see where a smaller screen needs an adjustment.
+ Set a shared design system
+ Set type, spacing and colours once in Core Framework. Choose a base colour and Instatic generates the tints and shades for your palette. Explore Core Framework ↗
+ Take readers straight to the grove
+ Give any section its own link. Send a reader to the growers’ story halfway down the page, or link directly to the harvest from a recipe.
+ Build the page
+ Reuse a component
+ Build a product card for the club cap. Change the photo and copy on each instance, then update the layout everywhere at once.
+ Repeat a layout inside another
+ Design one flavour card, repeat it for each entry, then nest another repeater for its ingredients. Loops can also use pages, media or plugin data.
+ Collect form submissions
+ Collect responses in a table in your database. Keep file uploads private when someone sends an application or a document.
+ Bring an existing site into the editor
+ Super Import turns a static site into editable pages, classes, design tokens and media. Review conflicts before you import. You can undo the whole import in one step.
+ Organise your content
+ Write the Mango announcement
+ Your editor can work in Content, add a cover photo and restore an earlier version without touching the layout.
+ Organise your flavours
+ Choose fields for each flavour, then filter, sort or publish entries in batches.
+ Keep the press kit up to date
+ See where a photo appears. Replace it once to update every page that uses it.
+ Control editor access
+ Choose what each role can change and protect accounts with two-factor sign-in.
+ Schedule publication
+ Set a date and time for a page to go live, or keep it in draft until it’s ready.
+ Open the Tasting Club
+ A club worth joining
+ Design sign-up and sign-in on the same canvas. Invite a few tasters or open registration to everyone. Members can vote on a page only they can see.
+ Find a member
+ Look up a member to see when they joined and which pages they can open.
+ Protect content with tags
+ Give readers a tag to unlock a private library. Set an expiry date if access is temporary.
+ Use one account across apps
+ Let members sign in with a password or an emailed link. Connect another app with OAuth so they can sign in there with the same account.
+ Send the welcome email
+ One more sip
+ Write the confirmation email in Instatic. Preview what lands in Mia’s inbox before the first invitation goes out.
+ Send through your own provider
+ Connect Amazon SES, Resend, Brevo or SMTP. Check the delivery log if a member is still waiting for a sign-in link or password reset.
+ Publish your changes
+ Mango won. Now what?
+ Schedule the launch for Friday morning. Your team can keep working on the next release while the published site stays up.
+ Serve public pages as HTML files. Load the parts that depend on the visitor, like a member’s voting history, when they open the page.
+ Static files
+ Cached pages
+ Dynamic sections
+ Size images for each screen
+ Instatic creates WebP versions of uploaded images. It uses srcset and sizes to help the browser choose a size that fits the layout. 
+ Deploy to your own server
+ Deploy to Railway in one click or run Docker on your own server, including ARM64 machines. Use SQLite or Postgres.
+ The Monday after launch
+ See what’s scheduled, what the team changed and which files they uploaded. The upcoming Pro Analytics plugin adds visitor counts and conversions to your dashboard.
+ Extend the CMS
+ Build with the plugin SDK
+ Add a canvas module, an admin page or a scheduled job. Updates within 1.x preserve your content and settings. Plugins built on the Stable SDK keep working across 1.x releases. Experimental APIs can still change.
+ Routes
+ Admin pages
+ Storage
+ Scheduled jobs
+ Canvas modules
+ Loop sources
+ Media adapters
+ @instatic-cms/plugin-sdk ↗
+ Read the guide ↗
+ Connect another service
+ Bring data from a service you already use into the CMS. A plugin can make that data available to your pages or add a place to manage it in the editor.
+ Choose what a plugin can access
+ Review permissions before installation. You decide which hosts a plugin can contact and whether its code can run in the admin window.
+ What you get with Instatic Pro
+ Pro includes Instatic Desktop for Mac and Windows, 38 templates, 1,500 sections, 357 pages and support from the people building Instatic. Your membership includes every premium plugin we release.
+ Instatic Desktop
+ Run a site on your Mac or Windows PC and preview it in the built-in browser. When you’re ready, choose which changes to send to your live site.
+ Choose and switch CMS versions per site
+ Save database snapshots and restore an earlier version
+ Export a site with its uploads and settings
+ Review and sync selected pages, styles and records
+ Get Instatic Pro
+ Build with the Instatic Library
+ Start with an element, a section or a whole page. Drag sections onto your canvas, then apply a kit to change colours, type and spacing across your site.
+ 1,500 sections
+ 357 pages
+ 18 section types
+ Salinas sea salt
+ Kestrel SaaS
+ Brume bathhouse
+ Wide Margin illustration agency
+ Undertone conference
+ Tuck café
+ Setomi omakase
+ Vela House field lodge
+ Quist portfolio
+ Círculo Cero circus school
+ Amble mobile app
+ Morrow House florist
+ Afterimage optician
+ Balnagour golf links
+ Nape salon
+ Detent watch tools
+ Open Seat supper club
+ Pelagic Room aquarium studio
+ Get help from the developers
+ Describe what you’re working on in a support ticket. It goes directly to the people who build Instatic.
+ Every premium plugin we release
+ They’re included in your Pro membership as they ship. Analytics and Consent are coming soon. Commerce follows, so you can sell digital and physical products on your own site.
+ Analytics
+ Coming soon
+ Consent
+ Coming soon
+ Commerce
+ Up next
+ Compare Free, Pro and Team →
+ Choose your plan
+ Monthly
+ Yearly
+ Lifetime
+ €
+ Euros
+ $
+ US dollars
+ Open source
+ €0
+ $0
+ Free, MIT licensed
+ Unlimited users and sites
+ Visual editor, content, media, forms and roles
+ Real-time collaboration and branches
+ CLI, built-in agent, API connectors and MCP
+ Membership, OAuth and transactional email
+ Sandboxed plugins and the plugin SDK
+ Host on Railway or run your own Docker instance
+ Deploy on Railway
+ View on GitHub
+ Instatic Pro
+ 2 months free
+ €17
+ $19
+ €170
+ $190
+ €510
+ $570
+ per month
+ per year
+ paid once
+ About €14.17
+ $15.83
+ a month
+ One person
+ Instatic Desktop for macOS and Windows
+ 38 templates, 1,500 sections and 357 pages
+ Ticket support from the team
+ Every premium plugin we release
+ Get Instatic Pro
+ Team
+ €144
+ $156
+ €432
+ $468
+ per seat a month
+ a year
+ · paid once
+ About €12
+ $13
+ per seat a month
+ Seats One seat fewer
+ One seat more
+ Team starts at 3 seats.
+ 3 seats
+ Everything in Pro, for every seat
+ One bill for the whole team
+ Add and remove seats any time
+ Priority support
+ Get Instatic Team
+ Prices before tax. VAT is added at checkout where it applies.
+ Pro and Team cover unlimited client sites while your plan is active. The sites you build keep working if you cancel. The free CMS includes collaboration.
+ A lifetime plan is paid once and does not renew. It includes every future version.
+ Who builds Instatic?
+ We built Motion.page
+ and Core Framework
+ for people who design websites. We wanted to give them a CMS they could run themselves. Thousands of you have starred Instatic on GitHub, and we made Repo of the Day
+. Thank you for trying it, reporting bugs and helping us get to 1.0. Join us on GitHub ↗
+ Sponsor Instatic ↗
+ Questions about Instatic
+ What is Instatic?
+ Instatic is an open-source CMS you host yourself. Your agent can build the whole site, and your team can change the layout, manage content and choose what goes live in the visual editor.
+ Is 1.0 ready for production?
+ Yes. Updates within 1.x preserve your content and settings. Plugins built on the Stable SDK keep working across 1.x releases. Read the 1.0 release notes ↗
+ Is Instatic free?
+ Yes. The visual editor, CLI, built-in agent, API connectors, MCP server, collaboration, branches, members and transactional email are part of the free CMS. You can run it on as many sites as you like under the MIT licence.
+ What does Instatic Pro add?
+ Pro includes Instatic Desktop for Mac and Windows, 38 templates, 1,500 sections, 357 pages and support from the people building Instatic. Your membership includes every premium plugin we release. Analytics and Consent are coming soon. Commerce follows, so you can sell digital and physical products on your own site.
+ Where can I run it?
+ Deploy to Railway in one click, or run the Docker image on a host you choose. Instatic stores your content in SQLite or Postgres and keeps uploaded files on your server.
+ Can I build a members-only site?
+ Yes. Members can sign in with a password or an emailed link. You can restrict pages by access tag and show each person their own content. On this site, customers use their account to find downloads and check support tickets.
+ Can my team edit together?
+ Yes. You can edit a page with someone else and see their cursor and selection. For changes you want to review first, work on a branch and share a preview link before merging.
+ Can I bring the site I already have?
+ Yes, if you have the static files. Super Import brings the HTML, CSS, images and fonts into the editor. You can review conflicts before it creates any pages.
+ How can my agent work on the site?
+ We recommend the CLI. It uses the same API as the admin, so your agent can do almost anything a teammate with the same permissions can do, even with the browser closed. Use MCP for live canvas edits or connect a model to the built-in agent under AI → API.
+ Start a site
+with Instatic.
+ Get Instatic Pro
+ Deploy free on Railway
+ Get Instatic Pro
+ Close checkout
+ Instatic Pro · yearly
+ €170 a year
+ Change
+ Plan 
+ Billing Monthly
+ Yearly
+ Lifetime
+ Currency € Euro
+ $ US dollar
+ Seats One seat fewer
+ One seat more
+ Add more seats any time.
+ Your details
+ Email 
+ Your sign-in link and receipt go here.
+ Country Choose your country Austria Belgium Canada Czechia Denmark Estonia Finland France Germany Ireland Italy Netherlands Norway Poland Portugal Slovakia Spain Sweden Switzerland United Kingdom United States Australia 
+ Postal code optional
+ EU VAT number optional
+ Enter your business VAT number for reverse charge where eligible.
+ Order summary
+ Instatic Pro, 1 year €170 
+ Tax Choose a country 
+ Payment
+ Card details go straight to Stripe, our payment provider. Instatic never sees them. Paying creates an Instatic account for your checkout email if you don’t already have one.
+ Cancel any time
+ Covers unlimited client sites
+ Total today
+ €170
+ Prices before tax until you choose a country.
+ Pay and subscribe
+ By subscribing, you agree to the terms and conditions
+. Read our privacy policy
+.
+ You&#x27;re in.
+ Your plan is ready. Your receipt and a sign-in link are on their way.
+ 1
+ Open the sign-in link
+ It&#x27;s in your inbox, next to the receipt. It signs you in to your account; no password needed.
+ 2
+ Install Instatic Desktop
+ Sign in with the same email on first launch. Your account lists the downloads.
+ Go to your account
+ Back to the page
+ instatic
+ GitHub
+ Docs
+ Changelog
+ License (MIT)
+ Terms
+ Privacy
+ Withdraw from contract here
+ Privacy choices
+ YouTube
+ X
+ Facebook
+ Sponsor
+ €
+ Euros
+ $
+ US dollars
+ © 2026 Instatic
+ Open full size ↗
+ Close ×
+ Your privacy choices
+ May we use first-party analytics to measure page visits, referral sources and how people move through this site?
+ Reject analytics
+ Accept analytics
+ Manage preferences
+ Privacy policy
+ Privacy preferences
+ Essential storage remembers your choice on this device for 180 days.
+ Site analytics uses browser identifiers to measure page views, device, approximate location, clicks and time spent. Activity is retained for 60 days.
+ Site analytics
+ Cancel
+ Save preferences
+ Privacy settings
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://instatic.com/#org","name":"Instatic","url":"https://instatic.com/","logo":"https://instatic.com/uploads/8RaBM6ypKlMjmJlK3nvFd-logo.svg","sameAs":["https://github.com/CoreBunch/Instatic","https://www.youtube.com/@instatic_cms","https://x.com/instatic_cms","https://www.facebook.com/instaticcms"]},{"@type":"WebSite","@id":"https://instatic.com/#site","name":"Instatic","url":"https://instatic.com/","publisher":{"@id":"https://instatic.com/#org"},"inLanguage":"en"},{"@type":"SoftwareApplication","@id":"https://instatic.com/#app","name":"Instatic","softwareVersion":"1.0.0","applicationCategory":"DeveloperApplication","applicationSubCategory":"Content management system","operatingSystem":"Linux, macOS, Windows (Docker); Instatic Desktop for macOS and Windows","description":"Build a site with your agent. Give your team a visual editor to manage pages, members and email. Instatic is free, self-hosted and ready for production.","license":"https://opensource.org/licenses/MIT","url":"https://instatic.com/","downloadUrl":"https://github.com/corebunch/instatic","publisher":{"@id":"https://instatic.com/#org"},"offers":[{"@type":"Offer","name":"Open source","price":"0","priceCurrency":"EUR","url":"https://github.com/corebunch/instatic"},{"@type":"Offer","name":"Open source","price":"0","priceCurrency":"USD","url":"https://github.com/corebunch/instatic"},{"@type":"Offer","name":"Instatic Pro, monthly","price":"17","priceCurrency":"EUR","url":"https://instatic.com/#pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":"17","priceCurrency":"EUR","billingDuration":1,"unitCode":"MON","valueAddedTaxIncluded":false}},{"@type":"Offer","name":"Instatic Pro, yearly","price":"170","priceCurrency":"EUR","url":"https://instatic.com/#pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":"170","priceCurrency":"EUR","billingDuration":1,"unitCode":"ANN","valueAddedTaxIncluded":false}},{"@type":"Offer","name":"Instatic Team, per seat, yearly","price":"144","priceCurrency":"EUR","url":"https://instatic.com/#pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":"144","priceCurrency":"EUR","billingDuration":1,"unitCode":"ANN","valueAddedTaxIncluded":false,"referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitText":"seat"}},"eligibleQuantity":{"@type":"QuantitativeValue","minValue":3,"maxValue":50,"unitText":"seat"}},{"@type":"Offer","name":"Instatic Pro, monthly","price":"19","priceCurrency":"USD","url":"https://instatic.com/#pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":"19","priceCurrency":"USD","billingDuration":1,"unitCode":"MON","valueAddedTaxIncluded":false}},{"@type":"Offer","name":"Instatic Pro, yearly","price":"190","priceCurrency":"USD","url":"https://instatic.com/#pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":"190","priceCurrency":"USD","billingDuration":1,"unitCode":"ANN","valueAddedTaxIncluded":false}},{"@type":"Offer","name":"Instatic Team, per seat, yearly","price":"156","priceCurrency":"USD","url":"https://instatic.com/#pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":"156","priceCurrency":"USD","billingDuration":1,"unitCode":"ANN","valueAddedTaxIncluded":false,"referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitText":"seat"}},"eligibleQuantity":{"@type":"QuantitativeValue","minValue":3,"maxValue":50,"unitText":"seat"}},{"@type":"Offer","name":"Instatic Pro, lifetime","price":"510","priceCurrency":"EUR","url":"https://instatic.com/#pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":"510","priceCurrency":"EUR","valueAddedTaxIncluded":false}},{"@type":"Offer","name":"Instatic Team, per seat, lifetime","price":"432","priceCurrency":"EUR","url":"https://instatic.com/#pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":"432","priceCurrency":"EUR","valueAddedTaxIncluded":false,"referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitText":"seat"}},"eligibleQuantity":{"@type":"QuantitativeValue","minValue":3,"maxValue":50,"unitText":"seat"}},{"@type":"Offer","name":"Instatic Pro, lifetime","price":"570","priceCurrency":"USD","url":"https://instatic.com/#pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":"570","priceCurrency":"USD","valueAddedTaxIncluded":false}},{"@type":"Offer","name":"Instatic Team, per seat, lifetime","price":"468","priceCurrency":"USD","url":"https://instatic.com/#pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":"468","priceCurrency":"USD","valueAddedTaxIncluded":false,"referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitText":"seat"}},"eligibleQuantity":{"@type":"QuantitativeValue","minValue":3,"maxValue":50,"unitText":"seat"}}]},{"@type":"FAQPage","@id":"https://instatic.com/#faq","mainEntity":[{"@type":"Question","name":"What is Instatic?","acceptedAnswer":{"@type":"Answer","text":"Instatic is an open-source CMS you host yourself. Your agent can build the whole site, and your team can change the layout, manage content and choose what goes live in the visual editor."}},{"@type":"Question","name":"Is 1.0 ready for production?","acceptedAnswer":{"@type":"Answer","text":"Yes. Updates within 1.x preserve your content and settings. Plugins built on the Stable SDK keep working across 1.x releases. Read the 1.0 release notes ↗"}},{"@type":"Question","name":"Is Instatic free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The visual editor, CLI, built-in agent, API connectors, MCP server, collaboration, branches, members and transactional email are part of the free CMS. You can run it on as many sites as you like under the MIT licence."}},{"@type":"Question","name":"What does Instatic Pro add?","acceptedAnswer":{"@type":"Answer","text":"Pro includes Instatic Desktop for Mac and Windows, 38 templates, 1,500 sections, 357 pages and support from the people building Instatic. Your membership includes every premium plugin we release. Analytics and Consent are coming soon. Commerce follows, so you can sell digital and physical products on your own site."}},{"@type":"Question","name":"Where can I run it?","acceptedAnswer":{"@type":"Answer","text":"Deploy to Railway in one click, or run the Docker image on a host you choose. Instatic stores your content in SQLite or Postgres and keeps uploaded files on your server."}},{"@type":"Question","name":"Can I build a members-only site?","acceptedAnswer":{"@type":"Answer","text":"Yes. Members can sign in with a password or an emailed link. You can restrict pages by access tag and show each person their own content. On this site, customers use their account to find downloads and check support tickets."}},{"@type":"Question","name":"Can my team edit together?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can edit a page with someone else and see their cursor and selection. For changes you want to review first, work on a branch and share a preview link before merging."}},{"@type":"Question","name":"Can I bring the site I already have?","acceptedAnswer":{"@type":"Answer","text":"Yes, if you have the static files. Super Import brings the HTML, CSS, images and fonts into the editor. You can review conflicts before it creates any pages."}},{"@type":"Question","name":"How can my agent work on the site?","acceptedAnswer":{"@type":"Answer","text":"We recommend the CLI. It uses the same API as the admin, so your agent can do almost anything a teammate with the same permissions can do, even with the browser closed. Use MCP for live canvas edits or connect a model to the built-in agent under AI → API."}}]}]}

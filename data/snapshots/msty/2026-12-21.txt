@@ -1,0 +1,246 @@
+#SNAPSHOT {"url":"https://msty.ai/pricing","finalUrl":"https://msty.ai/pricing/","fetchedAt":"2026-12-21T03:34:28.185Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"295024dfba033aa31e68939a9cdf9478096d75305b6ee72a8d2d7806b4408d16"}
+Pricing — Msty Skip to content
+ Msty
+ Products 
+ Applications
+ Sail For teams 
+ (opens in a new tab)
+ Studio For power users 
+ Go For developers & engineers 
+ Handy For Mac users 
+ (opens in a new tab)
+ Infrastructure & automation
+ Nexus Inference gateway 
+ (opens in a new tab)
+ Watch For operations teams 
+ (opens in a new tab)
+ Stack For knowledge managers 
+ (opens in a new tab)
+ Product overview 
+ Opens in a new tab
+ Solutions 
+ Practical AI starting points
+ All solutions 
+ Education For educators and institutions 
+ Operations For operational teams 
+ Retail For store and regional managers 
+ Healthcare For healthcare organizations 
+ Research For knowledge-intensive teams 
+ Regulated teams For sensitive work 
+ Enterprise Plan an organization-wide rollout 
+ Resources 
+ Learn and reference
+ All resources 
+ Blog Product updates and practical guides 
+ Whitepapers Applied workflow studies and reports 
+ Sail docs Collaboration and workspace guidance 
+ Studio docs Workspace setup and feature guidance 
+ Go docs Agent workflows and setup guidance 
+ Nexus docs Inference routing and model access 
+ Watch docs Set up monitoring and alerts 
+ Handy changelog New utilities and fixes for Mac 
+ About
+ Pricing
+ Talk to us 
+ Msty
+ Explore
+ Products Applications, infrastructure & automation 
+ Product overview 
+ Sail For teams 
+ (opens in a new tab)
+ Studio For power users 
+ Go For developers & engineers 
+ Handy For Mac users 
+ (opens in a new tab)
+ Nexus Inference gateway 
+ (opens in a new tab)
+ Watch For operations teams 
+ (opens in a new tab)
+ Stack For knowledge managers 
+ (opens in a new tab)
+ Opens in a new tab
+ Solutions Practical AI starting points 
+ All solutions 
+ Education For educators and institutions 
+ Operations For operational teams 
+ Retail For store and regional managers 
+ Healthcare For healthcare organizations 
+ Research For knowledge-intensive teams 
+ Regulated teams For sensitive work 
+ Enterprise Plan an organization-wide rollout 
+ Resources Docs, updates, and guides 
+ All resources 
+ Blog Product updates and practical guides 
+ Whitepapers Applied workflow studies and reports 
+ Sail docs Collaboration and workspace guidance 
+ Studio docs Workspace setup and feature guidance 
+ Go docs Agent workflows and setup guidance 
+ Nexus docs Inference routing and model access 
+ Watch docs Set up monitoring and alerts 
+ Handy changelog New utilities and fixes for Mac 
+ About
+ Pricing
+ Security
+ Talk to us 
+ Msty
+ /
+ Pricing 
+ Plans and pricing. 
+ Sail Team plans
+ Nexus Compare plans
+ Stack Talk to sales
+ Watch Plan a pilot
+ Handy Mac license
+ Compare Msty plans
+ Studio 
+ Go 
+ Studio pricing
+ Start free or choose an annual or lifetime Aurum license.
+ Start exploring 
+ Free
+ $0 Forever
+ Explore Studio on your desktop for personal, non-commercial use.
+ Chat with local and online models
+ Persona and Crew Conversations
+ Agent Mode
+ Knowledge Stacks
+ Prompt, Persona, Skill, and Media Studios
+ See Studio 
+ Billed yearly 
+ Aurum Annual
+ $149 USD per user / year
+ Unlock advanced tools for automating and refining your workflows.
+ Turnstiles for workflow automation
+ Azure and Bedrock providers
+ Studio Assistants
+ Shadow Personas
+ Insights, Forge Mode, and advanced exports
+ Buy License 
+ One-time payment Recommended
+ Aurum Lifetime
+ $349 USD per user
+ Get the same Aurum features with a single payment.
+ All features of Aurum
+ Lifetime updates and access
+ Buy License 
+ Feature matrix
+ Compare Studio Free and Aurum.
+Aurum Annual and Aurum Lifetime include the same features. Choose how you prefer to pay.
+ Feature
+ Free
+ Aurum
+ Core Features
+ Model Hub - Online Models
+ Model Hub - Local Models
+ Local Inference Engines - Ollama, Llama.cpp, MLX
+ Azure and Bedrock Providers
+ —
+ Conversations
+ Split Chats
+ Agent Mode
+ User Memories
+ Persona Chats
+ Limited
+ Crew Conversations
+ Limited
+ Prompt Studio
+ Limited
+ Persona Studio
+ Limited
+ Skills Studio
+ Limited
+ Media Studio
+ Toolbox - MCP Tools
+ Limited
+ Knowledge Stacks - RAG
+ Limited
+ Shadow Personas
+ —
+ Turnstiles - Workflow Automation
+ —
+ Context Dynamic Mode
+ —
+ Toolbox - Live Contexts
+ —
+ Insights
+ —
+ Additional Features
+ Workspaces
+ Projects Folder Management
+ Limited
+ Vapor, Focus, and Zen Modes
+ Attachments
+ Search
+ Forge Mode
+ —
+ Response Metrics
+ Limited
+ Tool Usage Metrics
+ —
+ Real-Time Data Providers
+ Limited
+ Advanced Exports
+ —
+ Remote Tools Connector
+ —
+ Environments - Variables Management
+ —
+ Go pricing
+ Go is free during beta. Team and enterprise plans are coming soon.
+ Live now Recommended
+ Free
+ $0 Beta access
+ Start running bounded agent workflows today.
+ Agent workflows with local or online models
+ Discord, Telegram, and WhatsApp integrations
+ Shortcuts
+ Memory Bank
+ Playbooks and tasks
+ See Go 
+ Planned 
+ Teams
+ Talk to us Team control
+ Collaboration and team controls for coordinated agent work.
+ Team user management
+ Shared workflows and resources
+ Controls built for coordinated teams
+ Talk to us 
+ Planned 
+ Enterprise
+ Talk to us Flexible options
+ Deployment, governance, and security alignment for larger environments.
+ Everything in Teams
+ Advanced controls and governance options
+ Security and compliance alignment support
+ Talk to us 
+ Need help choosing a plan?
+ Tell us how many people will use the tools and where you want to run them.
+ Talk to us 
+ Msty
+ Privacy-first tools for teams and individuals.
+ Applications
+ Sail
+ Studio
+ Go
+ Handy
+ Infrastructure & automation
+ Nexus
+ Watch
+ Stack
+ Explore
+ Products
+ Solutions
+ Enterprise
+ Resources
+ Pricing
+ Company
+ About
+ Privacy & security
+ Resellers & partners
+ Talk to us
+ Msty is a product of CloudStack, LLC. © 2026.
+ Privacy
+ Terms
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://msty.ai/#organization","name":"Msty","legalName":"CloudStack, LLC","url":"https://msty.ai/","logo":"https://msty.ai/brands/msty-cube.webp","email":"sales@msty.ai"},{"@type":"WebSite","@id":"https://msty.ai/#website","name":"Msty","url":"https://msty.ai/","publisher":{"@id":"https://msty.ai/#organization"}},{"@type":"WebPage","@id":"https://msty.ai/pricing/#page","url":"https://msty.ai/pricing/","name":"Pricing","description":"Explore plans, licenses, and pilot options for Msty Sail, Studio, Go, Handy, Nexus, Watch, and Stack.","inLanguage":"en","isPartOf":{"@id":"https://msty.ai/#website"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Msty","item":"https://msty.ai/"},{"@type":"ListItem","position":2,"name":"Pricing","item":"https://msty.ai/pricing/"}]}}]}
