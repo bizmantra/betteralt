@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-23T04:39:45.436Z",
+ "generatedAt": "2026-12-23T04:42:05.077Z",
  "maxAgeDays": 14,
- "linkCheck": "320 links checked, 0 dead",
+ "linkCheck": "330 links checked, 0 dead",
  "tools": {
   "chatgpt": {
    "verified": true,
@@ -1557,6 +1557,56 @@
    "verified": true,
    "checkedAt": "2026-12-23",
    "snapshot": "data/snapshots/kilo-code/2026-12-23.txt"
+  },
+  "gstack": {
+   "verified": true,
+   "checkedAt": "2026-12-23",
+   "snapshot": "data/snapshots/gstack/2026-12-23.txt"
+  },
+  "graphify": {
+   "verified": true,
+   "checkedAt": "2026-12-23",
+   "snapshot": "data/snapshots/graphify/2026-12-23.txt"
+  },
+  "openultron": {
+   "verified": true,
+   "checkedAt": "2026-12-23",
+   "snapshot": "data/snapshots/openultron/2026-12-23.txt"
+  },
+  "sleepytoken": {
+   "verified": true,
+   "checkedAt": "2026-12-23",
+   "snapshot": "data/snapshots/sleepytoken/2026-12-23.txt"
+  },
+  "shift": {
+   "verified": true,
+   "checkedAt": "2026-12-23",
+   "snapshot": "data/snapshots/shift/2026-12-23.txt"
+  },
+  "owlr": {
+   "verified": true,
+   "checkedAt": "2026-12-23",
+   "snapshot": "data/snapshots/owlr/2026-12-23.txt"
+  },
+  "pdfctx": {
+   "verified": true,
+   "checkedAt": "2026-12-23",
+   "snapshot": "data/snapshots/pdfctx/2026-12-23.txt"
+  },
+  "lumreels": {
+   "verified": true,
+   "checkedAt": "2026-12-23",
+   "snapshot": "data/snapshots/lumreels/2026-12-23.txt"
+  },
+  "caramel-2": {
+   "verified": true,
+   "checkedAt": "2026-12-23",
+   "snapshot": "data/snapshots/caramel-2/2026-12-23.txt"
+  },
+  "whiteboard": {
+   "verified": true,
+   "checkedAt": "2026-12-23",
+   "snapshot": "data/snapshots/whiteboard/2026-12-23.txt"
   }
  },
  "dead": [],

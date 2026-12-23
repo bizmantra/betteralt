@@ -10624,6 +10624,375 @@
    "notes": {
     "summary": "Over 28,300 GitHub stars; Kilo Desktop launched to general availability in Dec 2026. Supports 500+ models across 60+ providers at exact provider rates with no markup on the free plan."
    }
+  },
+  {
+   "slug": "gstack",
+   "name": "gstack",
+   "url": "https://github.com/garrytan/gstack",
+   "category": "AI coding agent",
+   "description": "Free, open-source engineering workflow for Claude Code, Codex CLI and other coding agents that adds slash-command roles for planning, code review, real-browser QA and shipping PRs.",
+   "whoFor": "Developers using Claude Code or Codex CLI who want structured review, browser QA and safety guards before shipping agent-written code",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (MIT); runs inside Claude Code, Codex CLI or compatible coding agents with your own plan",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/garrytan/gstack",
+    "lastChecked": "2026-12-23",
+    "currency": null,
+    "lastChangedAt": "2026-12-23"
+   },
+   "openSource": {
+    "repo": "https://github.com/garrytan/gstack",
+    "stars": 145455,
+    "license": "MIT",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-23",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-23",
+   "contentUpdatedAt": "2026-12-23",
+   "notes": {
+    "summary": "Built by Y Combinator President & CEO Garry Tan; over 145,000 GitHub stars and widely shared on X this week. Adds slash-command roles including /office-hours (pushes back on specs), /review (catches production bugs in local diffs), /qa (tests in a real browser) and /gstack-ship (runs the review panel, tests and opens the PR). Includes a guard against destructive commands and publishes public evals comparing models with and without gstack (author's evals)."
+   }
+  },
+  {
+   "slug": "graphify",
+   "name": "Graphify",
+   "url": "https://graphify.com",
+   "category": "AI coding assistant",
+   "description": "Open-source codebase knowledge graph for coding agents and developers: maps code, docs and wikis into a queryable graph so Claude, Cursor and other agents trace dependencies without re-reading raw files every turn.",
+   "whoFor": "Developers and engineering teams whose coding agents waste tokens or miss cross-repo dependencies on larger codebases",
+   "tags": [
+    "open source",
+    "freemium"
+   ],
+   "pricing": {
+    "summary": "Free ($0/mo for 1 developer: 3 repos, up to 25,000 nodes, 10 PR reviews/mo); Pro $10/mo billed yearly (unlimited repos and context, 400 PR reviews/day, 14-day free trial); Teams $20/seat/mo billed yearly (shared context, 700 PR reviews/day); Enterprise custom; open-source engine is Apache-2.0",
+    "fromUsdMonthly": 10,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://graphify.com/pricing",
+    "lastChecked": "2026-12-23",
+    "currency": "USD",
+    "lastChangedAt": "2026-12-23",
+    "fromBilling": "annual"
+   },
+   "openSource": {
+    "repo": "https://github.com/Graphify-Labs/graphify",
+    "stars": 164090,
+    "license": "Apache-2.0",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-20",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-23",
+   "contentUpdatedAt": "2026-12-23",
+   "notes": {
+    "summary": "Over 164,000 GitHub stars; vendor reports 14.2M PyPI downloads and 15.2M repositories indexed (vendor claims). Works with Claude, Cursor, ChatGPT, Devin, VS Code and 15+ tools. Every answer links to a traceable path through code, docs and wikis rather than flat vector search. Surfaced in X coding-agent discussions this week."
+   }
+  },
+  {
+   "slug": "openultron",
+   "name": "OpenUltron",
+   "url": "https://github.com/codeWithNitish01/OpenUltron",
+   "category": "AI agent",
+   "description": "Free, open-source voice AI assistant for Windows and Android: ask questions out loud or turn on Pilot mode so it controls your PC mouse or phone touchscreen for you.",
+   "whoFor": "Windows and Android users who want a $0 voice assistant that can both answer questions and operate apps on their PC or phone",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (Apache-2.0); bring your own model keys or run locally",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/codeWithNitish01/OpenUltron",
+    "lastChecked": "2026-12-23",
+    "currency": null,
+    "lastChangedAt": "2026-12-23"
+   },
+   "openSource": {
+    "repo": "https://github.com/codeWithNitish01/OpenUltron",
+    "stars": 3153,
+    "license": "Apache-2.0",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-23",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "runsLocally": true,
+   "firstPublished": "2026-12-23",
+   "contentUpdatedAt": "2026-12-23",
+   "notes": {
+    "summary": "Over 3,100 GitHub stars and actively updated through December 2026. Covers both Windows PCs and Android (Android APK v1.0.4-test available on GitHub Releases). Pilot mode lets the voice assistant click, type and navigate native desktop or mobile interfaces."
+   }
+  },
+  {
+   "slug": "sleepytoken",
+   "name": "sleepytoken",
+   "url": "https://github.com/erkamyaman/sleepytoken",
+   "category": "AI coding agent",
+   "description": "Free, open-source overnight builder that mines your notes, TODOs and past agent sessions and uses your leftover Claude, Codex or Gemini token quota to prototype ideas while you sleep.",
+   "whoFor": "Developers on fixed AI coding subscriptions who leave unused quota on the table before reset and want overnight prototypes",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (MIT); spends the remaining quota of your existing Claude, Codex or Gemini plans",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/erkamyaman/sleepytoken",
+    "lastChecked": "2026-12-23",
+    "currency": null,
+    "lastChangedAt": "2026-12-23"
+   },
+   "openSource": {
+    "repo": "https://github.com/erkamyaman/sleepytoken",
+    "stars": 2544,
+    "license": "MIT",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-21",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-23",
+   "contentUpdatedAt": "2026-12-23",
+   "notes": {
+    "summary": "Over 2,500 GitHub stars. Reads your Claude, Codex and Gemini sessions alongside notes, TODO comments and issues, ranks recurring ideas and dispatches your coding agents overnight before your quota resets. Includes 'sleepytoken replay' to review what was built step by step."
+   }
+  },
+  {
+   "slug": "shift",
+   "name": "Shift",
+   "url": "https://github.com/chen9965/shift",
+   "category": "AI coding agent",
+   "description": "Open-source coding agent harness for Claude Code, Codex and local workspaces that runs competing patches in parallel and verifies them with independent contract tests.",
+   "whoFor": "Engineers who want higher-confidence bug fixes from coding agents by pitting parallel patches against independent tests",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (MIT); works with your existing Claude Code, Codex or local model setup",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/chen9965/shift",
+    "lastChecked": "2026-12-23",
+    "currency": null,
+    "lastChangedAt": "2026-12-23"
+   },
+   "openSource": {
+    "repo": "https://github.com/chen9965/shift",
+    "stars": 1408,
+    "license": "MIT",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-22",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-23",
+   "contentUpdatedAt": "2026-12-23",
+   "notes": {
+    "summary": "Over 1,400 GitHub stars (v0.4.0 release with CLI, MCP server and Windows x64 build). Its Fast Arena runs three parallel jobs on the same bug so competing patches are separated by tests written from the specification alone, catching edge-case bugs that pass naive unit tests."
+   }
+  },
+  {
+   "slug": "owlr",
+   "name": "owlr",
+   "url": "https://open-vsx.org/extension/JJordan0C/owlr",
+   "category": "AI coding assistant",
+   "description": "Free, open-source editor extension for VS Code, Cursor and Antigravity IDE that lets you watch Claude Code, Codex and Gemini read files, type edits live and map what they build.",
+   "whoFor": "Developers running autonomous coding agents who want live visibility into every file read, edit and shell command inside their IDE",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (MIT); installs from Open VSX or source in VS Code, Cursor and Antigravity IDE",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/JJordan0C/owlr-ai",
+    "lastChecked": "2026-12-23",
+    "currency": null,
+    "lastChangedAt": "2026-12-23"
+   },
+   "openSource": {
+    "repo": "https://github.com/JJordan0C/owlr-ai",
+    "stars": 1207,
+    "license": "MIT",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-22",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "firstPublished": "2026-12-23",
+   "contentUpdatedAt": "2026-12-23",
+   "notes": {
+    "summary": "Over 1,200 GitHub stars. Opens files at the exact lines your agent reads, replays its edits live behind a named cursor, streams shell commands in a visible terminal tab and maintains a live map of the project as the agent changes it."
+   }
+  },
+  {
+   "slug": "pdfctx",
+   "name": "pdfctx",
+   "url": "https://stanislavv01.github.io/pdfctx/",
+   "category": "AI agent",
+   "description": "Free, open-source MCP document retrieval server for PDF, Word, PowerPoint, HTML and Markdown that builds a section tree with page numbers and bounding boxes — with no LLM required at indexing time.",
+   "whoFor": "Builders connecting Claude, Cursor or MCP agents to financial filings, slide decks and long documents without vector-DB indexing costs",
+   "tags": [
+    "free",
+    "open source",
+    "self-hostable"
+   ],
+   "pricing": {
+    "summary": "Free and open source (MIT); local document indexing and search require no API key",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/StanislavV01/pdfctx",
+    "lastChecked": "2026-12-23",
+    "currency": null,
+    "lastChangedAt": "2026-12-23"
+   },
+   "openSource": {
+    "repo": "https://github.com/StanislavV01/pdfctx",
+    "stars": 1111,
+    "license": "MIT",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-14",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "runsLocally": true,
+   "firstPublished": "2026-12-23",
+   "contentUpdatedAt": "2026-12-23",
+   "notes": {
+    "summary": "Over 1,100 GitHub stars. Parses PDF, Word, PowerPoint, HTML and Markdown into a structured section tree of paragraphs and tables with page and bounding-box coordinates. Authors report 97% accuracy on held-out FinanceBench questions in ~2 tool calls and 12k tokens per question, and ~50 ms local search finding the evidence page in top 10 for 84% of questions (authors' benchmarks)."
+   }
+  },
+  {
+   "slug": "lumreels",
+   "name": "LumReels",
+   "url": "https://reels.lumtek.net",
+   "category": "AI video",
+   "description": "Free, open-source text-to-video generator in 160+ styles: AI codes animated HTML/SVG/WebGL scenes for your script and renders 9:16, 16:9, 4:3 or 3:4 MP4s with local voice-over and copyright-free music.",
+   "whoFor": "Short-form video creators who want stylized vertical reels with zero copyright claims and local voice/music synthesis",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (MIT); voice-over and music synthesize locally on your machine",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/lumtekvn/lumreels",
+    "lastChecked": "2026-12-23",
+    "currency": null,
+    "lastChangedAt": "2026-12-23"
+   },
+   "openSource": {
+    "repo": "https://github.com/lumtekvn/lumreels",
+    "stars": 985,
+    "license": "MIT",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-22",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "runsLocally": true,
+   "firstPublished": "2026-12-23",
+   "contentUpdatedAt": "2026-12-23",
+   "notes": {
+    "summary": "Nearly 1,000 GitHub stars. Generates code-driven animated scenes across 160+ visual styles (such as risograph poster, PS1 low-poly and long-exposure light trails) and renders directly to MP4. Synthesizes 8 music styles and ~30 sound effects locally with no licensed audio, plus local Kokoro voice-over for English and Vietnamese."
+   }
+  },
+  {
+   "slug": "caramel-2",
+   "name": "Caramel-2",
+   "url": "https://github.com/naklecha/caramel-2",
+   "category": "AI voice",
+   "description": "Free, open-source 1.1B-parameter text-to-speech model that runs completely offline on Apple Silicon Macs, producing natural speech with laughter, hesitation and stutters.",
+   "whoFor": "Mac users and indie builders who want expressive, human-sounding voice generation offline with commercial-use rights and no ElevenLabs bill",
+   "tags": [
+    "free",
+    "open source"
+   ],
+   "pricing": {
+    "summary": "Free and open source (Apache-2.0, commercial use allowed); runs offline on Apple Silicon Macs",
+    "fromUsdMonthly": null,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://github.com/naklecha/caramel-2",
+    "lastChecked": "2026-12-23",
+    "currency": null,
+    "lastChangedAt": "2026-12-23"
+   },
+   "openSource": {
+    "repo": "https://github.com/naklecha/caramel-2",
+    "stars": 847,
+    "license": "Apache-2.0",
+    "licenseType": "open-source",
+    "archived": false,
+    "lastPush": "2026-12-16",
+    "setupDifficulty": null
+   },
+   "status": "active",
+   "runsLocally": true,
+   "firstPublished": "2026-12-23",
+   "contentUpdatedAt": "2026-12-23",
+   "notes": {
+    "summary": "Released 16 Dec 2026 and already past 840 GitHub stars. 1.1B-parameter TTS model weights are hosted on Hugging Face (naklecha/caramel-2) with two English voices (male and female) and 16 demo clips on cloudy.so/caramel. Designed to run locally on a MacBook with Apple Silicon."
+   }
+  },
+  {
+   "slug": "whiteboard",
+   "name": "Whiteboard",
+   "url": "https://whiteboard.build/",
+   "category": "AI coding assistant",
+   "description": "AI code review for 10,000-line pull requests: turns large PRs into visual, interactive RFCs with architecture diagrams, semantic diffs and auditable coding-agent session traces.",
+   "whoFor": "Engineering teams reviewing large AI-generated pull requests who need architecture maps and agent-prompt evidence instead of raw diffs",
+   "tags": [
+    "freemium",
+    "mcp"
+   ],
+   "pricing": {
+    "summary": "Free ($0 for organizations under 5 people: up to 4 seats, 100 Devbot reviews/mo, unlimited MCP reviews with your own agent); Team $20/user/mo (free until Jan 31; unlimited seats, 100 Devbot reviews/mo or bring your own Anthropic/Gemini/OpenAI-compatible key); Open source $0 forever for public open-source repos",
+    "fromUsdMonthly": 20,
+    "hasFreePlan": true,
+    "verified": true,
+    "sourceUrl": "https://whiteboard.build/pricing",
+    "lastChecked": "2026-12-23",
+    "currency": "USD",
+    "lastChangedAt": "2026-12-23",
+    "fromBilling": "monthly"
+   },
+   "openSource": null,
+   "status": "active",
+   "firstPublished": "2026-12-23",
+   "contentUpdatedAt": "2026-12-23",
+   "notes": {
+    "summary": "YC W26; launched on Show HN this week (69 points, 38 comments). Turns pull requests into clickable architecture diagrams and visual walkthroughs that zoom down to code diffs, links design decisions back to the coding agent's prompts/traces and syncs comments with GitHub via its GitHub App or MCP."
+   }
   }
  ],
  "anchors": [
@@ -10683,7 +11052,10 @@
     "opencode",
     "wavefunction",
     "freebuff",
-    "kilo-code"
+    "kilo-code",
+    "graphify",
+    "owlr",
+    "whiteboard"
    ],
    "firstPublished": "2026-10-17",
    "contentUpdatedAt": "2026-12-23",
@@ -10698,10 +11070,11 @@
     "cline",
     "aider",
     "claude-code",
-    "codex"
+    "codex",
+    "whiteboard"
    ],
    "firstPublished": "2026-10-17",
-   "contentUpdatedAt": "2026-10-18",
+   "contentUpdatedAt": "2026-12-23",
    "reviewedBy": "rosh-k"
   },
   {
@@ -10798,10 +11171,11 @@
     "piper",
     "voicestudio",
     "voicebox",
-    "firevoice"
+    "firevoice",
+    "caramel-2"
    ],
    "firstPublished": "2026-10-17",
-   "contentUpdatedAt": "2026-11-25",
+   "contentUpdatedAt": "2026-12-23",
    "reviewedBy": "rosh-k"
   },
   {
@@ -10981,7 +11355,8 @@
     "comfyui",
     "freefield",
     "opentv",
-    "explainer-video"
+    "explainer-video",
+    "lumreels"
    ],
    "firstPublished": "2026-10-17",
    "contentUpdatedAt": "2026-12-23",
@@ -11105,7 +11480,12 @@
     "sakana-code",
     "explainer-video",
     "paperdraw",
-    "kilo-code"
+    "kilo-code",
+    "gstack",
+    "graphify",
+    "sleepytoken",
+    "shift",
+    "owlr"
    ],
    "firstPublished": "2026-10-18",
    "contentUpdatedAt": "2026-12-23",
@@ -11127,10 +11507,11 @@
     "github-copilot",
     "replit",
     "cline",
-    "opencomputer"
+    "opencomputer",
+    "shift"
    ],
    "firstPublished": "2026-10-18",
-   "contentUpdatedAt": "2026-11-25",
+   "contentUpdatedAt": "2026-12-23",
    "reviewedBy": "rosh-k"
   },
   {
@@ -11280,10 +11661,11 @@
     "coqui-tts",
     "piper",
     "voicestudio",
-    "voicebox"
+    "voicebox",
+    "caramel-2"
    ],
    "firstPublished": "2026-10-18",
-   "contentUpdatedAt": "2026-10-21",
+   "contentUpdatedAt": "2026-12-23",
    "reviewedBy": "rosh-k"
   },
   {
@@ -11293,10 +11675,11 @@
     "murf",
     "resemble",
     "coqui-tts",
-    "piper"
+    "piper",
+    "caramel-2"
    ],
    "firstPublished": "2026-10-18",
-   "contentUpdatedAt": "2026-10-18",
+   "contentUpdatedAt": "2026-12-23",
    "reviewedBy": "rosh-k"
   },
   {
@@ -11478,10 +11861,11 @@
     "veed",
     "descript",
     "capcut",
-    "autoclip"
+    "autoclip",
+    "lumreels"
    ],
    "firstPublished": "2026-11-25",
-   "contentUpdatedAt": "2026-12-02"
+   "contentUpdatedAt": "2026-12-23"
   }
  ],
  "saas": [

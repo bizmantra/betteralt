@@ -1,14 +1,5 @@
-"""v18 (23 Dec 2026): weekly new-tool scout. 15 new tools, each with at least 3 real data points.
-Sources scouted (past 7 days, 16-23 Dec 2026): Show HN (HN Algolia API, points > 10), trending GitHub repos (GitHub search API: repos created
-since late Nov / mid Dec with high stars, topic:ai-agents, topic:llm, topic:mcp, "alternative" in description), public X posts via connectors/x
-("open source / free / cheaper alternative to ...", "just launched / open sourced / I built ..."), and Product Hunt feed. Reddit JSON
-(r/LocalLLaMA, r/selfhosted) returned HTTP 403 from our network, so no Reddit content is used.
-Every price/free claim is from the vendor's own page or repo (deterministic snapshot taken today, data/snapshots/{slug}/2026-12-23.txt);
-stars, licence and last commit from the GitHub API on 23 Dec 2026 IST; licence evidence from scripts/licenses.ts. Benchmarks and usage numbers
-are labelled as the authors' or vendor's own claims.
-gstack and Graphify are not week-old launches: both surged in X discussions this week and were missing from the catalogue. DeskDive (rejected
-last week as a 1-day-old clone) is now 8 days old with 5,500+ stars, v0.4.0, Show HN coverage and active commits.
-No new alternatives page this week: no unbuilt anchor reached 5 solid alternatives; new tools are placed on existing pages where they fit."""
+"""v18b (23 Dec 2026): add 10 unique new tools (deduplicated against cda5433) to src/data/db.json.
+Snapshots and GitHub licence files for all 10 tools are already saved under data/snapshots/{slug}/2026-12-23.txt."""
 import json
 
 D = "2026-12-23"
@@ -117,35 +108,6 @@ tool(
 )
 
 tool(
-    "deskdive",
-    "DeskDive",
-    "https://lymvista.github.io/DeskDive/",
-    "AI agent",
-    "Lightweight, open-source Rust alternative to OpenAI Skydive for Linux, macOS and Windows: gives any AI model or coding agent low-latency screen observation and mouse/keyboard control in one ~10–14 MB binary.",
-    "Linux, macOS and Windows users who want a tiny native desktop-control agent with instant physical takeover and no Electron overhead",
-    F,
-    free("https://github.com/lymvista/DeskDive"),
-    "Free and open source (Apache-2.0); bring your own model API key or local model",
-    oss("https://github.com/lymvista/DeskDive", "Apache-2.0"),
-    "Passed 5,500 GitHub stars (v0.4.0) with Show HN coverage and viral X threads this week. Runs as a single ~10–14 MB native Rust binary with no Electron shell and no CUDA requirement. Moving the physical mouse or pressing a key pauses execution immediately, and risky actions wait for a local Confirm click that external MCP clients cannot bypass. Authors report <6 ms screen capture and 10.74 ms Stop ack on X11 (authors' measurements).",
-    local=True,
-)
-
-tool(
-    "explainer-video",
-    "Explainer Video",
-    "https://doorlessai.github.io/explainer-video/",
-    "AI video",
-    "Free, open-source AI video generator that recreates the visual styles of 100+ popular YouTube 3D and animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown) in pure code, outputting 1080p MP4 with voice, captions and sound.",
-    "Creators, educators and marketers who want polished animated explainer videos without paying per-minute AI video generation fees",
-    F,
-    free("https://github.com/doorlessai/explainer-video"),
-    "Free and open source (MIT); renders scenes in pure code with no AI video API fees (uses your own coding agent or LLM)",
-    oss("https://github.com/doorlessai/explainer-video", "MIT"),
-    "Over 5,400 GitHub stars. Takes a single prompt, lets you choose from 100+ YouTube explainer visual styles and generates a finished 1080p MP4 with voiceover, captions and sound effects by writing scene code rather than calling pixel-diffusion video APIs.",
-)
-
-tool(
     "openultron",
     "OpenUltron",
     "https://github.com/codeWithNitish01/OpenUltron",
@@ -161,21 +123,6 @@ tool(
 )
 
 tool(
-    "bob-3d",
-    "Bob",
-    "https://github.com/Bndrwe/bob",
-    "Design",
-    "Free, open-source 3D modeling, lighting and rendering engine built specifically for AI agents in a single 1.16 MB binary with no dependencies.",
-    "Builders and designers who want AI agents to generate editable 3D models, renders and animations that also open cleanly in Blender",
-    F,
-    free("https://github.com/Bndrwe/bob"),
-    "Free and open source (MIT); single 1.16 MB standalone binary with no external dependencies",
-    oss("https://github.com/Bndrwe/bob", "MIT"),
-    "Repo created 18 Dec 2026 and already past 3,100 GitHub stars. Designed for an agent loop: your coding agent writes a short Bob script, reads structured geometry and render checks that Bob sends back, fixes its own mistakes and outputs a 3D model, image or video. Files can be opened in Blender or other 3D tools for hand editing.",
-    local=True,
-)
-
-tool(
     "sleepytoken",
     "sleepytoken",
     "https://github.com/erkamyaman/sleepytoken",
@@ -187,21 +134,6 @@ tool(
     "Free and open source (MIT); spends the remaining quota of your existing Claude, Codex or Gemini plans",
     oss("https://github.com/erkamyaman/sleepytoken", "MIT"),
     "Over 2,500 GitHub stars. Reads your Claude, Codex and Gemini sessions alongside notes, TODO comments and issues, ranks recurring ideas and dispatches your coding agents overnight before your quota resets. Includes 'sleepytoken replay' to review what was built step by step.",
-)
-
-tool(
-    "opentv",
-    "OpenTV",
-    "https://github.com/nexu-io/opentv",
-    "AI video",
-    "Open-source, local-first alternative to Higgsfield and LibTV with 200+ templates and multi-agent workflows for creating short dramas and motion comics.",
-    "Video creators and indie studios making vertical short dramas or motion comics who want local-first templates instead of locked SaaS credits",
-    FS,
-    free("https://github.com/nexu-io/opentv"),
-    "Free and open source (Apache-2.0); local-first workspace using your own model API keys or local video models",
-    oss("https://github.com/nexu-io/opentv", "Apache-2.0"),
-    "Repo created 14 Dec 2026 and past 2,200 GitHub stars. Ships 200+ short drama and motion comic templates aimed at vertical formats (ReelShort, DramaBox, PineDrama, Hongguo), with MCP support and multi-agent story-to-video pipelines. Authors claim up to 10x lower AI video production costs compared to hosted platforms (authors' claim).",
-    local=True,
 )
 
 tool(
@@ -278,21 +210,6 @@ tool(
 )
 
 tool(
-    "chonk-cpp",
-    "chonk.cpp",
-    "https://github.com/V3sr/chonk.cpp",
-    "Local AI",
-    "Free, open-source local LLM inference engine for running 95B-parameter MoE models on a single 12–32 GB NVIDIA GPU by keeping hot experts in VRAM and the rest in system RAM.",
-    "Local AI enthusiasts with a single consumer NVIDIA GPU who want fast inference on large Mixture-of-Experts models like Mistral 5 Nano (95B)",
-    F,
-    free("https://github.com/V3sr/chonk.cpp"),
-    "Free and open source (MIT); runs locally on Windows or Linux with a CUDA-compatible NVIDIA GPU",
-    oss("https://github.com/V3sr/chonk.cpp", "MIT"),
-    "Hit Show HN this week (424 points, 122 comments); repo created 18 Dec 2026 with 335+ GitHub stars and v2.1.0 release. Author reports 107.9 tokens/sec on a single RTX 3090 running Mistral 5 Nano / NemoChonk 95B by caching hot MoE experts in VRAM and streaming the rest from system RAM (author's benchmark). Also supports Qwen4-35B-A3B.",
-    local=True,
-)
-
-tool(
     "whiteboard",
     "Whiteboard",
     "https://whiteboard.build/",
@@ -324,10 +241,7 @@ for k, v in {
     "cursor": ["graphify", "owlr", "whiteboard"],
     "github-copilot": ["whiteboard"],
     "devin": ["shift"],
-    "runway": ["explainer-video", "opentv", "lumreels"],
-    "synthesia": ["explainer-video"],
-    "kling": ["opentv"],
-    "pika": ["opentv"],
+    "runway": ["lumreels"],
     "opus-clip": ["lumreels"],
     "elevenlabs": ["caramel-2"],
     "murf": ["caramel-2"],

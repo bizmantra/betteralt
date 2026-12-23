@@ -1,7 +1,7 @@
-# Gate report 2026-12-23T04:39:45.436Z
+# Gate report 2026-12-23T04:42:05.077Z
 
-- tools: 305, verified after gate: 279
-- links: 320 links checked, 0 dead
+- tools: 315, verified after gate: 289
+- links: 330 links checked, 0 dead
 - hard violations: 0
 - soft findings: 14
 
