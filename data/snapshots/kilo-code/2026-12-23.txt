@@ -1,0 +1,331 @@
+#SNAPSHOT {"url":"https://kilo.ai/pricing","finalUrl":"https://kilo.ai/pricing","fetchedAt":"2026-12-23T04:33:15.050Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"3438cf7957b31410b1bac6838d41081ffc765d22e8a7e355cc1376397492c800"}
+Kilo Code Pricing: Free, Teams, Enterprise & Usage Costs 
+ Kilo Desktop is now generally available — run Kilo agents on your code and data, right from your desktop.
+ Install Kilo Desktop
+ Skip to main content
+ Kilo
+ Product 
+ Models 
+ Enterprise 
+ Resources 
+ Pricing
+ Sign in
+ Contact sales
+ Get Started
+ Kilo Code pricing
+ Pricing
+ Start free as an individual, then add team collaboration or enterprise governance when you need it.
+ Free & Open Source
+ For every developer building with AI
+ Free
+ Usage is billed separately
+ Open source VS Code, JetBrains & CLI extensions
+ Agentic coding assistant
+ Code generation
+ Commercial use of 40K+ Anaconda Core packages
+ Works with any AI model
+ Selected
+ Teams
+ Everything in Free, plus team management
+ $15
+ /user/month
+ 14-day Enterprise trial
+ Usage analytics & reporting
+ AI adoption score
+ Shared custom agents
+ Centralized billing
+ Shared BYOK
+ Team management
+ Data privacy controls
+ Priority support
+ Selected
+ Enterprise
+ Everything in Teams, plus security & compliance
+ Custom
+ SSO, audit logs & SLA
+ Limit models and/or providers
+ Shared Private Gateway BYOK
+ Audit logs
+ SSO, OIDC, & SCIM support
+ SLA commitments
+ Dedicated support channels
+ Selected
+ Get Started — It&#x27;s Free
+ Your 14-day trial is an Enterprise trial, so your team can evaluate Enterprise features before choosing a plan. When the trial ends you choose your plan: Teams for self-serve collaboration, or Enterprise for governance, security review, and SLA commitments.
+ Understand the three parts of pricing
+ Kilo separates platform access, AI inference, and cloud compute so you only pay for what you use and need.
+ Platform plan
+ Free for individuals. Teams and Enterprise add collaboration, security, governance, and support.
+ AI inference
+ Choose free models, local models, BYOK, Kilo Gateway, or Kilo Pass.
+ Cloud compute
+ Usage-based compute for cloud features, charged separately from inference.
+ Choose how you pay for AI inference
+ Use free or local models, pay as you go through Kilo Gateway, bring your own provider keys, or subscribe to Kilo Pass for bonus credits.
+ Auto Model routes the work for you
+ Choose a tier for capability and cost control, then let Kilo pick the model strategy for the task. Learn about Auto Model
+.
+ Auto Free, BYOK, or local
+ Use Kilo Code without a paid Kilo inference plan.
+ $0
+ /mo
+ No hosted credit required
+ Auto Free routes to free models through Kilo Gateway where available
+ Bring your own Anthropic, OpenAI, Google, Azure, AWS Bedrock, or other provider keys
+ Run local models with Ollama or LM Studio
+ Best when you already have inference or want maximum control
+ Selected
+ Kilo Gateway
+ Pay-as-you-go hosted AI inference with no subscription.
+ $0
+ /mo
+ + usage
+ Exact provider rates
+ 500+ models across 60+ providers
+ Auto Model routes through Frontier, Efficient, or Free so you can choose capability and cost level
+ Pay exact provider rates with no markup
+ Top up credits only when you need them
+ Selected
+ Kilo Pass
+ Subscribe to a monthly credit amount and get rewarded with bonus credits.
+ $ 19
+ /mo
+ Up to 50% bonus credits
+ Monthly AI credit subscription for regular usage
+ Earn up to 50% bonus credits on top of your subscribed credits
+ Auto Model helps credits stretch further by matching model strategy to your selected tier and task complexity
+ Selected
+ Add Credits
+ Kilo Pass Calculator
+ See how your subscription adds to your balance with free bonus credits
+ Billing cycle Monthly
+ Pay monthly, cancel anytime
+ Annual
+ 50% bonus
+ $ 588 /year
+ Select your tier Starter
+ $ 19 /mo
+ Up to $ 26.60 /mo in credits
+ Pro
+ $ 49 /mo
+ Up to $ 68.60 /mo in credits
+ Expert
+ $ 199 /mo
+ Up to $ 278.60 /mo in credits
+ Your subscription streak 12 months
+ Your Savings Journey
+ +$ 188.65 total bonus
+ Paid credits
+ Bonus credits
+ Month 1: 10%
+ · Month 2: 50% welcome bonus
+ Month 8 : 40% max bonus unlocked
+ You pay
+ $ 588
+ Bonus earned
+ +$ 188.65
+ Total value
+ $ 776.65
+ That&#x27;s 32 % extra value
+ over 12 months !
+ Get Kilo Pass 
+ Learn more about Kilo Pass
+ Compare all pricing components
+ Review platform plans, inference, credit purchases, BYOK, and cloud compute in one place.
+ Pricing summary
+ Feature
+ Individual
+ Teams
+ Enterprise
+ Platform plan
+ $0
+ $15/user/month
+ Custom
+ AI inference
+ Provider rates
+ Provider rates
+ Provider rates
+ Kilo Pass (optional)
+ From $19/mo
+ From $19/mo
+ From $19/mo
+ Bring Your Own Keys (BYOK)
+ Individual
+ Shared
+ Shared Private Gateway
+ Cloud compute
+ Pay-as-you-go
+ Pay-as-you-go
+ Pay-as-you-go
+ Cloud compute pricing
+ Code Review
+ $ 0.33 / hour
+ Billed per second
+ Cloud Agent — Docker
+ $ 0.60 / hour
+ Billed per second
+ Cloud Agent — Small
+ $ 0.60 / hour
+ Billed per second
+ Cloud Agent — Standard
+ $ 1.20 / hour
+ Billed per second
+ Billed per second. No rounding up or minimum usage charge. Model inference is charged separately. View full cloud pricing
+.
+ Trusted by developers at the world&#x27;s most innovative companies
+ Compare Teams and Enterprise controls
+ Compare billing, collaboration, governance, security, integrations and onboarding.
+ Organization features
+ Feature
+ Individual
+ Teams
+ Enterprise
+ Shared balance with Kilo gateway
+ Usage analytics & reporting
+ AI adoption score
+ Shared agents
+ Centralized billing
+ Team management
+ Model & Provider Access Controls
+ Data Privacy Controls
+ Model & Provider Access Controls
+ Sub-organizations & Budgets
+ Agent Sandboxing
+ Bitbucket & Jira Integrations
+ Audit logs
+ SSO, OIDC & SCIM support
+ SLA commitments
+ Bring Your Own Compute (BYOC)
+ EU Inference & Compute
+ Available
+ White-glove Onboarding
+ Support
+ Community
+ Priority
+ Dedicated channel
+ View the full feature comparison
+ Pricing FAQ
+ Common questions about how Kilo pricing works
+ Is Kilo Code really free? 
+ What is AI inference and why is it priced separately? 
+ How is cloud compute billed? 
+ Is the $5 cloud minimum an extra charge? 
+ Do BYOK users and organizations pay for cloud compute? 
+ What&#x27;s the difference between Kilo Gateway and Kilo Pass? 
+ Do pay-as-you-go credits expire? 
+ How does Auto Model affect AI inference cost? 
+ What do Teams and Enterprise plans add? 
+ Do I need a subscription to start coding with Kilo? 
+ Kilo
+ Community
+Discord
+GitHub
+r/kilocode
+X
+LinkedIn
+Bluesky
+Instagram
+p/kilocode
+ Coding Agents
+ Kilo Code
+ IDE
+ Desktop
+ VS Code
+ JetBrains
+ CLI
+ Cloud
+ Mobile
+ Code Reviewer
+ Security Agent
+ Slack
+ All Features
+ Models
+ Leaderboard
+ Token Race
+ State of AI Coding 2026
+ Inference
+ KiloBench
+ Providers
+ Browse by Lab
+ Local Models
+ Open-Weight Models
+ Free Coding Models
+ New Open Weights
+ Model Freedom
+ Compare Models
+ Enterprise
+ Kilo for Enterprise
+ Kilo for Teams
+ EU Sovereignty
+ European AI Rollout
+ Security Overview
+ Customer Stories
+ Contact Sales
+ AWS Marketplace
+ Inference & Routing
+ Gateway
+ Kilo Pass
+ Auto Model
+ Inference Options
+ Marketplace
+ Resources
+ Docs
+ Blog (opens in new tab)
+ Support
+ Articles
+ Kilo College (opens in new tab)
+ YouTube (opens in new tab)
+ Changelog (opens in new tab)
+ Status (opens in new tab)
+ Report Abuse
+ Company
+ Careers (opens in new tab)
+ About
+ Press
+ Open Source
+ Events
+ Kilo League
+ Hackathons
+ Affiliate Program
+ Agency Partners
+ Responsible Disclosure
+ Compare Kilo Code
+ All Alternatives
+ vs Roo Code
+ vs Grok Build
+ vs Devin Desktop (Windsurf)
+ vs GitHub Copilot
+ vs Claude Code
+ vs Cline
+ vs Tabnine
+ vs Replit
+ vs Lovable
+ vs CodeRabbit
+ vs Augment Code
+ Roo Code Migration
+ Migrate from Grok Build (formerly Cursor)
+ Legal
+ Pricing
+ Terms
+ Privacy
+ Trust Center (opens in new tab)
+ Cookie settings
+ 🐍
+ Kilo has been acquired by Anaconda
+ Read the announcement (opens in new tab)
+ © 2026 Kilo Code, Inc. All rights reserved.
+ Made with love in Amsterdam, Berlin, Georgia, Maryland, Serbia, South Africa, California, Texas, and New York .
+ Made with ❤️ in Amsterdam
+ Berlin
+ Georgia
+ Maryland
+ Serbia
+ South Africa
+ California
+ Texas
+ New York
+ Amsterdam
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kilo.ai/#organization","name":"Kilo Code","description":"Kilo Code is an open-source AI coding agent for VS Code, JetBrains, CLI, cloud agents, code reviews, and team workflows.","logo":{"@type":"ImageObject","url":"https://kilo.ai/kilo-v4.svg"},"url":"https://kilo.ai","contactPoint":[{"@type":"ContactPoint","contactType":"sales","email":"sales@kilo.ai","url":"https://kilo.ai/contact-sales","availableLanguage":["en"]}],"sameAs":["https://kilo.codes/XkKxgG8","https://kilo.codes/31Yfadd","https://kilo.codes/Zdrmkk7","https://kilo.codes/spNJF0y","https://github.com/Kilo-Org","https://www.reddit.com/r/kilocode/","https://www.producthunt.com/products/kilocode","https://kilo.codes/discord"]},{"@type":"WebSite","url":"https://kilo.ai","name":"Kilo Code","description":"Kilo Code helps developers and teams use AI coding agents with model freedom, open-source auditability, and transparent usage pricing.","potentialAction":[{"@type":"ViewAction","target":"https://kilo.ai","name":"Visit Kilo Code"},{"@type":"ReadAction","target":"https://kilo.ai/articles","name":"Read Kilo Code articles"}]}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Kilo Code really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Kilo Code's VS Code extension, JetBrains plugin, and CLI are open source and free to use. AI inference and cloud compute are separate usage costs, and Teams or Enterprise add optional organization features."}},{"@type":"Question","name":"What is AI inference and why is it priced separately?","acceptedAnswer":{"@type":"Answer","text":"AI inference is the cost of running AI models to generate code and other responses. Provider rates are passed through without markup; cloud compute is a separate cost."}},{"@type":"Question","name":"How is cloud compute billed?","acceptedAnswer":{"@type":"Answer","text":"Billed only for awake container time, measured in whole seconds with no rounding up or minimum usage charge. Cloud compute draws from the same Kilo credit balance as inference, where $1 of usage equals $1 credit, but it is charged separately and in addition to model usage."}},{"@type":"Question","name":"Is the $5 cloud minimum an extra charge?","acceptedAnswer":{"@type":"Answer","text":"No. You need at least $5 in your credit balance to start a container, but it is not a launch fee or minimum usage charge. You pay only for actual awake compute time and inference as the session runs."}},{"@type":"Question","name":"Do BYOK users and organizations pay for cloud compute?","acceptedAnswer":{"@type":"Answer","text":"Yes. BYOK covers model inference, not the compute that runs the cloud container. If a session belongs to an organization, usage draws from the organization's balance; otherwise it draws from the individual user's balance."}},{"@type":"Question","name":"What's the difference between Kilo Gateway and Kilo Pass?","acceptedAnswer":{"@type":"Answer","text":"Kilo Gateway is pay-as-you-go: add credits, use them across 500+ models, top up anytime, no subscription. Kilo Pass is a monthly subscription that converts 1:1 into credits, plus gives you free bonus credits on top (up to 50%). It's the better deal if you use AI regularly."}},{"@type":"Question","name":"Do pay-as-you-go credits expire?","acceptedAnswer":{"@type":"Answer","text":"Paid credits, including automatic top-ups, expire one calendar year after purchase. Free bonus and promotional credits keep their own deadlines."}},{"@type":"Question","name":"How does Auto Model affect AI inference cost?","acceptedAnswer":{"@type":"Answer","text":"Auto Model lets you choose Frontier, Efficient, or Free routing. It can reserve stronger model strategies for harder work while using more economical routing for routine tasks, so Gateway and Kilo Pass credits go further without constant manual model switching."}},{"@type":"Question","name":"What do Teams and Enterprise plans add?","acceptedAnswer":{"@type":"Answer","text":"Teams and Enterprise plans add organization features on top of the free Kilo Code tool: centralized billing, user management, usage analytics, shared configuration, SSO/SCIM, audit logs, SLA commitments, and priority support depending on plan. AI model usage is still billed separately so teams can use Gateway, Pass, BYOK, or local models."}},{"@type":"Question","name":"Do I need a subscription to start coding with Kilo?","acceptedAnswer":{"@type":"Answer","text":"No. You can download Kilo Code and start coding with AI immediately using free models, local models (Ollama, LM Studio), or your own API keys. A subscription is only needed if you want team features or the bonus credits from Kilo Pass."}}]}

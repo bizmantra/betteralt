@@ -1,0 +1,889 @@
+#SNAPSHOT {"url":"https://github.com/gogoymh/ontology-anything","finalUrl":"https://github.com/gogoymh/ontology-anything","fetchedAt":"2026-12-23T04:33:14.686Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"2a363492a084c7119854b530a5074b39a813764ea92db8e3d69da20c330cdd62"}
+GitHub - gogoymh/ontology-anything: Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine. · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ gogoymh
+ ontology-anything
+ Repository navigation
+ Code
+ Issues
+ 1
+  ( 1 )
+ Pull requests
+ 4
+  ( 4 )
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ ontology-anything
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 203
+  ( 203
+)
+ Star 1.8k
+  ( 1.8k
+)
+ You must be signed in to star a repository
+ About
+ Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.
+ goyodrive.com/
+ Topics
+ ai-agents
+ entity-extraction
+ grpc
+ information-extraction
+ json-ld
+ knowledge-graph
+ llm
+ mcp
+ multimodal
+ ontology
+ rag
+ rust
+ yuniverse
+ Resources
+ Readme
+ Apache-2.0 license
+ Code of conduct
+ Code of conduct
+ Contributing
+ Contributing
+ Security policy
+ Security policy
+ Cite this repository
+ Activity
+ Stars
+ 1.8k stars
+ Watchers
+ 6 watching
+ Forks
+ 203 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 629 Commits
+ 629 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .cargo
+ .cargo
+ .claude-plugin
+ .claude-plugin
+ .claude/
+ skills/
+ polish
+ .claude/
+ skills/
+ polish
+ .githooks
+ .githooks
+ .github
+ .github
+ .preconquer
+ .preconquer
+ bench
+ bench
+ crates
+ crates
+ datasets
+ datasets
+ docs
+ docs
+ examples
+ examples
+ proto
+ proto
+ scripts
+ scripts
+ skills/
+ ontology-anything
+ skills/
+ ontology-anything
+ src
+ src
+ tests
+ tests
+ .dockerignore
+ .dockerignore
+ .git-blame-ignore-revs
+ .git-blame-ignore-revs
+ .gitignore
+ .gitignore
+ AGENTS.md
+ AGENTS.md
+ CHANGELOG.md
+ CHANGELOG.md
+ CITATION.cff
+ CITATION.cff
+ CLAUDE.md
+ CLAUDE.md
+ CODE_OF_CONDUCT.md
+ CODE_OF_CONDUCT.md
+ CONTRIBUTING.md
+ CONTRIBUTING.md
+ Cargo.lock
+ Cargo.lock
+ Cargo.toml
+ Cargo.toml
+ Dockerfile
+ Dockerfile
+ LICENSE
+ LICENSE
+ MEMORY.md
+ MEMORY.md
+ README.md
+ README.md
+ SECURITY.md
+ SECURITY.md
+ build.rs
+ build.rs
+ config.example.toml
+ config.example.toml
+ View all files
+ Repository files navigation
+ README
+ Code of conduct
+ Contributing
+ Apache-2.0 license
+ Security
+ More items
+ Ontology Anything
+ Turn any data into a verified ontology
+ Text, documents, images, audio, and video become schema-grounded entities and relations,
+with provenance for every fact, from one stateless Rust microservice.
+Reads what it can with zero model calls, sends the rest to an LLM, and keeps only the facts it finds in the source.
+ Swap the input, the algorithm or the output format. The other two stay as they are. 
+ 1 · Input
+ 2 · Algorithm
+ 3 · Output format
+ PDF, Office, tables, code, chats,
+images, audio, video
+ 17 built in, or your own script
+in any language
+ JSON, JSON-LD, Turtle, Neo4j,
+GraphML, Mermaid, MCP records
+ pass another file, folder or URL
+ --strategy 
+ -f 
+ Scored on 200 human-annotated public documents in seven languages, with the cache off 
+ Entities, English
+ Entities, Korean
+ Relations, English
+ Facts the source does not back
+ 0.889 F1
+ 0.880 F1
+ 0.620 F1
+ 0 of 2,757
+ baseline 0.711
+ baseline 0.696
+ baseline 0.256
+ baseline 10.09%
+ English is Re-DocRED, Korean is KLUE-NER. Baseline: plain chunk-and-merge prompting with the same Gemini 3 Flash.
+Every score, the held-out check and the command that reruns them: Benchmarks
+ Trilogy
+  · 
+ Start
+  · 
+ Agents
+  · 
+ Swap
+  · 
+ Inputs
+  · 
+ Schemas
+  · 
+ Outputs
+  · 
+ Pipeline
+  · 
+ Benchmarks
+  · 
+ Docs
+ ontology-anything extract examples/mixed/ --offline #
+ a calendar, a chat export, contacts and code
+ launch.ics (Alex Chen:Person) ──ORGANIZES──▶ (Ontology Engine launch review:Event) ──HELD_AT──▶ (Seoul HQ:Place)
+ └─ provenance: launch.ics, line 10
+standup.txt (Priya Natarajan:Person) ──POSTED──▶ (Priya Natarajan 2026-12-14T09:01:40:Message) ──POSTED_IN──▶ (standup:Conversation)
+ └─ provenance: standup.txt, line 2, 2026-12-14T09:01:40
+team.vcf (Mateo Alvarez:Person) ──WORKS_AT──▶ (Acme Labs:Organization)
+ └─ provenance: team.vcf, line 11
+verifier.py (verifier.verify:Function) ──CALLS──▶ (engine.quotes.locate:Function)
+ └─ provenance: verifier.py, line 5 · 0 model calls
+ An ontology gives a domain one shared model: what kinds of things exist, how they relate, and which rules they follow. Data that fits that model joins into one knowledge graph that people and programs can query and check, and agents read the same graph as agent memory and as grounded context for RAG . The facts for it are spread across documents, diagrams, recordings and videos, though, and getting them out usually means gluing media preprocessors, ad-hoc prompts, dedup scripts and schema checks together. Ontology Anything does the whole thing: it reads a file, a folder or a URL, extracts the entities and relations your schema asks for, and keeps the source of each fact, from one command or one endpoint.
+ The Ontology Trilogy
+ Ontology Anything is chapter I of the Ontology Trilogy: three open projects that take a group's raw data to knowledge an AI assistant can query and cite. Each works on its own, and each reads what the others write, so together they run as one loop.
+ Project
+ What it does
+ Passes on
+ I
+ Ontology Anything (this repository)
+ Turns any file into an ontology, with the source of every fact
+ property_graph to II, auto_ontology_mcp records to III
+ II
+ Meta Ontology Lean
+ Checks the mappings between groups' ontologies, with Lean as a judge
+ checked mappings to III
+ III
+ Auto Ontology MCP
+ Keeps ontologies and facts in a store an AI assistant queries with checked SQL and search
+ schemas and known keys back to I
+ Highlights
+ Three parts you can swap 
+ The input, the algorithm and the output format change one at a time, each from one command or request. The model and the evidence check swap too. Swap anything
+ Measured, and you can rerun it 
+ Relation F1 on Re-DocRED is 0.620 , where plain chunk-and-merge prompting gets 0.256 . Not one of 2,757 output facts is unsupported, nor one of 2,653 on 200 held-out documents no version was tuned on. The model answers are in the repository, so you can replay these scores with no API key. Benchmarks
+ One endpoint for documents and media 
+ PDF, Office, HWP, e-mail, spreadsheets, databases, code, chat exports, images, audio and video go to the same command, HTTP route or gRPC call. Magic bytes pick the reader for each file.
+ Zero model calls where none are needed 
+ Rust reads tables, nested JSON, YAML and XML, Parquet, SQL dumps, graphs, code, chats, logs, calendars and media tags itself. Without a schema it induces one from the columns or the tree: typed properties, foreign keys, parent and child records.
+ Proof before output 
+ A model's fact stays only if Rust finds its quote in the cited source. Anything else goes to held with a reason.
+ Grounded provenance 
+ Every entity and relation keeps its source: PDF page, slide, sheet cell, line, JSON Pointer, video frame or audio timestamp.
+ Your schema, any domain 
+ Types, keys, units, enums, cardinality and rules come from you, in this engine's YAML, LinkML, OWL, SHACL, SQL DDL, JSON Schema, GraphQL, Neo4j OGS or plain English sentences
+.
+ Runs on your machine 
+ Point --base-url at Ollama, vLLM, LM Studio or any OpenAI-compatible server and extract with no API key, with nothing leaving your machine. OpenRouter is built in for hosted models.
+ Built for bursts 
+ A BLAKE3 cache answers repeated requests without a model. Under load the server returns 429 instead of queuing forever, and large media streams to disk through async jobs.
+ Install
+ cargo install --git https://github.com/gogoymh/ontology-anything #
+ or download a binary from Releases
+ontology-anything doctor #
+ shows anything your machine is missing
+ Video also needs ffmpeg on your PATH . The Docker image bundles it and starts the server:
+ docker build -t ontology-anything .
+docker run -p 8080:8080 -p 50051:50051 -e OPENROUTER_API_KEY ontology-anything 
+ Quick start
+ No API key needed for tables, records, code, chats, logs, calendars and media tags: Rust reads them with zero model calls. From a clone:
+ ontology-anything extract examples/team.csv --offline #
+ schema induced from the columns
+ontology-anything extract examples/team.csv --schema examples/team.schema.yaml --offline #
+ or your own types
+ontology-anything extract examples/mixed/ --offline --merge -f mermaid #
+ a folder merged into one graph
+ The first command turns these four rows into a schema, nine entities and eight relations, each citing its line. Add -f mermaid and GitHub draws the result:
+ person
+ ,
+ role
+ ,
+ project
+ ,
+ language
+ ,
+ organization
+ Alex Chen
+ ,
+ CTO
+ ,
+ Ontology Engine
+ ,
+ Rust
+ ,
+ Core Platform Team
+ Priya Natarajan
+ ,
+ Staff Engineer
+ ,
+ Evidence Verifier
+ ,
+ Rust
+ ,
+ Core Platform Team
+ Mateo Alvarez
+ ,
+ ML Infra Lead
+ ,
+ OpenRouter Adapter
+ ,
+ Rust
+ ,
+ AI Routing Team
+ Naru Sol
+ ,
+ Product Designer
+ ,
+ Review Console
+ ,
+ TypeScript
+ ,
+ Developer Experience
+ graph LR
+ n_person_30b089fe0016["Alex Chen<br/><i>Person</i>"]
+ n_language_e10966061157["Rust<br/><i>Language</i>"]
+ n_organization_051d0933fa8e["Core Platform Team<br/><i>Organization</i>"]
+ n_person_d7e8c83c6ee5["Priya Natarajan<br/><i>Person</i>"]
+ n_person_ba8439ab67eb["Mateo Alvarez<br/><i>Person</i>"]
+ n_organization_d94d47cb0df3["AI Routing Team<br/><i>Organization</i>"]
+ n_person_e982107f08fc["Naru Sol<br/><i>Person</i>"]
+ n_language_837287b4bdd0["TypeScript<br/><i>Language</i>"]
+ n_organization_e93ca4d7c95b["Developer Experience<br/><i>Organization</i>"]
+ n_person_30b089fe0016 -->|"HAS_LANGUAGE"| n_language_e10966061157
+ n_person_30b089fe0016 -->|"HAS_ORGANIZATION"| n_organization_051d0933fa8e
+ n_person_d7e8c83c6ee5 -->|"HAS_LANGUAGE"| n_language_e10966061157
+ n_person_d7e8c83c6ee5 -->|"HAS_ORGANIZATION"| n_organization_051d0933fa8e
+ n_person_ba8439ab67eb -->|"HAS_LANGUAGE"| n_language_e10966061157
+ n_person_ba8439ab67eb -->|"HAS_ORGANIZATION"| n_organization_d94d47cb0df3
+ n_person_e982107f08fc -->|"HAS_LANGUAGE"| n_language_837287b4bdd0
+ n_person_e982107f08fc -->|"HAS_ORGANIZATION"| n_organization_e93ca4d7c95b
+ Loading
+ Prose, images, audio and video go through a model: one on your own machine, or any model on OpenRouter.
+ ontology-anything extract examples/mixed/standup.txt --base-url http://localhost:11434/v1 --model llama3.1 #
+ local Ollama
+ export
+ OPENROUTER_API_KEY= "
+sk-or-v1-... "
+ontology-anything extract datasets/sample/files/architecture_meeting.txt #
+ induces a schema
+ontology-anything extract datasets/sample/files/demo_walkthrough.mp4 -f auto_ontology_mcp -o demo.json 
+ JSON goes to stdout and logs to stderr ( -v for progress), so it pipes into jq . A folder gives one JSON line per file, or one graph with --merge , which links the same person or record across files by name, alias, e-mail or key. A URL is downloaded first, and - reads stdin. ontology-anything extract --help lists every flag.
+ Run it locally
+ Ollama, vLLM, LM Studio and llama.cpp need no API key. Run one on your own machine, or a server you trust, with local models, and your documents go nowhere else: requests only go to the base_url you configure, and the ollama kind follows no redirects. A remote base_url , a gateway or a cloud-hosted model behind the server sends them wherever that server does. List the server as a [[providers]] entry (or pass --base-url for a one-off run) and pick it with --provider . Two kinds exist:
+ Kind
+ Talks to
+ Pick it when
+ openai_compatible 
+ the server's /v1/chat/completions 
+ you run vLLM, LM Studio, llama.cpp or a gateway, or want the simplest Ollama setup
+ ollama 
+ Ollama's native /api/chat 
+ you want num_ctx , keep_alive and think , which the /v1 endpoint cannot set, or a local System One decision_model for relation checks
+ [[ providers
+]]
+ name
+ = "
+ollama "
+ kind
+ = "
+ollama "
+ #
+ or "openai_compatible" with base_url = "http://localhost:11434/v1"
+ base_url
+ = "
+http://localhost:11434 "
+ text_model
+ = "
+qwen3.5:4b "
+ #
+ vision_model = "qwen2.5vl:7b" # images and video keyframes; left out: no image input
+ #
+ decision_model = "d3" # System One model; left out: extraction stays LLM-only
+ #
+ num_ctx = 16384 # context window; Ollama's own default cuts long prompts
+ #
+ keep_alive = "10m"
+ #
+ think = false # faster on thinking models, but small models lose recall
+ ontology-anything extract notes.md --provider ollama 
+ Both kinds swap the built-in OpenRouter model ids for your text_model and never fall back to OpenRouter. openai_compatible can list fallback_models on the same server; the ollama kind has no fallback_models and no audio input, refuses pin_models (the benchmark models are not local), and a decision model's scores are its own, not TypeSafe Jev's calibration. Every key is in docs/api.md
+.
+ Run it as a service
+ ontology-anything serve #
+ HTTP on :8080, gRPC on :50051 (configure with ONTOLOGY_CONFIG)
+curl -X POST http://localhost:8080/v1/ontology/extract \
+ -F "
+file=@datasets/sample/files/architecture_meeting.txt;type=text/plain "
+ \
+ -F '
+options={"extraction_strategy": "grounded_v17", "output_format": "property_graph"} '
+ Tables and nested documents are read without a model here too; send "read_tables_with_model": true to have the model read them, or pick "provider": {"name": "offline"} to never call one. Async jobs for files up to 512 MB, the gRPC service and the config file: docs/api.md
+.
+ Use it from your agent
+ One command teaches your coding agent the flags, schemas, held facts and provenance, so you can ask for a graph in plain words:
+ ontology-anything skill install #
+ writes ~/.agents/skills plus any detected agent
+ontology-anything skill install --agent claude #
+ or codex, antigravity, grok, muse, cursor, gemini, opencode, copilot, windsurf, agents, all
+ontology-anything skill install --project #
+ writes .agents/skills in the current repo
+ It works with Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Cursor, Gemini CLI, OpenCode, GitHub Copilot, Windsurf and any agent that reads the open Agent Skills
+ format. Paths per agent and the Claude Code plugin: docs/agents.md
+.
+ Swap anything
+ What you can pick for each of the three parts, and how:
+ Part
+ What you can pick
+ How to swap it
+ Input 
+ A file, a folder, a URL or stdin, in any of the formats below
+ Pass another path, or another file in a request. Rust picks the reader from the content
+ Algorithm 
+ 17 built-in strategies ( grounded_v17 by default, grounded_v2 to grounded_v16 , map_reduce_v1 ), or your own script
+ --strategy , "extraction_strategy" in a request, or default_strategy in the config
+ Output format 
+ property_graph by default, json_ld , turtle , neo4j_csv , graphml , mermaid , auto_ontology_mcp 
+ -f , or "output_format" in a request
+ ontology-anything extract datasets/sample/files/architecture_meeting.txt --strategy grounded_v16 #
+ needs a model
+ #
+ Your own algorithm, then another input, then another output. This example script needs no API key
+ontology-anything extract datasets/sample/files/architecture_meeting.txt --strategy examples/plugins/cooccurrence.py
+ontology-anything extract datasets/sample/files/incident_postmortem.md --strategy examples/plugins/cooccurrence.py
+ontology-anything extract datasets/sample/files/incident_postmortem.md --strategy examples/plugins/cooccurrence.py -f turtle 
+ The strategy decides how prose, images, audio and video are read. Without a schema, the tables, records, code and chats Rust reads itself come out the same under every built-in one. The evidence check ( --verifier with exact , fuzzy , off or your own script) and the model ( --model , or --base-url for a local server) swap the same way.
+ Your own algorithm is a program in Python, JavaScript, Ruby, shell or anything that compiles. It reads JSON on stdin and prints entities and relations, and the engine keeps doing the rest: file detection, caching, evidence checks and all seven formats. Name it in the config and HTTP and gRPC requests can pick it too. A new output format is one serializer in Rust. Plugin protocol, config and Rust traits: docs/extending.md
+.
+ Inputs
+ Kind
+ Formats
+ Text and data
+ TXT, Markdown, CSV, TSV, JSON, JSONL, YAML, TOML, XML, HTML, text tables, in UTF-8, UTF-16 or a legacy encoding
+ Documents
+ PDF, DOCX, DOC, PPTX, PPT, XLSX, XLS, ODT, ODS, ODP, RTF, EPUB, HWP, HWPX
+ E-mail
+ EML, MSG (Outlook), MBOX
+ Archives
+ ZIP, TAR, TAR.GZ, and single .gz , .zst , .bz2 , .xz files
+ Databases and columnar
+ SQLite, SQL scripts and dumps, Parquet, Avro, Arrow / Feather
+ Statistics and GIS
+ dBase, Shapefile, SPSS, Stata
+ RDF
+ Turtle, TriG, N-Triples, N-Quads, JSON-LD, RDF/XML
+ Graphs
+ GraphML, GEXF, GML, Graphviz DOT, Mermaid, Neo4j admin-import CSV, NetworkX node-link JSON, Cytoscape.js JSON
+ Code
+ Python, JavaScript, TypeScript, Rust, Go, Java, C, C++, C#, Kotlin, Swift, Jupyter notebooks
+ Conversations
+ Slack, Discord, Telegram, KakaoTalk and WhatsApp exports; SRT, WebVTT and SBV subtitles
+ Records
+ Server logs, ICS, vCard, RSS / Atom, BibTeX, GeoJSON, GPX, KML, Obsidian notes
+ Media
+ PNG, JPEG, WebP, GIF, BMP, TIFF · WAV, MP3, M4A, OGG, Opus, FLAC · MP4, MOV, WebM, MKV, OGV
+ Every fact points back to where it was found: a page, slide, sheet cell, paragraph, line, JSON Pointer, frame or timestamp. A few things it handles that usually need a script of their own:
+ Messy tables. Merged cells, two-row headers, pivot tables, totals rows, several values in one cell and units in headers ( Weight (g) ).
+ Text as it comes. CP949, Shift_JIS, GBK, Big5 and the other legacy encodings are told apart by how the text reads.
+ Files inside files. An archive or an e-mail is opened, and each attachment is read as a file of its own ( deal.eml/orders.csv , line 4).
+ Charts and diagrams. Pictures on a PDF text page go to the vision model with their page and box, and an org chart's lines come back as relations.
+ Files cut short. A truncated file is read up to its last complete record, and meta.warnings says where it ends.
+ The reader for documents, oa-convert 
+, is a pure Rust crate you can use alone. What each format gives, and how damaged or truncated files are read: docs/inputs.md
+.
+ Schemas
+ Pass a schema with --schema , or leave it out and one is induced from the data. The format is read from the content:
+ This engine's YAML or JSON, or plain English sentences
+ LinkML , JSON Schema, GraphQL SDL, SQL DDL
+ OWL (Turtle, RDF/XML, OWL/XML, Functional, Manchester), SHACL shapes, OBO Foundry ontologies
+ A Neo4j OGS (Ontology Graph Specification) model
+ A schema exported from auto-ontology-mcp or Meta Ontology Lean
+ An ontology from the ohi.dev
+ catalog, by name: --schema ohi:w3c/prov-o@2013 
+ ontology-anything schema tests/fixtures/linkml/team.linkml.yaml #
+ prints the schema it read; exit 1 lists every problem
+ontology-anything schema tests/fixtures/linkml/team.linkml.yaml --ogs #
+ the same schema as a Neo4j OGS 3.0.0 model
+ontology-anything schema tests/fixtures/ogs/prov-o.ttl --ogs --warnings lost.md #
+ also lists every rule Neo4j OGS cannot hold
+ontology-anything extract examples/inventory.csv --schema examples/inventory.schema.yaml -m strict --offline 
+ entity_types
+:
+ - name
+: Product
+ key
+: [sku]
+ properties
+:
+ sku
+: {type: string, required: true, pattern: "^[A-Z]-\\d+$", unique: true}
+ price
+: {type: number, minimum: 0}
+ category
+: {type: string, enum: [tools, toys]}
+ - name
+: Supplier
+ key
+: [name]
+ properties
+:
+ name
+: {type: string, required: true}
+ relation_types
+:
+ - {name: SUPPLIED_BY, source: Product, target: Supplier, cardinality: many_to_one}
+ No YAML needed, either. Save sentences like these in a .txt file and pass it to --schema ; Rust reads them with zero model calls and lists any line it cannot read:
+ A Customer has a name, an email (key) and a tier (one of gold, silver or bronze).
+An Order has an order id (key), a total (number, in USD) and a placed date.
+An Order is placed by one Customer.
+An Order contains many Products.
+A Wholesale Customer is a kind of Customer.
+ -m strict keeps only what the schema defines, hybrid also proposes extensions, auto induces a schema, and open ignores it so you can compare.
+ Values are converted to the type you declared ( "$1,299" → 1299.0 , 3 lb → kilograms, March 3, 2024 → 2024-03-03 ). A fact that breaks a rule goes to held with the reason instead of being dropped. The strict run above ( full schema
+) holds the second row's date, and its stock of -3 the same way:
+ {
+ "kind"
+: "
+property "
+, "type"
+: "
+Product "
+, "name"
+: "
+Gadget "
+, "reason"
+: "
+schema_violation "
+,
+ "provenance"
+: { "evidence"
+: "
+A-2,Gadget,$15,-3,2024-13-01,toys "
+},
+ "detail"
+: { "property"
+: "
+released "
+, "value"
+: "
+2024-13-01 "
+, "expected"
+: "
+date "
+, "rule"
+: "
+type "
+, "why"
+: "
+invalid_date "
+}
+} 
+ Types, units, keys, rules and every format's mapping: docs/schemas.md
+.
+ Outputs
+ Every algorithm fills every format, provenance included.
+ Format
+ Built for
+ property_graph 
+ JSON for graph APIs, RAG and Meta Ontology Lean
+ (default). Since 1.4 a relation with more than two ends keeps them as roles 
+ json_ld 
+ RDF stores, with schema.org links
+ turtle 
+ RDF stores and SPARQL endpoints, with the rules as SHACL shapes
+ neo4j_csv 
+ neo4j-admin database import full , plus the schema as a Neo4j OGS model ( schema.ogs.json )
+ graphml 
+ Gephi, yEd, Cytoscape, NetworkX
+ mermaid 
+ Diagrams in Markdown
+ auto_ontology_mcp 
+ An auto-ontology-mcp
+ knowledge store
+ ontology-anything extract examples/team.csv --offline -f neo4j_csv -o import/ #
+ nodes.csv, relationships.csv, meta.json, schema.ogs.json
+ Each fact also carries its lineage: the BLAKE3 hash of the input, the algorithm that found it, the models that saw it and the check that let it through. No format holds everything, so --loss-report reads the output back and counts what it could not keep:
+ #
+ mermaid keeps 17 of 17 source locations and 0 of 17 quotes
+ontology-anything extract examples/team.csv --offline -f mermaid --loss-report 
+ Field by field, with examples: docs/output-formats.md
+.
+ How It Works
+ Each part of the input takes the cheapest path that can prove it:
+ Cache. The same bytes, options and strategy return the stored answer.
+ Parsers. Rust reads tables, records, code, chats and logs row by row, with zero model calls.
+ Sentence rules. In strict mode the schema compiles into English and Korean rules that pull plain statements ("Alex Chen leads Core Platform") without a model.
+ Models. Only what is left goes to an LLM, and a second pass looks for missed relations. A name heard in audio must be confirmed by a second hearing.
+ Evidence check. Rust looks for each quote in the source. Duplicates merge by your keys, the schema's rules run, and what fails goes to held .
+ Output. One internal graph is written in the format you asked for.
+ The stages of the default strategy: docs/how-it-works.md
+.
+ Works with the trilogy
+ Give your assistant a memory it can cite. With -f auto_ontology_mcp , every key in the response is already the argument of an Auto Ontology MCP
+ tool, so one command loads it. Claude, ChatGPT, Codex and any other MCP client can then count, search and quote it:
+ ontology-anything extract datasets/sample/files/architecture_meeting.txt -f auto_ontology_mcp -o review.json
+auto-ontology-mcp trilogy ingest review.json 
+ Pass what the store already knows back with --known-entities and --schema , and the next document reuses the same names and keys.
+ Connect two groups that name things differently. Meta Ontology Lean
+ reads the default property_graph output of each group as it is and checks the mappings between them with the Lean prover. A pinned contract and a test on each side keep the formats from drifting apart. A property mapping that adds a domain, range, subproperty, functionality or symmetry one side did not have does not stay same, and a relation that can have no pair is refuted; see docs/integrations.md
+.
+ Contracts, Obsidian vaults, conflict policy and what stays out of scope: docs/integrations.md
+.
+ Benchmarks
+ Note
+ We're still improving the extraction algorithms, and we update these scores whenever a release moves them.
+ On 200 human-annotated public documents in seven languages, with the cache off, the default grounded_v17 scores:
+ Benchmark
+ Entity F1
+ Relation F1
+ What it is
+ Re-DocRED (English)
+ 0.889
+ 0.620
+ 60 Wikipedia documents
+ KLUE-NER (Korean)
+ 0.880
+ —
+ 200 sentences
+ CrossRE (English)
+ 0.895
+ 0.586
+ 250 sentences on politics, science, music, literature and AI
+ RED-FM (German, Spanish, French, Italian, Chinese)
+ 0.736
+ 0.386
+ 50 Wikipedia paragraphs
+ A fact is unsupported when the human labels do not have it and the source does not back it either: the name never appears, or a relation's two names never come within three sentences of each other. Both extract with Gemini 3 Flash. grounded_v17 also checks its answers with TypeSafe Jev and costs $0.007389 per document, the baseline $0.005990. Rerun all 17 strategies offline from the recorded model answers, in under a minute once it is built:
+ cargo run --release --bin ontology_bench -- --compare --gold datasets/open/manifest.json --cassettes datasets/open/cassettes --check 
+ Schemas from five other fields , 30 documents with gold we wrote ourselves:
+ Field
+ Entity F1
+ Relation F1
+ Unsupported facts
+ Contracts
+ 0.904
+ 0.835
+ 0.00%
+ Orders and products
+ 0.986
+ 0.889
+ 0.00%
+ Research papers
+ 0.887
+ 0.671
+ 0.00%
+ Medical records
+ 0.894
+ 0.645
+ 1.94%
+ Meeting notes
+ 0.881
+ 0.759
+ 0.00%
+ Speed , best of 20 runs on an Apple M5 Max with the model calls simulated:
+ What
+ Result
+ Reading tables
+ CSV 2.57M rows/s, Markdown 1.40M rows/s, JSONL 544K rows/s
+ Repeated request
+ 657× faster from the cache on a video (42.70 ms → 0.065 ms), with no model call
+ One chunk edited in a 10-chunk document
+ 1 model call instead of 10
+ Merging 5,000 entities
+ 27.74 ms
+ Known limits. On 200 held-out documents that no version was tuned on, mean F1 is 0.644, against 0.713 on the 200 above. When the public documents are read with a schema other than the tuned benchmark one, relation F1 drops to 0.27–0.31 and 0.6–1.8% of facts are unsupported. Every version's scores and the method: docs/benchmarks.md
+.
+ Documentation
+ Page
+ What it covers
+ Inputs
+ Every input format, what each fact points to, folders, URLs, the oa-convert crate
+ Schemas
+ Schema formats, modes, types, units, keys and rules, plain English schemas
+ Output formats
+ The seven formats, lineage, loss report, source tags, examples
+ How it works
+ The default strategy stage by stage, and the earlier ones
+ Swap and extend
+ Strategies, verifiers and formats; bring your own algorithm; Rust traits
+ Server and API
+ HTTP, async jobs, gRPC, configuration, local and hosted models
+ Agents
+ Skill install paths for every agent, Claude Code plugin
+ Integrations
+ auto-ontology-mcp, Meta Ontology Lean, and what stays out of scope
+ Benchmarks
+ Public, held-out, five domains, schema rewrites, OntologyBench T1, runtime
+ Development
+ Tests, shipping a new version, repository layout
+ Citation
+ Ontology Anything is chapter I of the Ontology Trilogy
+; Meta Ontology Lean
+ (II) and Auto Ontology MCP
+ (III) are cited the same way.
+ If you use it in your work, please cite it as below. GitHub's Cite this repository button gives the same entry from CITATION.cff 
+.
+ @software
+{ ontologyanything2026
+,
+ author
+ = {
+Yu, Minhyeong }
+,
+ title
+ = {
+Ontology Anything: Turn any data into a verified ontology }
+,
+ year
+ = {
+2026 }
+,
+ version
+ = {
+0.1.0 }
+,
+ url
+ = {
+https://github.com/gogoymh/ontology-anything }
+,
+ license
+ = {
+Apache-2.0 }
+} 
+ License
+ Released under the Apache License 2.0
+. Commercial use is allowed. CONTRIBUTING.md
+ explains how to help, and CHANGELOG.md
+ lists what changed.
+ We built the HWP reader using the HWP document file (.hwp) format that Hancom Inc. publishes as a reference. (본 제품은 한글과컴퓨터의 한/글 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.)
+ Made by Goyo Drive
+.
+ About
+ Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.
+ goyodrive.com/
+ Topics
+ ai-agents
+ entity-extraction
+ grpc
+ information-extraction
+ json-ld
+ knowledge-graph
+ llm
+ mcp
+ multimodal
+ ontology
+ rag
+ rust
+ yuniverse
+ Resources
+ Readme
+ Apache-2.0 license
+ Code of conduct
+ Code of conduct
+ Contributing
+ Contributing
+ Security policy
+ Security policy
+ Cite this repository
+ Activity
+ Stars
+ 1.8k stars
+ Watchers
+ 6 watching
+ Forks
+ 203 
+ forks
+ Report repository
+ Releases
+ Packages
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

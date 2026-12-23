@@ -1,0 +1,518 @@
+#SNAPSHOT {"url":"https://github.com/jd-opensource/AnyDive","finalUrl":"https://github.com/jd-opensource/AnyDive","fetchedAt":"2026-12-23T04:33:13.919Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"16fc80b30cc59cde5f91ed73ae35f8fe0f1fbf7a537708e1f8c935ce8d79fa9a"}
+GitHub - jd-opensource/AnyDive: A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots. · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ jd-opensource
+ AnyDive
+ Repository navigation
+ Code
+ Issues
+ 2
+  ( 2 )
+ Pull requests
+ 3
+  ( 3 )
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ AnyDive
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 64
+  ( 64
+)
+ Star 748
+  ( 748
+)
+ You must be signed in to star a repository
+ About
+ A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.
+ Resources
+ Readme
+ Apache-2.0 license
+ Activity
+ Custom properties
+ Stars
+ 748 stars
+ Watchers
+ 13 watching
+ Forks
+ 64 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 86 Commits
+ 86 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .github
+ .github
+ anydive
+ anydive
+ artifacts/
+ anydive-macos-arm64
+ artifacts/
+ anydive-macos-arm64
+ benchmarks
+ benchmarks
+ docs/
+ media
+ docs/
+ media
+ mobile_anydive
+ mobile_anydive
+ .gitattributes
+ .gitattributes
+ .gitignore
+ .gitignore
+ LICENSE
+ LICENSE
+ Makefile
+ Makefile
+ README.md
+ README.md
+ README_de.md
+ README_de.md
+ README_es.md
+ README_es.md
+ README_fr.md
+ README_fr.md
+ README_ja.md
+ README_ja.md
+ README_ko.md
+ README_ko.md
+ README_ru.md
+ README_ru.md
+ README_zh.md
+ README_zh.md
+ requirements-test.txt
+ requirements-test.txt
+ View all files
+ Repository files navigation
+ README
+ Apache-2.0 license
+ More items
+ English  ·
+ 简体中文
+ ·
+ 日本語
+ ·
+ 한국어
+ ·
+ Deutsch
+ ·
+ Español
+ ·
+ Français
+ ·
+ Русский
+ A project by Joy Future Academy 
+ Any OS. Any device. CUA and RUA. One unified framework. 
+ Control computers and robots by voice in real time. Interrupt, correct or continue at any point.
+ AnyDive-Windows.mp4
+ AnyDive project demo
+ · Robot at the keyboard
+ · macOS Preview 5 release
+ · Verify the Mac installer
+ Feature comparison
+ Feature
+ OpenSky
+ Freefall
+ AnyDive 
+ Real-time voice control
+ ✅
+ ✅
+ ✅ 
+ Streaming action execution
+ ✅
+ ✅
+ ✅ 
+ Hold the next input as soon as speech is detected locally
+ ❌
+ ❌
+ ✅ 
+ Track characters sent when typing is interrupted
+ ❌
+ ❌
+ ✅ 
+ Ask a read-only question and resume the original task
+ ❌
+ ❌
+ ✅ 
+ Remote Android control via AndroidWorld
+ ❌
+ ❌
+ ✅ 
+ Single-arm and dual-arm simulation · LIBERO & RoboDojo
+ ❌
+ ❌
+ ✅ 
+ Replan robot actions mid-motion
+ ❌
+ ❌
+ ✅ 
+ Operate a computer through a simulated robot · ROSWorld
+ ❌
+ ❌
+ ✅ 
+ Robot trajectory evaluation and scoring
+ ❌
+ ❌
+ ✅ 
+ ✅ Supported　·　❌ No equivalent confirmed in the versions compared 
+ Get started
+ AnyDive brings Computer-Use Agents (CUA) and Robot-Use Agents (RUA) into one framework. Use voice or text to steer a task as it runs, whether the agent works directly across apps or guides a robot at the keyboard.
+ What you want to do
+ Start here
+ What you need
+ Control your computer by voice in real time , from quick commands to tasks that span multiple apps
+ macOS setup
+ · Windows preview
+ Apple silicon Mac or Windows 11 x64
+ Control an Android phone by voice or text 
+ Android preview
+ · Mac setup and pairing
+ Android 13+ phone and a Mac
+ Guide simulated robots by voice as they reach, grasp and move objects with one or two arms
+ RUA ① · LIBERO and RoboDojo
+ Linux simulation host and a browser
+ Let a robot operate a computer using a simulated mouse and keyboard, and change its instructions mid-task
+ RUA ② · ROSWorld
+ NVIDIA GPU server and a browser
+ Desktop builds are available for Apple silicon Macs and, as a preview, Windows 11 x64. The RUA demos run on simulation hosts and are controlled through a browser.
+ AnyDive for Android
+ Download the APK and SHA256SUMS.txt from the Android preview
+. Verify the checksum and install the APK on an Android 13+ test phone.
+ Follow the phone guide
+ to run the matching backend on a Mac. Connect both devices to the same trusted LAN and pair using the string generated on the Mac.
+ Start in read-only mode and try “Describe this screen.” Enabling control allows gestures and messaging across apps. The Mac forwards screenshots, instructions and optional microphone audio to OpenAI.
+ AnyDive for Windows
+ In Releases , open the Windows x64 preview. Download the file ending in -win-x64-Setup.exe and run it to install for your account. The preview is unsigned. Windows may display a publisher warning. Compare the file's SHA-256 hash with the checksum in the release before running it.
+ Press Ctrl + Space to open the bar and configure a vision model under Settings → Connection . Submitting a task sends the selected view to the provider and can immediately trigger clicks, typing, sending and deletion.
+ Open a blank document and select its window under Entire desktop . Try “Type Sample and check the result.” To redirect the task, type a correction and press Enter . Press Esc to pause and type “continue” to resume.
+ See the Windows guide
+ for microphone setup, capture scope and build instructions.
+ AnyDive for Mac
+ Download macOS Preview 5 for Apple silicon
+ and the matching SHA-256 file
+. Verify the installer
+, then open the disk image and drag AnyDive into Applications . This development build uses an ad hoc signature and has no Apple notarization. macOS may ask for permissions again after an update.
+ Open Settings → Connection . Choose Pilot · Vision & voice to configure vision and speech providers separately. Vision requires image input and tool calls. You can leave voice off and type commands. To use the OpenAI API, select OpenAI-compatible API , set the base URL to https://api.openai.com/v1 , and enter your API key and the ID of a vision model you can access. Click Save changes . To switch to Simplified Chinese, go to Preferences → Interface language .
+ Under Permissions , allow Screen capture so AnyDive can see the screen and Accessibility so it can use the keyboard and mouse. Click Recheck . Only voice commands need microphone access.
+ Turn on Vision in the floating bar. Preview shows the plan. Switch to Control to run it. Try “Open Calculator and multiply 37 by 16.” You should see 592 .
+ For voice commands, choose Apple Speech or a Realtime provider under Voice input . For Apple Speech, select a language, check availability and allow speech recognition when prompted. Click the microphone to speak.
+ If Pilot asks which item you mean, speak, type or select an answer. Pilot takes a fresh screenshot before continuing. Use the speaker button to turn on narration. Try interrupting with “Just the title.” If echo cancellation is unavailable, click the speaker to stop playback before speaking. Press Esc once to pause a task and again within one second to end the session. Completed actions stay in place.
+ The pulse button is on by default. When the floating bar hides, the Mac menu bar shows the task phase and elapsed time. Listening means the microphone is waiting for instructions. Toggle the display from the pulse button or the AnyDive menu.
+ By default, Pilot keeps local records of instructions, actions and replies for up to 50 tasks. Use Settings → History to pause logging, reset session context or delete saved records. A clear opening phrase can launch a supported app before you finish speaking. You can turn this off in Connection settings.
+ Apple Speech transcribes audio on your Mac. If you choose a cloud voice provider, it receives microphone audio. Your task model receives instructions, including transcripts, and any required screenshots. At session start, Pilot also shares shortcuts it can identify for Spotlight, Raycast and input switching, plus keys reserved by AnyDive. Try it first on a desktop without sensitive information. See desktop setup and source builds
+.
+ Set up the AnyDive RUA demos
+ Clone this branch on the simulation host. The command skips the Mac installer and demo video stored in Git LFS. Start each terminal in the repository root.
+ GIT_LFS_SKIP_SMUDGE=1 git clone --single-branch --branch main https://github.com/jd-opensource/AnyDive.git AnyDive
+ cd
+ AnyDive 
+ Model access — Set OPENAI_API_KEY in the server terminal or point ANYDIVE_KEY_FILE at an existing key file on the host. Each demo reads its own model configuration and needs its own access to credentials. Check that your account has access to the configured model IDs.
+ Browser — Use Chrome or Edge. The examples use ports 8772 , 8773 and 8774 so you can open all three pages at once. If the host is remote, forward the ports you need in VS Code or run the following command on your computer. Replace user@host with your SSH destination and leave the tunnel open.
+ ssh -N -L 8772:127.0.0.1:8772 -L 8773:127.0.0.1:8773 -L 8774:127.0.0.1:8774 user@host 
+ AnyDive RUA ① · Pick and place objects
+ LIBERO and RoboDojo share the benchmarks live console. Create a Python 3.11 environment on the Linux host that runs the console, then choose a simulator. For a first run with one arm, follow just the LIBERO section.
+ python3.11 -m venv .venv
+.venv/bin/python -m pip install -r requirements-test.txt
+.venv/bin/python -m benchmarks list 
+ The examples use this vision model configuration
+. Choose another configuration
+ or replace --model-config and its path with --base-url and --model . Use --voice-model and --transcription-model to select the voice and transcription models separately. If your provider only supports vision, add --no-realtime-voice to use browser speech recognition.
+ LIBERO · One arm · 8772
+ LIBERO can run on a CPU with Mesa. On Linux, run the installer
+ with Bash 4.4 or later. It prepares an isolated simulator environment under .rua_work/ and checks that it starts.
+ bash benchmarks/deploy/libero/install_libero.sh 
+ .venv/bin/python -m benchmarks live \
+ --benchmark libero --split smoke --episode-index 0 \
+ --model-config benchmarks/registry/gpt-6.1-terra.yaml \
+ --reasoning-effort low --port 8772 
+ Open the LIBERO console
+. When you see the tabletop and wrist views, click Use scene goal , then Send . While the arm moves, say or type “Stop just above the object. Don’t pick it up yet.” Watch the wrist camera to see where it stops.
+ RoboDojo · Two arms · 8773
+ RoboDojo needs an NVIDIA GPU and Isaac Sim 5.1. If you already have a trusted HTTP bridge, skip to Terminal B and use the bridge address reachable from your console.
+ Set up the dual-arm simulator for the first time 
+ Run the asset installer
+ on a Linux host with internet access. Allow enough disk space for the scene assets.
+ bash benchmarks/deploy/robodojo/install_robodojo_host.sh --with-assets 
+ Mount the repository and .rua_work/ in an Isaac Sim 5.1 container with GPU access. Run the setup script
+ from the repository root inside the container. If the assets are mounted elsewhere, set WORK_DIR to that location for both setup and launch.
+ bash benchmarks/deploy/robodojo/setup_robodojo_sim_pod.sh 
+ Terminal A — Start the HTTP bridge
+ in the simulator environment. This example assumes the bridge and console share a loopback interface. If they run in separate containers, use a trusted private network and keep the bridge port private.
+ python3 benchmarks/deploy/robodojo/robodojo_http_bridge.py --host 127.0.0.1 --port 18766 --gpu 0 
+ Terminal B — Check the bridge from the console environment. When it returns OK , start the demo.
+ curl -fsS http://127.0.0.1:18766/health
+.venv/bin/python -m benchmarks live \
+ --benchmark robodojo --backend http --robodojo-bridge-url http://127.0.0.1:18766 \
+ --split smoke --episode-index 1 \
+ --model-config benchmarks/registry/gpt-6.1-terra.yaml \
+ --reasoning-effort low --port 8773 
+ Open the RoboDojo console
+. The example starts in the second scene, align_blocks . Try “Use both arms to line up the blocks on the table.” Switch between the left and right wrist cameras to check the grippers. Choose general_pickup from the scene menu to practice grasping.
+ Both tabletop demos use the same controls. Click Start voice to give follow-up instructions. A new goal takes effect after transcription. Stop motion stops movement and turns off voice. Clear context clears the conversation. Reset scene resets the simulation. See console controls, recording and batch evaluation
+.
+ AnyDive RUA ② · Guide a robot at a keyboard and mouse
+ Watch the ROSWorld demo
+ · Installation
+ · Robot and camera configuration
+ ROSWorld displays an Ubuntu virtual machine on a simulated monitor. You and the model see the same four camera views. The model guides the arm by sight. The virtual machine receives input when the arm moves the simulated mouse or presses a key. You interact with the demo through the browser console.
+ Start ROSWorld · 8774
+ Follow the installation guide
+ to prepare an x86-64 Ubuntu host, an NVIDIA GPU with RTX and Vulkan support, Isaac Sim 5.1, QEMU and an Ubuntu VM image. Obtain the ROSWorld assets separately and set ROSWORLD_REPO_URL as described in the guide. This demo uses its own .runtime/venv and configuration files.
+ Check provider , openai.decision_model , voice_model and transcription_model in rosworld.yaml
+. For a local model, follow the configuration guide
+ to set provider: local . If you accept the NVIDIA license, run the preflight check and start the demo.
+ cd
+ benchmarks/sim/rosworld
+ export
+ OMNI_KIT_ACCEPT_EULA=YES
+./run.sh --check --config rosworld.yaml
+./run.sh --demo --config rosworld.yaml --port 8774 
+ Open the ROSWorld console
+ and wait for the four camera views. The first launch can take time while Isaac Sim downloads extensions and compiles shaders.
+ Change your mind while the robot types
+ Type “Open a text editor” and click Send , or click Start voice and say it. Watch the arm move the mouse and follow the pointer on the Ubuntu desktop.
+ Once the editor has focus, ask the robot to “Type LOL in capital letters.”
+ As soon as you see LO , say “Make it LOVE instead. Keep the first two letters and just add VE.” Watch which keys the robot presses next and check the final text.
+ Click Stop motion to interrupt the task. If the keyboard or mouse shifts out of place, click Reset devices to return the arm and devices to their starting positions and center the pointer. Your open windows stay in place.
+ The default robot is a single Franka arm with a probe ( franka_probe ). To try the two ARX-X5 arms in the ROSWorld video, install the X5 assets
+ and use dual.yaml
+ in both the check and launch commands. You can also choose two Franka arms with dexterous hands
+.
+ API and troubleshooting
+ Both consoles expose HTTP and WebSocket endpoints. Run these commands on the console host and change the port to switch demos. For writes, the Origin header must match the server address.
+ base=http://127.0.0.1:8774
+curl -fsS "
+ $base
+/state "
+curl -fsS -H "
+Origin: $base
+ "
+ -H '
+Content-Type: application/json '
+ \
+ -d '
+{"text":"Open a text editor"} '
+ "
+ $base
+/instruction "
+ Action
+ LIBERO / RoboDojo
+ ROSWorld
+ Read state and current image
+ GET /state , GET /eye 
+ Same
+ Stream frames and voice
+ WebSocket /frames , /voice 
+ Same
+ Stop motion
+ POST /stop 
+ POST /instruction with {"text":""} 
+ Clear context
+ POST /clear 
+ Same
+ Reset
+ POST /reset resets the scene, optionally with {"episode_index":0} 
+ POST /reset returns the robot and input devices to their starting positions
+ The console opens but shows no image. Check status and frame_seq in /state . An increasing frame number means new images are arriving. For RoboDojo, check the bridge’s /health endpoint. For ROSWorld, review the output of ./run.sh --check .
+ The stream stops after one frame. When connecting to /frames from your own client, send the text next after each binary JPEG to request another frame. WebSockets also require a matching Origin .
+ Text works but voice does not. Check browser microphone access and model settings. /voice needs server support for realtime audio. Browser speech recognition handles transcription in the browser. Cloud demos send commands and simulation images to the configured provider, plus audio when cloud voice is on.
+ Run checks without a simulator
+ Use the .venv created above from the repository root. The first command tests the tabletop console and protocol with simulated backends. The second uses a local mock model to check ROSWorld frame streaming, action delivery and interruption. Both checks run without API keys. The full demos require their respective simulation assets.
+ .venv/bin/python -B -m unittest discover -s benchmarks/tests -q
+.venv/bin/python -B benchmarks/sim/rosworld/check_stream.py 
+ Roadmap
+ macOS 
+ ✓ Available 
+ Apple silicon installer
+ Mobile 
+ Android 13+ · Mac backend 
+ Android phone setup
+ Windows 
+ Preview available 
+ Windows 11 x64 preview
+ Linux 
+ ◷ Coming soon 
+ Build from source
+ 🎙️ Full-duplex voice model 
+ We’re building a model that listens while it speaks, so you can interrupt and redirect it as in the demo.
+ Community
+ Scan with WeChat to join an AnyDive discussion group. For Groups 1 and 2, scan before December 24, 2026. For Group 3, scan before December 27, 2026.
+ Star Trend
+ Acknowledgments
+ Thank you to the creators and contributors of OpenSky
+ and Freefall
+ for sharing their work.
+ Development and licenses
+ AnyDive desktop source
+ · Android remote control
+ · Android phone
+ · Simulation benchmarks and scoring
+ · Desktop license
+ · Third-party notices
+ · Simulation asset notices
+ Contributors
+ JoyAI Team 
+ Contributors are listed alphabetically by last name. 
+ Wenzheng Chang 1,5 , Shuai Dong 1,2,3 , Caoyuan Ma 1,7 , Wenqi Shao 1 (Lead), Haiyuan Wan 1,4 , Jiaqi Wang 1 , Xuehui Wang 1 , Taiqiang Wu 1,4 , Ji Zhao 1,2,6 , Yongfu Zhu 1 
+ 1 JD.com · 2 Shanghai Innovation Institute · 3 Fudan University
+ 4 Tsinghua University · 5 Shanghai Jiao Tong University
+ 6 University of Science and Technology of China · 7 The University of Tokyo
+ Corresponding to: weqish@gmail.com
+ (Wenqi Shao)
+ Thank you to everyone who contributes code, tests, and documentation to AnyDive. View all contributors
+ XD111ds 
+ AmberHeart 
+ haiyuanwan 
+ Miles629 
+ JjjjjZzz 
+ Nommie00 
+ wqshao126 
+ huiserwang 
+ Egbertjing 
+ jiahe7ay 
+ YujieChen8888 
+ helloLeila 
+ wangxf1987 
+ About
+ A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.
+ Resources
+ Readme
+ Apache-2.0 license
+ Activity
+ Custom properties
+ Stars
+ 748 stars
+ Watchers
+ 13 watching
+ Forks
+ 64 
+ forks
+ Report repository
+ Releases
+ Packages
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

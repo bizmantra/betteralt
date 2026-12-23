@@ -1,0 +1,899 @@
+#SNAPSHOT {"url":"https://github.com/doorlessai/explainer-video","finalUrl":"https://github.com/doorlessai/explainer-video","fetchedAt":"2026-12-23T04:33:14.117Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"1a37aa126489c97b46c3f5c2a638c7f02dbbbee8e45cf82adbc257378ce9f3c0"}
+GitHub - doorlessai/explainer-video: Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor. · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ doorlessai
+ explainer-video
+ Repository navigation
+ Code
+ Issues
+ 2
+  ( 2 )
+ Pull requests
+ 3
+  ( 3 )
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ explainer-video
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 872
+  ( 872
+)
+ Star 5.5k
+  ( 5.5k
+)
+ You must be signed in to star a repository
+ About
+ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.
+ doorlessai.github.io/explainer-video/
+ Topics
+ agent-skills
+ claude-code
+ claude-skills
+ code-animation
+ codex
+ codex-skill
+ cursor
+ data-visualization
+ explainer-video
+ faceless-youtube
+ google-antigravity
+ manim
+ mcp-server
+ motion-graphics
+ product-launch
+ remotion
+ threejs
+ video-generation
+ webgl
+ youtube-automation
+ Resources
+ Readme
+ MIT license
+ Contributing
+ Contributing
+ Activity
+ Custom properties
+ Stars
+ 5.5k stars
+ Watchers
+ 30 watching
+ Forks
+ 872 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 49 Commits
+ 49 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .claude-plugin
+ .claude-plugin
+ .cursor-plugin
+ .cursor-plugin
+ core
+ core
+ docs
+ docs
+ skills/
+ explainer-video
+ skills/
+ explainer-video
+ styles
+ styles
+ .gitattributes
+ .gitattributes
+ .gitignore
+ .gitignore
+ AGENTS.md
+ AGENTS.md
+ LICENSE
+ LICENSE
+ README.md
+ README.md
+ mcp_config.json
+ mcp_config.json
+ package-lock.json
+ package-lock.json
+ package.json
+ package.json
+ plugin.json
+ plugin.json
+ View all files
+ Repository files navigation
+ README
+ Contributing
+ MIT license
+ More items
+ 🇺🇸 EN · 🇨🇳 简中
+ · 🇯🇵 日本語
+ · 🇰🇷 한국어
+ · 🇫🇷 FR
+ · 🇧🇷 PT-BR
+ · 🇹🇷 TR
+ · 🇮🇩 ID
+ · 🇪🇸 ES
+ Explainer Video
+ Recreate the visual styles of 100+ viral YouTube channels in pure code — $0 AI video cost. 
+ 💬 One prompt → 🎨 Pick from 100+ viral YouTube styles → 🎬 Finished 1080p MP4 (voice, captions & sound) 
+ 132 deterministic Three.js , WebGL & Canvas templates — 100+ inspired by top YouTube explainer channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) plus 32 for SaaS 3D launches, CLI demos & Shorts . Render crisp 1080p MP4s locally with Claude Code , Codex , Google Antigravity or Cursor .
+ Quick Start
+ · X Guide
+ · 132 Styles
+ · FAQ
+ · Community
+ ▶ Watch with Sound & Try 100+ Styles Live ↗ 
+ Why Explainer Video?
+ Approach
+ Text & Data Accuracy
+ Cost per Video
+ Effort & Style Library
+ AI Video Models (Sora / Runway / Kling)
+ Garbled text, hallucinated numbers & charts
+ $5 – $30 / video (gacha retries)
+ Unpredictable look; changing 1 word means re-rolling
+ Coding from Scratch (Remotion / Manim)
+ Crisp programmatic text
+ $0
+ Hours of manual scene & camera scaffolding
+ Explainer Video (This Skill) 
+ Crisp 1080p 3D & Canvas + auto overlap QA 
+ $0 API bills 
+ 1 prompt picks from 100+ battle-tested YouTube channel styles 
+ Viral YouTube Styles, Recreated in Code
+ The signature 3D & motion aesthetics behind YouTube's biggest faceless and explainer channels — built 100% in Three.js and Canvas with zero AI video hallucinations. Click any card to preview live and grab the prompt:
+ Desktop Stickman Animation 
+ A stick figure steals the marquee tool and turns the tables on a very pushy cursor. 
+ Inspired by @alanbecker
+ (30M) 
+ Flat Vector Science Cosmos 
+ A seaside expedition follows a beam of white light through a crystal and into a sky full of color. 
+ Inspired by @kurzgesagt
+ (25.9M) 
+ Storybook Paper-Cut Animation 
+ A breeze turns a dandelion's white filaments into a tiny traveler's parachute. 
+ Inspired by @TEDEd
+ (21M) 
+ Editorial Halftone & Relief Map 
+ Trace Vancouver’s shoreline from orbit, then see how a slender tower meets the street. 
+ Inspired by @Vox
+ (12.7M) 
+ 3D Neural & Math Matrix 
+ Follow four tokens through a stack of matrices to see how context shapes the next word. 
+ Inspired by @3blue1brown
+ (8.83M) 
+ 3D Geopolitical Map & Globe 
+ Dive from a paper globe to tanker level, measure a strait and follow the oil east. 
+ Inspired by @johnnyharris
+ (6.4M) 
+ Dark Minimalist Mystery Dossier 
+ An ink portrait leads to a single red landing and two witnesses, seventy-five minutes apart. 
+ Inspired by @LEMMiNO
+ (5.8M) 
+ 3D Isometric Crime Scene 
+ A steel door swings open. Follow a seven-second walk through the vault, then read the route on the floor plan. 
+ Inspired by @fern-tv
+ (5.77M) 
+ 3D Engineering Cutaway 
+ Follow a moving part from the whole machine into a working cross section and back. 
+ Inspired by @JaredOwen
+ (4.45M) 
+ 3D Subsea & Orbital Network 
+ Trace a signal across the Atlantic, inside an armored fiber cable and through low Earth orbit. 
+ Inspired by @neoexplains
+ (3.05M) 
+ 3D Microchip & Silicon Cutaway 
+ Follow a processor from its voltage regulators down to a single conducting channel. 
+ Inspired by @BranchEducation
+ (2.78M) 
+ 3D City-Scale Size Comparison 
+ Stand beside a million-dollar cube, then watch a thousand of them rise above the city. 
+ Inspired by @MetaBallStudios
+ (1.98M) 
+ Sponsors · Support this project ↗
+ Renoise 
+ Realistic footage, AI presenters or product ads? Drop in a reference or idea: top AI video models, one subscription, consistent characters.
+ Cutting Room auto-edits captions and sound in minutes on Web, mobile, or Claude Code / Codex via MCP — with 1080p video from $0.033/s.
+ 🔥 Advanced annual 79% off for a limited time — under $1.40/day, unlimited popular models for new members. Unlock Unlimited + 79% Off →
+ OpenSpeaker 
+ OpenSpeaker is an affordable multi-provider AI voiceover & audio API built for creators and AI agents — access ElevenLabs, MiniMax, Fish Audio, Vbee, and Edge voices through one unified API or MCP server (Claude Code / Codex / Cursor), with built-in SRT transcript alignment.
+ Pay as you go with no monthly subscription required — starting at $5 for 1,000,000 credits . Get Started with OpenSpeaker →
+ Quick Start
+ Works locally with Claude Code , OpenAI Codex , Google Antigravity , and Cursor — no paid image or video API keys needed.
+ 1. Install via your coding agent
+ Send this single prompt to your agent:
+ Help me install https://github.com/doorlessai/explainer-video — clone it, run npm install, connect skills/explainer-video, and read SKILL.md.
+ Or install in one command via skills.sh
+:
+ npx skills add doorlessai/explainer-video 
+ 2. Describe the film you want
+ YouTube 3D & Animation Explainer: 
+ Using explainer-video, create a 25-second 16:9 film in the wealth-scale-skyscraper style comparing $1M vs $1B in physical height, with narration, captions, Foley, and -14 LUFS 1080p MP4 output.
+ Developer Product / Open-Source 3D Launch: 
+ Using explainer-video, read the core highlights of my project and direct a 20-second 16:9 3D product launch film in the saas-spatial-tour or macbook-3d-showcase style, export 1080p MP4.
+ Manual CLI setup (Antigravity / Claude Code / Codex / Cursor) 
+ #
+ One-line CLI install via skills.sh (Claude Code / Codex / Cursor / Antigravity)
+npx skills add doorlessai/explainer-video
+ #
+ Or manual full-engine clone
+git clone https://github.com/doorlessai/explainer-video.git
+ cd
+ explainer-video
+npm install
+ #
+ Google Antigravity (loads Skill + Explainer Studio side-pane + director agent)
+agy plugin install .
+ #
+ Claude Code
+ln -s "
+ $PWD
+/skills/explainer-video "
+ ~
+/.claude/skills/explainer-video
+ #
+ OpenAI Codex / Cursor
+ln -s "
+ $PWD
+/skills/explainer-video "
+ ~
+/.codex/skills/explainer-video 
+ Full Catalog — 132 Styles Across 8 Collections
+ Every template natively reframes for 16:9 and 9:16 — click any collection below to expand animated previews:
+ 01 · Product & Launches   10 styles   3D MacBook · Spatial Glass · Commit Skyline 
+ Titanium Laptop Reveal 
+ A hinged notebook opens on a porcelain turntable. Its live blue display carries the camera into a personalized repository launch. 
+ Spatial Glass Walkthrough 
+ Perspective-tilted frosted workspace with animated cursor choreography, Command-K modal, and live metrics. 
+ Mobile Studio Reel 
+ Warm cyclorama 3D smartphone showcase with live Dynamic Island waveforms and swipeable cards. 
+ Command-K Spotlight 
+ Aurora mesh-gradient shader behind a frosted spotlight bar, keystroke search, and edge deployment pulse. 
+ Commit Skyline 
+ Isometric 3D city of emerald contribution towers with low-altitude camera fly-through and release milestones. 
+ Keynote Bento Grid 
+ Daylight architectural Bento layout with macro camera dives into custom silicon and performance tiles. 
+ Launch Day Reel 
+ Before-and-after workflow contrast, 3D product card flip, maker quotes, and launch-day milestone lockup. 
+ Before & After Split Wipe 
+ One checkout stays in register as a laser handle strips away competing controls. 
+ SaaS Pricing & Pro-Tier Spotlight 
+ Three glass plans orbit a billing switch before the Pro cohort resolves into monthly revenue. 
+ Founder Revenue Milestone 
+ Follow the first subscription through a sapphire ledger to a five-figure monthly run rate. 
+ 02 · Viral Shorts & Hooks   11 styles   @TheInfographicsShow · @CasuallyExplained · @theangryexplainer 
+ Percussion Type Stomp 
+ Full-bleed color inversions and beat-synced typographic slams built for fast-paced teasers. 
+ Thread & Chat Breakdown 
+ 3D-angled social post thread paired with team chat excerpts and optical highlight zoom. 
+ Annual Wrapped Reel 
+ Kinetic geometric ribbons, rolling milestone odometers, ranked highlights, and summary persona card. 
+ Satire Punch Explainer 
+ A smug stick figure makes one tiny change. Hand-lettered punchlines and a row of toppling dominoes do the rest. 
+ Inspired by @theangryexplainer
+ (350K) 
+ 5-Second Brain-Teaser Quiz Reel 
+ Three folds, one hole, and five seconds to call the result. 
+ Itemized Cost Receipt Unroll 
+ An adding machine follows a cabin quote all the way to checkout. 
+ 30-Day Experiment Scoreboard 
+ A printmaker's order log stamps every sale and every quiet day. 
+ Editorial Book Quote Highlighter 
+ An open clothbound book becomes a two-color pull quote you can pass on. 
+ 3-Second Pattern-Interrupt Hook 
+ A drop jumps back into the pipette, posing a question that holds the cut together. 
+ Deadpan Minimalist Stick Doodle 
+ A crooked marker line, an uncomfortably long stare and a chart that gives away the joke. 
+ Inspired by @CasuallyExplained
+ (4.1M) 
+ Bold Flat Motion Infographic 
+ A broker takes a four-dollar coupon from the bank steps to a crowded market and a classroom. 
+ Inspired by @TheInfographicsShow
+ (15.5M) 
+ 03 · AI & Dev Workflows   18 styles   @3blue1brown · @BranchEducation · @ByteByteGo 
+ Multi-Agent Topology 
+ Central orchestrator fanning tasks across six live sandbox panes with self-healing QA feedback. 
+ Code Diff & Flamegraph 
+ Clean dark-mode editor showing a live algorithmic refactor alongside a collapsing latency flamegraph. 
+ Frosted CLI Walkthrough 
+ Translucent terminal over an aurora desktop running a one-line build alongside a live preview window. 
+ 3D Neural & Math Matrix 
+ Follow four tokens through a stack of matrices to see how context shapes the next word. 
+ Inspired by @3blue1brown
+ (8.83M) 
+ Isometric Cloud Diagram 
+ Follow a profile request through an isometric server pool, Redis and PostgreSQL on a white diagram board. 
+ Inspired by @ByteByteGo
+ (1.44M) 
+ Animated Algorithm Visualizer 
+ Watch two search fronts cross a river of violet ink and trace the same shortest path. 
+ Inspired by @Reducible
+ (338K) 
+ Intuitive 3D Physics 
+ Follow the red arrows around a gold circuit, then look inside the transistor to see what sets the electrons in motion. 
+ Inspired by @EugeneKhutoryansky
+ (1.04M) 
+ Kinetic Data Poster 
+ A red electric sedan races from a factory floor to a global delivery tally, one illustrated chart at a time. 
+ Inspired by @visualcap
+ (95K) 
+ Animated Bar Chart Race 
+ Follow ten colorful bars through a thousand years of changing ranks. 
+ Inspired by @DataIsBeautifulOfficial
+ (1.41M) 
+ Illustrated Thought-Experiment Fable 
+ A one-eyed guard earns a medal for locking up the rabbits it was meant to protect. 
+ Inspired by @RationalAnimations
+ (506K) 
+ Autonomous Content & Lead Pipeline 
+ Slate marbles pass through three brass gates and a glass prism. A stream of gold takes over the flywheel. 
+ Manual vs. AI Split Comparison 
+ Run one edit through a tangled timeline and a single command. 
+ Multi-Channel Content Flywheel 
+ Watch one research idea take five shapes and feed the next edition. 
+ ROI Tier & Ranking Scoreboard 
+ Put five creator businesses on the same ninety-day score sheet. 
+ SaaS vs. Open-Source Cost Breakdown 
+ Break a monthly software bill into four replaceable line items. 
+ Cloud vs. Local AI Architecture 
+ Follow a single prompt from a throttled cloud gate into a shielded GPU. 
+ Solo Creator Tech Stack Layers 
+ Explode a one-person production line into four glass plates and follow one idea through it. 
+ 3D Microchip & Silicon Cutaway 
+ Follow a processor from its voltage regulators down to a single conducting channel. 
+ Inspired by @BranchEducation
+ (2.78M) 
+ 04 · Investigations & Crime   14 styles   @Vox · @LEMMiNO · @fern-tv 
+ Dark Tech Empire Documentary 
+ Follow a graphics chip from a flight simulator to the racks of an AI data center. 
+ Inspired by @ColdFusion
+ (4.9M) 
+ Editorial Halftone & Relief Map 
+ Trace Vancouver’s shoreline from orbit, then see how a slender tower meets the street. 
+ Inspired by @Vox
+ (12.7M) 
+ Investigative Evidence Board 
+ Follow a crimson thread from a shared mailbox to a midnight wire under a moving tungsten lamp. 
+ Inspired by @MagnatesMedia
+ (1.86M) 
+ Split Timeline Heist 
+ One clock follows a figure at a window and a car on the street until their paths meet. 
+ Inspired by @primalspace
+ (1.95M) 
+ Creator Rise & Fall Documentary 
+ A skater spends four years building an audience. In three minutes, 4.2 million subscribers leave. 
+ Inspired by @SunnyV2
+ (4.4M) 
+ Flight Radar & Black-Box Timeline 
+ Radar loses Flight 721. The recorders capture another 36 seconds. 
+ Inspired by @MiniAirCrashInvestigation
+ (238K) 
+ 3D Isometric Crime Scene 
+ A steel door swings open. Follow a seven-second walk through the vault, then read the route on the floor plan. 
+ Inspired by @fern-tv
+ (5.77M) 
+ 3D Ponzi Liquidity Collapse 
+ Trace a $100 deposit up a glass pyramid and watch the base split when the money stops. 
+ Inspired by @Explains101
+ (354K) 
+ Monochrome Ink & Crimson Essay 
+ A shadow offers one more minute. A bedside clock keeps the receipt. 
+ Inspired by @dayonefilmsofficial
+ (200K) 
+ Cinematic 3D Aviation Cutaway 
+ Orbit a polar airliner, peel back its silver skin and trace the route that shaped its wings. 
+ Inspired by @MustardChannel
+ (2.4M) 
+ Paper-Cut Heist Blueprint 
+ A broken cord, three suspects and two photographs trace a missing theatre mask. 
+ Inspired by @KentoBento
+ (1.3M) 
+ Dark Minimalist Mystery Dossier 
+ An ink portrait leads to a single red landing and two witnesses, seventy-five minutes apart. 
+ Inspired by @LEMMiNO
+ (5.8M) 
+ Atmospheric 3D Historical Campaign 
+ A commander signals through a break in the storm. A painted chart follows his fleet through the narrows. 
+ Inspired by @EpichistoryTv
+ Noir 3D Night Mystery Scene 
+ A search helicopter banks over a mountain lake. A second light holds still above the water. 
+ Inspired by @MacMaveStudios
+ (173K) 
+ 05 · Business & Global Maps   31 styles   @OverSimplified · @RealLifeLore · @johnnyharris 
+ 3D Subsea & Orbital Network 
+ Trace a signal across the Atlantic, inside an armored fiber cable and through low Earth orbit. 
+ Inspired by @neoexplains
+ (3.05M) 
+ 3D Geopolitical Map & Globe 
+ Dive from a paper globe to tanker level, measure a strait and follow the oil east. 
+ Inspired by @johnnyharris
+ (6.4M) 
+ Editorial Finance & Compounding 
+ A torn banknote opens onto a working brass vault. Follow one deposit from a split paycheck to four decades of growth. 
+ Inspired by @HowMoneyWorks
+ (1.77M) 
+ Macroeconomic Gear Train 
+ A brass gear train shows how a rate change travels through credit, spending, inflation and asset prices. 
+ Inspired by @principlesbyraydalio
+ (3.21M) 
+ Dual-Path Cashflow Diagram 
+ One paycheck splits between car payments and shares that can pay dividends. 
+ Inspired by @escaping.ordinary
+ (1.76M) 
+ Purchasing Power & Shrinkflation 
+ Follow $100 through a grocery aisle, weigh a lighter pack and compare cash with a hypothetical CPI hedge. 
+ Inspired by @EconomicsExplained
+ (2.9M) 
+ Dark Topographic Spotlight Map 
+ A spotlight follows one gold container from a ship in Honolulu to a barge bound for Hilo. 
+ Inspired by @Wendoverproductions
+ (4.92M) 
+ Market Conquest Map Timelapse 
+ Follow a fictional parcel carrier from one Portland depot to six rail hubs and 74% of U.S. parcel volume. 
+ Inspired by @RealLifeLore
+ (7.93M) 
+ Tactical Battle Maps 
+ Rank by rank, an army disappears inside a closing crescent on a sculpted parchment map. 
+ Inspired by @KingsandGenerals
+ (3.4M) 
+ Dark Minimalist Wealth Essay 
+ A gold pawn advances, sand falls and a staircase climbs out of black marble. 
+ Inspired by @billioninspire
+ (150K) 
+ Metro Line Growth 
+ Follow a waterfront railway across the river and out to the suburbs, one station at a time. 
+ Inspired by @MetroLiner
+ (69K) 
+ Tactical Radar & Naval Unit Tracks 
+ Follow a fleet and an air wing past a moonlit coastline, one GMT fix at a time. 
+ Inspired by @TheOperationsRoom
+ (1.45M) 
+ Military TO&E Cards 
+ Follow one field ambulance from an empty slot on a team card to the platoon inventory. 
+ Inspired by @BattleOrder
+ (540K) 
+ Siege Fortress Diagram 
+ An engraved map of Candia tilts into relief as twenty-one years pass along the coast of Crete. 
+ Inspired by @SandRhomanHistory
+ (528K) 
+ Naval Convoy Chart 
+ Follow a convoy from a banked aerial view to the pencil line on a wartime chart. 
+ Inspired by @HoH
+ (367K) 
+ Year-by-Year Political Atlas 
+ Follow a moving frontier one year at a time, from the whole continent down to a single strait. 
+ Inspired by @OllieBye
+ (377K) 
+ Empire Rank Timeline 
+ Follow five empires across the map and watch each take its place by peak land area. 
+ Inspired by @Cottereau1
+ (291K) 
+ Border Microcartography 
+ Follow a pin from a shaded world map into the twists of a single border. 
+ Inspired by @WonderWhy
+ (849K) 
+ Geography Puzzles 
+ Spot the difference between two maps, then follow a boat and a grain of silt to the answer. 
+ Inspired by @KhAnubis
+ (312K) 
+ Nation Animated Chronicle 
+ The courtiers reach across the table. On the map beneath their hands, a country disappears. 
+ Inspired by @Suibhne
+ (686K) 
+ Bold Flat History Character & Map 
+ Two envoys agree on a price. A flag comes down and Alaska changes color. 
+ Inspired by @HistoryScope
+ (573K) 
+ Ancient Civilization Mapboard 
+ Ink portraits give way to a parchment atlas of sea crossings, coastal cities and painted pottery. 
+ Inspired by @EpimetheusHistory
+ (718K) 
+ Senate Token Diagram 
+ Follow a single square across the senate floor and watch a tied vote release three ships. 
+ Inspired by @HistoriaCivilis
+ (1.09M) 
+ Flotilla Track Diagram 
+ Follow two white tracks across a midnight sea and watch the order of events reverse. 
+ Inspired by @historigraph
+ (530K) 
+ Stylized Finance History Diorama 
+ Follow a bank receipt from a moonlit deal to a boardroom reckoning in Bombay. 
+ Inspired by @DOK_io
+ (10K) 
+ Pastel Vector Economics 
+ Follow one bag of tortilla chips from a store roof to a doorstep and isolate the online markup. 
+ Inspired by @PolyMatter
+ (1.9M) 
+ 3D Monument Scale Comparison 
+ Travel along a waterfront line of statues, then read their heights on flag-topped towers above the clouds. 
+ Inspired by @RealDatacomparison
+ (529K) 
+ Parchment Heraldry Battle Map 
+ Ivory portraits and gilded standards track two armies across a crimson relief map. 
+ Inspired by @BazBattles
+ (724K) 
+ Animated Frontline War Map 
+ Follow a changing front day by day, from a continental atlas to individual counters on a relief map. 
+ Inspired by @eastory
+ Flat Atlas & Border Timelapse 
+ Follow the line between two German states until it disappears from the map. 
+ Inspired by @GeoHistory
+ (1.04M) 
+ Comic Character & Map History 
+ Two armies cross Europe for one carrot. A horse settles the dispute. 
+ Inspired by @OverSimplified
+ (9.71M) 
+ 06 · 3D Worlds & Science   33 styles   @kurzgesagt · @nucleusmedicalmedia · @Lesics 
+ Relativistic Black Hole 
+ Fall feet first toward a black hole and follow the light from the far side of its disk. 
+ Inspired by @ScienceClicEN
+ (959K) 
+ 3D Compute Node Cutaway 
+ Follow coolant through copper fins, then lift the cooler to trace data from stacked memory to silicon. 
+ Inspired by @Animagraffs
+ (2.4M) 
+ Flat Vector Science Cosmos 
+ A seaside expedition follows a beam of white light through a crystal and into a sky full of color. 
+ Inspired by @kurzgesagt
+ (25.9M) 
+ Clinical Anatomy & Cellular Cutaways 
+ Travel from a glistening organ surface to the cells and ducts beneath it. 
+ Inspired by @nucleusmedicalmedia
+ (6.91M) 
+ 3D City-Scale Size Comparison 
+ Stand beside a million-dollar cube, then watch a thousand of them rise above the city. 
+ Inspired by @MetaBallStudios
+ (1.98M) 
+ Neural Pathway Medical Diagram 
+ Follow dopamine across a synapse, then compare a sharp spike with a gradual rise. 
+ Inspired by @Alilamedicalmedia
+ (1.6M) 
+ Clean Vector Explainer 
+ A tiny runner pushes a giant switch. Each morning, a colored signal traces the habit taking shape. 
+ Inspired by @simplyanimatedvisuals
+ (120K) 
+ Motorsport Crash Replay 
+ Follow the draft into a banked chicane and freeze the instant two wheels touch. 
+ Inspired by @3dcrash
+ (33K) 
+ Heritage Architecture Walk 
+ Descend from tiled rooftops to a Roman forum, walk beneath its marble arches and watch the roof rise one truss at a time. 
+ Inspired by @historyin3d
+ (110K) 
+ Clinical 3D Tissue Cutaway 
+ Follow a fine mist through a translucent nasal passage to the surface of the lining. 
+ Inspired by @Amerra
+ (389K) 
+ 3D Classical Temple Reconstruction 
+ Fly over a marble roof, look up into a painted pediment and cross the shaded hall toward daylight. 
+ Inspired by @AncientAthens3D
+ (28K) 
+ Deep Space Planetary Flyby 
+ Follow Voyager 1 past the cloud belts of Jupiter and the rings of Saturn into interstellar space. 
+ Inspired by @astrumspace
+ Bioluminescent Microscopic 3D Biology 
+ Travel from a capillary bed through a translucent cell to the rotating machinery of a mitochondrial membrane. 
+ Inspired by @corticalstudios
+ (119K) 
+ 3D Vehicle Trajectory & Impact Physics 
+ Follow a yellow coupe into a tunnel and replay the instant a glancing blow turns its nose. 
+ Inspired by @need1228
+ (20K) 
+ Evolutionary Blob Agents 
+ Watch two blobs fight over lunch, then follow the cost of that fight across fifty generations. 
+ Inspired by @PrimerBlobs
+ (1.94M) 
+ Stylized 3D Civil Engineering 
+ A cargo ship approaches a low bridge. Four counterweights sink as the road rises above the mast. 
+ Inspired by @Hoog
+ (1.1M) 
+ 3D Electromechanical Cutaway 
+ Slide a motor apart and follow the current from copper windings to a spinning fan. 
+ Inspired by @Lesics
+ (6.5M) 
+ 3D Aerospace & Cosmic Scale 
+ Follow a silver research aircraft above the clouds, then pull back from a solar loop to the observable universe. 
+ Inspired by @ScienceTime24
+ Pharmacology MOA Whiteboard 
+ Follow the marker from a stomach cutaway to the receptor where famotidine acts. 
+ Inspired by @SpeedPharmacology
+ (933K) 
+ 3D Engineering Cutaway 
+ Follow a moving part from the whole machine into a working cross section and back. 
+ Inspired by @JaredOwen
+ (4.45M) 
+ Engineering Force Diagram 
+ Follow a streamline through a narrowing pipe as section cuts, pressure forces and equations explain the flow. 
+ Inspired by @TheEfficientEngineer
+ (1.52M) 
+ Civic Infrastructure Exploded 
+ Lift a city street, peel back a submarine cable and follow a flash of light across the Atlantic. 
+ Inspired by @explodedworks
+ (34K) 
+ Structural Load Sketches 
+ Trace a load through a concrete section with force arrows, bending diagrams and a rotating cutaway. 
+ Inspired by @StructuresExplained
+ (46K) 
+ Industrial Flow Cutaway 
+ Follow a stream through a cutaway plant, from the feed pipe to a glass of separated product. 
+ Inspired by @Jaescompany
+ (263K) 
+ Nautical Engineering Cutaways 
+ Follow a trimaran from overhead to the waterline and see how a small float can right a leaning ship. 
+ Inspired by @CasualNavigation
+ (634K) 
+ 3D Anatomy Orbit Tutorial 
+ Orbit a dissected shoulder and follow each golden muscle from the shoulder blade to the upper arm. 
+ Inspired by @Anatomyzone
+ (1.4M) 
+ Clean Clinical Anatomy & Bloodflow 
+ Follow a red cell through a vessel, examine separated blood and watch a valve close in a leg vein. 
+ Inspired by @AniMedical-Animations
+ (77K) 
+ Clinical Procedures & Childbirth in 3D 
+ Follow a birth from the first incision to the last stitch with close surgical views and a four-stage timeline. 
+ Inspired by @RMHAnimations
+ (110K) 
+ Ambient Cosmos Odyssey 
+ Drift through a spiral galaxy, follow filaments around a void and pull back to the horizon of visible space. 
+ Inspired by @SEA
+ (783K) 
+ Speculative Ship Systems 
+ Orbit a starship, peel back its armor and follow a pulse from the core to the exhaust. 
+ Inspired by @Spacedock
+ (480K) 
+ Cinematic Ship Turntable 
+ Orbit a weathered cargo tug, duck beneath its hull and measure the gap that makes the whole design work. 
+ Inspired by @ECHenry
+ (246K) 
+ Dark Studio 3D Scale Arena 
+ Track a row of sculpted worlds from Hyperion to Ganymede, with their diameters suspended above the floor. 
+ Inspired by @globaldata1
+ (804K) 
+ Scientific Orbital & Space Simulation 
+ Follow light from an orbiting observatory to the warped image of a black hole’s disk. 
+ Inspired by @NASAGoddard
+ (1.72M) 
+ 07 · Mindset & Book Essays   9 styles   @alanbecker · @theschooloflifetv · @CGPGrey 
+ Exponential Domino Chain 
+ A steel ball tips a five-centimetre domino. The thirtieth towers over the park at 101 metres. 
+ Inspired by @Dominoeffectsimulation
+ (1.86M) 
+ Minimalist Productivity & Lever Diagram 
+ Four iron weights, one gold ball. See how a small share of the work can drive most of the results. 
+ Inspired by @BetterThanYesterday
+ (2.62M) 
+ Desktop Stickman Animation 
+ A stick figure steals the marquee tool and turns the tables on a very pushy cursor. 
+ Inspired by @alanbecker
+ (30M) 
+ Minimal Ink Mindset Essays 
+ A reader loses their place. A little red bell shows how to get it back. 
+ Inspired by @abettermind
+ (250K) 
+ Stick-Figure History Q&A 
+ The Americans came for a port. France offered an entire territory. 
+ Inspired by @HistoryMatters
+ (1.92M) 
+ Hand-Drawn Chalkboard History 
+ A raised eyebrow, a clay impression and a question the Indus Valley left us. 
+ Inspired by @OddCompass
+ (412K) 
+ Subject Map & Knowledge Poster 
+ Follow a falling apple, a curved grid and a photon across one hand-lettered map of physics. 
+ Inspired by @DomainofScience
+ (1.67M) 
+ Monochrome Stick-Figure Logic 
+ Nine pirates, three candidates and a single very important hat. 
+ Inspired by @CGPGrey
+ (6.7M) 
+ Vintage Paper-Collage Essay 
+ Six paper portraits, two quiet people and a record that keeps skipping. 
+ Inspired by @theschooloflifetv
+ (9.82M) 
+ 08 · Cinema & Visual Craft   6 styles   @TEDEd · @Tifo · Liquid Glass 
+ Iridescent Wavefield 
+ Domain-warped liquid shader resolving from organic turbulence into coherent wave interference. 
+ Swiss Grid Typography 
+ Exposed modular grid rules, International Orange slabs, and counter-sliding grotesk bands. 
+ Industrial Glitch HUD 
+ High-contrast yellow and carbon frames with chamfered type, telemetry matrices, and RGB cuts. 
+ Liquid Glass & Serif Manifesto 
+ Three turning optics bring a suspended pair of crimson and cobalt spheres into and out of focus. 
+ Storybook Paper-Cut Animation 
+ A breeze turns a dandelion's white filaments into a tiny traveler's parachute. 
+ Inspired by @TEDEd
+ (21M) 
+ 3D Sports Tactical Telestrator 
+ A winger pulls a defender wide. Freeze the play, draw the passing lane and watch the move unfold. 
+ Inspired by @Tifo
+ (1.83M) 
+ FAQ
+ Is this really 100% free with $0 image/video API cost? 
+ Yes — MIT open-source with zero subscriptions. Every frame renders deterministically in local headless Chromium ( Three.js , WebGL , Canvas , CSS3 ) and mixes locally via FFmpeg + procedural Foley + free neural edge-tts , so rendering 1080p videos costs $0 in third-party image or video API bills .
+ How does it compare to AI video models (Sora/Runway) or Remotion/Manim? 
+ AI video models garble text, hallucinate numbers, and charge per retry. Remotion & Manim require building scenes from scratch. explainer-video equips your coding agent with 132 art-directed 3D & editorial worlds plus automated readcheck overlap QA — crisp typography, accurate data, and instant re-renders.
+ Can I monetize rendered videos on YouTube (YPP) and TikTok? 
+ Yes. Rendered MP4s are 100% yours under MIT, combining bespoke scripts, custom 3D camera choreography, and original voiceover rather than recycled stock clips. Final YPP / Creator Rewards approval always depends on your overall channel and original commentary.
+ Do I need Three.js experience or a dedicated GPU? 
+ No. You pick a style ID and describe the topic; your agent writes the scene parameters, runs readcheck QA, and exports the MP4 on any modern Apple Silicon or standard laptop.
+ Does every style support both 16:9 horizontal and 9:16 vertical? 
+ Yes. All 132 templates support 16:9 (1920×1080) and 9:16 (1080×1920). The automated readcheck suite checks text bounds and collisions in both formats.
+ Community & Style Requests
+ Want a specific YouTube channel's visual style added next, or built a video with this skill? Join our Telegram Community
+ :
+ Request a YouTube Style : Drop a channel or reference video link + your niche — top community picks get built into the catalog next.
+ Get Featured : Share a clip you rendered to get showcased in this README and on @AveryRunsAI on X
+.
+ 🔔 Follow @AveryRunsAI
+ on X for step-by-step tutorials, pure-code 3D video workflows, and faceless channel growth tips. 
+ Need character-led 2D stick-figure storytelling instead of 3D & motion graphics? Explore our 11,000+ ★ sister project doorlessai/stickman-video-director 
+ ( Stickman Telegram
+).
+ License
+ Released under the MIT License
+. Free for personal and commercial use.
+ About
+ Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.
+ doorlessai.github.io/explainer-video/
+ Topics
+ agent-skills
+ claude-code
+ claude-skills
+ code-animation
+ codex
+ codex-skill
+ cursor
+ data-visualization
+ explainer-video
+ faceless-youtube
+ google-antigravity
+ manim
+ mcp-server
+ motion-graphics
+ product-launch
+ remotion
+ threejs
+ video-generation
+ webgl
+ youtube-automation
+ Resources
+ Readme
+ MIT license
+ Contributing
+ Contributing
+ Activity
+ Custom properties
+ Stars
+ 5.5k stars
+ Watchers
+ 30 watching
+ Forks
+ 872 
+ forks
+ Report repository
+ Releases
+ Packages
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

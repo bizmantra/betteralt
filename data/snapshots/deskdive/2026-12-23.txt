@@ -1,0 +1,485 @@
+#SNAPSHOT {"url":"https://github.com/lymvista/DeskDive","finalUrl":"https://github.com/lymvista/DeskDive","fetchedAt":"2026-12-23T04:33:13.368Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"37f63fe99645e8c38217431117b33f2155be07cadea20f9316a72352820acbea"}
+GitHub - lymvista/DeskDive: Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ lymvista
+ DeskDive
+ Repository navigation
+ Code
+ Issues
+ 31
+  ( 31 )
+ Pull requests
+ 26
+  ( 26 )
+ Discussions
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ DeskDive
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 625
+  ( 625
+)
+ Star 5.5k
+  ( 5.5k
+)
+ You must be signed in to star a repository
+ About
+ Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+ lymvista.github.io/DeskDive/
+ Topics
+ codex
+ computer-use
+ computer-use-agent
+ deepseek
+ desktop-agent
+ desktop-automation
+ gemini-live
+ gui-agent
+ linux
+ macos
+ mcp
+ ollama
+ openai-skydive
+ rust
+ skydive
+ skydive-alternative
+ voice-control
+ windows
+ Resources
+ Readme
+ Apache-2.0, MIT licenses found
+ Code of conduct
+ Code of conduct
+ Contributing
+ Contributing
+ Security policy
+ Security policy
+ Accessibility
+ Accessibility
+ Activity
+ Stars
+ 5.5k stars
+ Watchers
+ 23 watching
+ Forks
+ 625 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 110 Commits
+ 110 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .github
+ .github
+ THIRD_PARTY_LICENSES
+ THIRD_PARTY_LICENSES
+ assets
+ assets
+ docs
+ docs
+ engine
+ engine
+ protocols
+ protocols
+ scripts
+ scripts
+ site
+ site
+ skills/
+ deskdive
+ skills/
+ deskdive
+ src
+ src
+ tests
+ tests
+ .gitignore
+ .gitignore
+ ACCESSIBILITY.md
+ ACCESSIBILITY.md
+ CODE_OF_CONDUCT.md
+ CODE_OF_CONDUCT.md
+ CONTRIBUTING.md
+ CONTRIBUTING.md
+ Cargo.lock
+ Cargo.lock
+ Cargo.toml
+ Cargo.toml
+ GOVERNANCE.md
+ GOVERNANCE.md
+ LICENSE-APACHE
+ LICENSE-APACHE
+ LICENSE-MIT
+ LICENSE-MIT
+ NOTICE
+ NOTICE
+ README.md
+ README.md
+ README.zh-CN.md
+ README.zh-CN.md
+ SECURITY.md
+ SECURITY.md
+ build.rs
+ build.rs
+ deskdive.example.toml
+ deskdive.example.toml
+ glama.json
+ glama.json
+ llms.txt
+ llms.txt
+ View all files
+ Repository files navigation
+ README
+ Code of conduct
+ Contributing
+ Apache-2.0 license
+ MIT license
+ Security
+ Accessibility
+ More items
+ DeskDive
+ Native Rust open-source desktop control for Linux, macOS, and Windows. 
+ Any model. One ~10–14 MB binary. Instant physical takeover and local confirmation. 
+ Upgrading from v0.3? Read the v0.4.0 upgrade and architecture guide in Discussions
+. 
+ English |
+ 简体中文
+ |
+ 日本語
+ |
+ 한국어
+ |
+ Español
+ |
+ Português
+ |
+ Русский
+ Live X11 capture driving Google Chrome + Excalidraw: click-through HUD excluded from frames, explicit Confirm action? gate on canvas reset, 10.74 ms Stop ack, and 15.89 ms Cancel ack. 
+ DeskDive gives any AI model (or existing coding agent) low-latency screen observation, pointer/keyboard control, and click-through overlays with no Electron shell and no CUDA requirement. Physical mouse or keyboard input pauses execution immediately, and risky actions wait for a local Confirm click that external MCP clients cannot approve or bypass.
+ Install
+ Set up with your coding agent
+ Paste this into Claude Code, Codex, OpenCode, or Cursor (or add the skill directly with npx skills add lymvista/DeskDive ):
+ Read https://raw.githubusercontent.com/lymvista/DeskDive/main/skills/deskdive/SKILL.md and set up DeskDive for me. Install the binary, run `deskdive doctor --json`, and register it with `deskdive connect <claude-code|codex|opencode|cursor|antigravity>` without changing existing providers or environment variables.
+ Install directly
+ #
+ Linux or macOS (Linux release archives include Wayland support)
+curl -fsSL https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.sh |
+ sh
+ #
+ From source (Rust 1.89+; add --features wayland on Linux)
+cargo install --locked --git https://github.com/lymvista/DeskDive 
+ #
+ Windows (PowerShell)
+irm https: //
+ raw.githubusercontent.com
+ /
+lymvista /
+DeskDive /
+main /
+scripts /
+install.ps1 |
+ iex 
+ Official prebuilt binaries and SHA256SUMS are published only on GitHub Releases
+ and indexed at lymvista.github.io/DeskDive
+. Third-party download websites and community packages are unaffiliated and may point to older releases; verify downloads against the release SHA256SUMS before running them.
+ Direct v0.4.2 release downloads and first-run platform notes 
+ Platform
+ Archive ( SHA256SUMS alongside)
+ Target triple
+ Windows x64
+ deskdive-x86_64-pc-windows-msvc.zip 
+ x86_64-pc-windows-msvc 
+ macOS Apple Silicon
+ deskdive-aarch64-apple-darwin.tar.gz 
+ aarch64-apple-darwin 
+ macOS Intel
+ deskdive-x86_64-apple-darwin.tar.gz 
+ x86_64-apple-darwin 
+ Linux x86_64
+ deskdive-x86_64-unknown-linux-gnu.tar.gz 
+ x86_64-unknown-linux-gnu 
+ Linux ARM64
+ deskdive-aarch64-unknown-linux-gnu.tar.gz 
+ aarch64-unknown-linux-gnu 
+ Windows : Binaries are not Authenticode-signed yet. Verify against SHA256SUMS 
+ and click More info -> Run anyway if SmartScreen prompts.
+ macOS : Clear quarantine ( xattr -d com.apple.quarantine "$(command -v deskdive)" ) after checking SHA256SUMS , then grant Screen Recording and Accessibility. See docs/macos.md
+.
+ Linux X11 / Wayland : Release archives include --features wayland and target GLIBC 2.39 (Ubuntu 24.04). KDE Plasma users should run deskdive register once. See docs/wayland.md
+.
+ Usage
+ Mode
+ Start command
+ Description
+ Standalone 
+ deskdive ui 
+ deskdive run --text-only 
+ 3-step first-run wizard, 8 UI languages (incl. German & Russian), 4-view terminal console ( Live , Models , Activity , System ), optional local screen recording, voice or text sessions.
+ Coding agent MCP 
+ deskdive connect claude-code 
+ Also: codex , opencode , cursor , antigravity 
+ Registers deskdive mcp without changing existing providers (6 tools: desktop_observe , desktop_act , overlay_annotate , session_status , session_resume , session_stop ).
+ CLI & local ACP 
+ deskdive doctor --json 
+ deskdive uplink list 
+ 19 commands with --json ( provider , credential , daemon , session , record , memory , usage , history ) plus local ACP uplinks for qwen , gemini , claude-agent-acp , codex-acp , and qodercli .
+ Full walkthroughs and examples live in docs/cli-and-tui.md
+ and docs/configuration.md
+. To inspect your machine without API keys, run deskdive doctor --json or deskdive self-check .
+ Architecture
+ DeskDive is split into four layers: entry points ( ui , cli , mcp , uplink , native HUD/tray), a single-writer resident daemon with local safety gating, a 5-role inference router ( Speech , Brain , Decide , Motor , Verify , where only Brain is required and default motor/verify run with zero CUDA), and four unified desktop backends ( X11 , Wayland , macOS , Windows ). See docs/architecture.md
+ and the v0.4.0 architecture note
+.
+ Safety and data boundary
+ Physical takeover : Moving your mouse past deadband or pressing any key pauses automation immediately and releases held inputs.
+ Instant stop : Double Escape or clicking HUD Stop halts the session right away.
+ Local Confirm gate : Risky actions pause until you click Confirm on the local desktop overlay. MCP callers and synthetic events cannot approve it. When a Wayland pointer backend cannot verify physical input origin, confirmation cards return Unavailable .
+ HUD exclusion : DeskDive omits its own floating overlay from screenshot frames.
+ Mode
+ Data leaving the machine
+ Destination
+ doctor / self-check / bench 
+ None (TCP check only for configured endpoints)
+ Local machine
+ Local Ollama + Whisper + direct / os 
+ None
+ 127.0.0.1 / your LAN
+ Turn-based API ( DeepSeek , OpenAI-compat, Anthropic)
+ HUD-excluded screenshots + prompt text
+ Configured endpoint
+ Live voice + screen ( Gemini 4 Live , Qwen Omni )
+ Microphone audio + periodic frames
+ Configured realtime API
+ DeskDive vs OpenAI Skydive
+ Dimension
+ DeskDive
+ OpenAI Skydive
+ License 
+ MIT OR Apache-2.0 
+ Proprietary
+ Models 
+ Any model across 5 swappable roles
+ OpenAI models only
+ Platforms 
+ Linux (X11 & Wayland), macOS, Windows
+ macOS & Windows ChatGPT app (no Linux)
+ Distribution & cost 
+ Single ~10–14 MB binary; $0 local or BYO keys
+ ChatGPT Pro ( $100–$500/mo ) or Business Premium ( $125/mo ); Plus / Business Standard 1 hr/wk promo until Jan 2, 2027
+ Interfaces 
+ TUI (8 languages), 19-command CLI ( --json ), MCP, local ACP
+ Consumer desktop UI
+ Comparison details as of December 20, 2026. 
+ Verified across 4 desktop environments
+ Environment
+ Binary size
+ Measured highlights
+ Support scope
+ Linux X11 
+ 13.8 MiB 
+ 5.74 ms 1080p capture, 10.74 ms Stop ack, 24.83 ms Dexter pointer
+ Full capture, input, HUD, and confirmation; GPU workers optional
+ Linux Wayland 
+ 13.8 MiB 
+ KWin ScreenShot2 21.24 ms , Sway live scale 1.0 <-> 1.5 
+ Built into Linux releases; confirmation stays fail-closed where physical origin is unavailable ( --session x11 uses XWayland)
+ macOS Apple Silicon 
+ 10.2 MiB 
+ 5.57–10.63 ms p50 takeover release across 5 cases (Apple M4)
+ Clear quarantine and grant Screen Recording + Accessibility
+ Windows 10/11 
+ 11.4 MiB 
+ Layered HUD ( 100% / 150% DPI), tray recovery, ~872 ms daemon start from TUI
+ Simultaneous mixed-DPI multi-monitor scoped for v0.4.x 
+ Complete methodology, Decider benchmarks, and platform notes live in docs/benchmarks.md
+.
+ Documentation and community
+ Guides : Architecture
+ · Configuration ( v1 & v0.3 migration)
+ · CLI, TUI & ACP
+ · Benchmarks & notes
+ · macOS
+ · Wayland & X11
+ Web & AI index : Website
+ · v0.4.0 Architecture Note (7 languages)
+ · llms.txt 
+ · SKILL.md 
+ Community & governance : Discussions
+ · CONTRIBUTING.md
+ · GOVERNANCE.md
+ · CODE_OF_CONDUCT.md
+ · ACCESSIBILITY.md
+ · SECURITY.md
+ · Code signing policy
+ · NOTICE
+ · MIT 
+ OR Apache-2.0 
+ About
+ Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+ lymvista.github.io/DeskDive/
+ Topics
+ codex
+ computer-use
+ computer-use-agent
+ deepseek
+ desktop-agent
+ desktop-automation
+ gemini-live
+ gui-agent
+ linux
+ macos
+ mcp
+ ollama
+ openai-skydive
+ rust
+ skydive
+ skydive-alternative
+ voice-control
+ windows
+ Resources
+ Readme
+ Apache-2.0, MIT licenses found
+ Code of conduct
+ Code of conduct
+ Contributing
+ Contributing
+ Security policy
+ Security policy
+ Accessibility
+ Accessibility
+ Activity
+ Stars
+ 5.5k stars
+ Watchers
+ 23 watching
+ Forks
+ 625 
+ forks
+ Report repository
+ Releases
+ Packages
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

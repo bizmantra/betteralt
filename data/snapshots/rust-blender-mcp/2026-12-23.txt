@@ -1,0 +1,331 @@
+#SNAPSHOT {"url":"https://github.com/EL4CTEO/rust-blender-mcp","finalUrl":"https://github.com/EL4CTEO/rust-blender-mcp","fetchedAt":"2026-12-23T04:33:14.650Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"5fe0f885393f548853c869a98f2e9ebf211b72633386341a4caf34687a3e5874"}
+GitHub - EL4CTEO/rust-blender-mcp: Blender MCP, in Rust. 20x faster tool calls. · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ EL4CTEO
+ rust-blender-mcp
+ Repository navigation
+ Code
+ Issues
+ Pull requests
+ 1
+  ( 1 )
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ rust-blender-mcp
+ Public
+ Sponsor
+ Notifications
+ You must be signed in to change notification settings
+ Fork 130
+  ( 130
+)
+ Star 1.7k
+  ( 1.7k
+)
+ You must be signed in to star a repository
+ About
+ Blender MCP, in Rust. 20x faster tool calls.
+ Topics
+ 3d
+ 3d-modeling
+ ai-agents
+ blender
+ blender-addon
+ claude
+ claude-code
+ gamedev
+ llm
+ mcp
+ mcp-server
+ model-context-protocol
+ pyo3
+ rendering
+ rust
+ Resources
+ Readme
+ Apache-2.0 license
+ Activity
+ Stars
+ 1.7k stars
+ Watchers
+ 9 watching
+ Forks
+ 130 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 135 Commits
+ 135 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .github/
+ workflows
+ .github/
+ workflows
+ crates
+ crates
+ docs
+ docs
+ npm
+ npm
+ .gitattributes
+ .gitattributes
+ .gitignore
+ .gitignore
+ CHANGELOG.md
+ CHANGELOG.md
+ Cargo.lock
+ Cargo.lock
+ Cargo.toml
+ Cargo.toml
+ LICENSE
+ LICENSE
+ README.md
+ README.md
+ View all files
+ Repository files navigation
+ README
+ Apache-2.0 license
+ More items
+ Blender MCP, in Rust. 30x faster tool calls. 
+ 21 typed tools for modelling, materials, UVs, baking, animation, rendering and export, so the model rarely has to write Python. batch runs up to 200 of them in one round trip, all or nothing.
+ Every change is a transaction : one undo step, a diff of the scene in the reply, and a rollback if it fails.
+ It renders : any pass, several cameras or saved viewpoints into one folder, in the background with progress and cancel, and every output checked before it counts.
+ It can see : one image with labelled angles, the camera, the viewport, wireframe, clay, face orientation, material or UV diagnostics, a zoomed crop, a texture, or a difference between two images.
+ Safe by default : Python runs under a guarded policy, or not at all with --exec off .
+ Windows, Linux and macOS. Blender 4.2 or newer.
+ Speed
+ Measured against mcp-for-blender
+ 2.4.1 with both servers on the same Blender 5.3 (Windows 11). Reproduce it with docs/bench.mjs 
+; the chart is drawn by docs/speed_chart.py 
+. Startup, scripts, scene reads and building were re-measured for this release on a headless Blender; the screenshot and Python server rows are from the earlier run.
+ Install
+ Rust Blender MCP works best with the latest stable Blender release.
+ npm install -g @el4cteo/rust-blender-mcp #
+ or: cargo install rust-blender-mcp
+rust-blender-mcp install #
+ adds the extension to Blender
+claude mcp add --scope user blender -- rust-blender-mcp 
+ cargo install builds the server only: on first use it downloads the bridge of the same version from the GitHub release and loads it only if its SHA-256 matches.
+ Sketchfab and Poly Pizza need your own key: add it in Blender under MCP > Model Libraries (sidebar, N ). Poly Haven needs none.
+ Any other client: {"mcpServers": {"blender": {"command": "rust-blender-mcp"}}} .
+ Open Blender and ask for something. rust-blender-mcp doctor checks the whole chain.
+In Blender, open the 3D Viewport sidebar with N and select MCP to see
+the bridge status, connected clients, and Blender PID.
+ Tools
+ See
+ scene inspect (datablocks, the Blender API, mesh data) look measure (distances, rays, sections and mesh checks)
+ Build
+ object modifier mesh_edit (and raw geometry) set 
+ Shade
+ material nodes uv bake assets (Poly Haven, Sketchfab, Poly Pizza)
+ Animate and render
+ animate stage render 
+ Files and sessions
+ file (open, save, export, import, validate) undo session 
+ Anything else
+ exec (Python, as a transaction) batch (many calls, one undo step)
+ Also four prompts ( game_asset , product_render , print_ready , review_scene ) and three resources ( blender://scene , blender://file , blender://instances ).
+ Options
+ Flag
+ Env
+ --exec off|guarded|full 
+ BMCP_EXEC 
+ What scripts may do (default guarded )
+ --read-only 
+ BMCP_READ_ONLY 
+ Refuse anything that changes the scene or writes files
+ --blender <path> 
+ BLENDER_PATH 
+ Blender executable to use
+ --pid <n> 
+ Talk only to this Blender process
+ --factory-startup 
+ BMCP_FACTORY_STARTUP 
+ Start the Blenders this server launches without user add-ons or startup file
+ --connect <host:port> 
+ BMCP_CONNECT 
+ Talk to a remote bridge over TCP instead of local instances
+ --token <token> 
+ BMCP_TOKEN 
+ Token of that remote bridge (the token field of its instance file)
+ --tcp-listen <host:port> 
+ BMCP_TCP_LISTEN 
+ Make launched Blenders also listen on TCP (port 0 picks a free one)
+ --sketchfab-token <token> 
+ BMCP_SKETCHFAB_TOKEN 
+ Sketchfab API token
+, to import Sketchfab models (search works without it)
+ --polypizza-key <key> 
+ BMCP_POLYPIZZA_KEY 
+ Poly Pizza API key
+, to search and import Poly Pizza models
+ Remote Blender
+ The bridge only listens on a local socket unless Blender starts with BMCP_TCP_LISTEN set, e.g. BMCP_TCP_LISTEN=127.0.0.1:19876 blender . It then also accepts TCP connections with the same framing and token handshake, and writes the bound address ( tcp ) next to the token in its instance file ( rust-blender-mcp instances shows it). Keep it on a loopback address and reach it through an SSH tunnel: the token is the only protection and travels unencrypted.
+ ssh -N -L 19876:127.0.0.1:19876 render-box &
+rust-blender-mcp --connect 127.0.0.1:19876 --token <
+token from the instance file >
+ Build
+ cargo build --release
+cargo test
+cargo test
+ --release -p rust-blender-mcp --test e2e -- --ignored #
+ needs Blender
+ Star history
+ License
+ Apache-2.0. Not affiliated with the Blender Foundation; Blender is a trademark of the Blender Foundation.
+ About
+ Blender MCP, in Rust. 20x faster tool calls.
+ Topics
+ 3d
+ 3d-modeling
+ ai-agents
+ blender
+ blender-addon
+ claude
+ claude-code
+ gamedev
+ llm
+ mcp
+ mcp-server
+ model-context-protocol
+ pyo3
+ rendering
+ rust
+ Resources
+ Readme
+ Apache-2.0 license
+ Activity
+ Stars
+ 1.7k stars
+ Watchers
+ 9 watching
+ Forks
+ 130 
+ forks
+ Report repository
+ Releases
+ Sponsor this project
+ Packages
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.
