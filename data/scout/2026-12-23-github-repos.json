@@ -1,200 +1,100 @@
 [
   {
     "repo": "https://github.com/lymvista/DeskDive",
-    "fullName": "lymvista/DeskDive",
-    "stars": 5526,
+    "stars": 5525,
     "spdx": "Apache-2.0",
     "archived": false,
-    "lastCommit": "2026-12-23T02:40:52Z",
-    "homepage": "https://lymvista.github.io/DeskDive/",
-    "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-    "createdAt": "2026-12-15T09:45:49Z"
-  },
-  {
-    "repo": "https://github.com/nexu-io/opentv",
-    "fullName": "nexu-io/opentv",
-    "stars": 2242,
-    "spdx": "Apache-2.0",
-    "archived": false,
-    "lastCommit": "2026-12-23T03:20:06Z",
-    "homepage": "",
-    "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, \u7ea2\u679c & TikTok.",
-    "createdAt": "2026-12-14T16:35:31Z"
-  },
-  {
-    "repo": "https://github.com/web-casa/divemakeup",
-    "fullName": "web-casa/divemakeup",
-    "stars": 1353,
-    "spdx": "Apache-2.0",
-    "archived": false,
-    "lastCommit": "2026-12-23T02:35:11Z",
-    "homepage": "https://dive.makeup",
-    "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-    "createdAt": "2026-12-17T04:27:51Z"
-  },
-  {
-    "repo": "https://github.com/future-agi/omega",
-    "fullName": "future-agi/omega",
-    "stars": 2845,
-    "spdx": "Apache-2.0",
-    "archived": false,
-    "lastCommit": "2026-12-22T13:10:17Z",
-    "homepage": "https://futureagi.com",
-    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-    "createdAt": "2026-12-10T07:24:56Z"
+    "lastCommit": "2026-12-23T02:40:52Z"
   },
   {
     "repo": "https://github.com/doorlessai/explainer-video",
-    "fullName": "doorlessai/explainer-video",
     "stars": 5471,
     "spdx": "MIT",
     "archived": false,
-    "lastCommit": "2026-12-20T11:40:13Z",
-    "homepage": "https://doorlessai.github.io/explainer-video/",
-    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code \u2014 $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-    "createdAt": "2026-12-06T11:32:02Z"
-  },
-  {
-    "repo": "https://github.com/51bodila/all-uncensored-ai",
-    "fullName": "51bodila/all-uncensored-ai",
-    "stars": 8430,
-    "spdx": "MIT",
-    "archived": false,
-    "lastCommit": "2026-12-21T07:18:01Z",
-    "homepage": "https://0xcodila.com/uncensored-ai/",
-    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "createdAt": "2026-12-10T16:25:28Z"
+    "lastCommit": "2026-12-20T11:40:13Z"
   },
   {
     "repo": "https://github.com/Bndrwe/bob",
-    "fullName": "Bndrwe/bob",
-    "stars": 3126,
+    "stars": 3125,
     "spdx": "MIT",
     "archived": false,
-    "lastCommit": "2026-12-22T14:05:08Z",
-    "homepage": "https://github.com/bndrwe/bob/releases/latest",
-    "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-    "createdAt": "2026-12-18T20:56:48Z"
+    "lastCommit": "2026-12-22T14:05:08Z"
   },
   {
-    "repo": "https://github.com/gogoymh/ontology-anything",
-    "fullName": "gogoymh/ontology-anything",
-    "stars": 1806,
+    "repo": "https://github.com/codeWithNitish01/OpenUltron",
+    "stars": 3153,
     "spdx": "Apache-2.0",
     "archived": false,
-    "lastCommit": "2026-12-22T14:36:16Z",
-    "homepage": "https://goyodrive.com/",
-    "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance \u2014 stateless Rust CLI, HTTP & gRPC engine.",
-    "createdAt": "2026-12-06T03:33:08Z"
+    "lastCommit": "2026-12-23T01:54:55Z"
   },
   {
-    "repo": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "fullName": "EL4CTEO/rust-blender-mcp",
-    "stars": 1707,
-    "spdx": "Apache-2.0",
-    "archived": false,
-    "lastCommit": "2026-12-23T00:38:18Z",
-    "homepage": "",
-    "description": "Blender MCP, in Rust. 20x faster tool calls.",
-    "createdAt": "2026-12-03T19:33:16Z"
-  },
-  {
-    "repo": "https://github.com/jd-opensource/AnyDive",
-    "fullName": "jd-opensource/AnyDive",
-    "stars": 748,
-    "spdx": "Apache-2.0",
-    "archived": false,
-    "lastCommit": "2026-12-22T12:19:39Z",
-    "homepage": "",
-    "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
-    "createdAt": "2026-12-17T05:47:05Z"
-  },
-  {
-    "repo": "https://github.com/day50-dev/unrefuse",
-    "fullName": "day50-dev/unrefuse",
-    "stars": 65,
-    "spdx": "NOASSERTION",
-    "archived": false,
-    "lastCommit": "2026-12-22T11:07:31Z",
-    "homepage": "",
-    "description": "Pi, Claude Code and OpenCode plugin that automates switching when you hit refusals, with an optional confirmation. ",
-    "createdAt": "2026-12-22T02:52:26Z"
-  },
-  {
-    "repo": "https://github.com/yazinsai/localgpt",
-    "fullName": "yazinsai/localgpt",
-    "stars": 67,
+    "repo": "https://github.com/erkamyaman/sleepytoken",
+    "stars": 2544,
     "spdx": "MIT",
     "archived": false,
-    "lastCommit": "2026-12-19T04:31:02Z",
-    "homepage": "",
-    "description": "Chat with your own LLM on iOS and Android. Run Ollama, llama.cpp, LM Studio or vLLM on your computer and connect by QR code or server URL.",
-    "createdAt": "2026-12-15T05:25:36Z"
+    "lastCommit": "2026-12-21T07:13:58Z"
+  },
+  {
+    "repo": "https://github.com/nexu-io/opentv",
+    "stars": 2242,
+    "spdx": "Apache-2.0",
+    "archived": false,
+    "lastCommit": "2026-12-23T03:20:06Z"
+  },
+  {
+    "repo": "https://github.com/chen9965/shift",
+    "stars": 1408,
+    "spdx": "MIT",
+    "archived": false,
+    "lastCommit": "2026-12-22T18:46:03Z"
+  },
+  {
+    "repo": "https://github.com/JJordan0C/owlr-ai",
+    "stars": 1207,
+    "spdx": "MIT",
+    "archived": false,
+    "lastCommit": "2026-12-22T21:00:32Z"
+  },
+  {
+    "repo": "https://github.com/StanislavV01/pdfctx",
+    "stars": 1111,
+    "spdx": "MIT",
+    "archived": false,
+    "lastCommit": "2026-12-14T21:31:20Z"
+  },
+  {
+    "repo": "https://github.com/lumtekvn/lumreels",
+    "stars": 985,
+    "spdx": "MIT",
+    "archived": false,
+    "lastCommit": "2026-12-22T18:51:57Z"
+  },
+  {
+    "repo": "https://github.com/naklecha/caramel-2",
+    "stars": 847,
+    "spdx": "Apache-2.0",
+    "archived": false,
+    "lastCommit": "2026-12-16T02:50:26Z"
   },
   {
     "repo": "https://github.com/V3sr/chonk.cpp",
-    "fullName": "V3sr/chonk.cpp",
     "stars": 335,
     "spdx": "MIT",
     "archived": false,
-    "lastCommit": "2026-12-22T20:24:34Z",
-    "homepage": "",
-    "description": "CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference.",
-    "createdAt": "2026-12-18T10:16:36Z"
+    "lastCommit": "2026-12-22T20:24:34Z"
   },
   {
-    "repo": "https://github.com/PycKamil/skyfall",
-    "fullName": "PycKamil/skyfall",
-    "stars": 407,
+    "repo": "https://github.com/garrytan/gstack",
+    "stars": 145455,
     "spdx": "MIT",
     "archived": false,
-    "lastCommit": "2026-12-22T23:14:59Z",
-    "homepage": "https://skyfallmac.github.io/",
-    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-    "createdAt": "2026-12-19T22:45:06Z"
+    "lastCommit": "2026-12-23T04:26:36Z"
   },
   {
-    "repo": "https://github.com/AryaBandhu/jiwa",
-    "fullName": "AryaBandhu/jiwa",
-    "stars": 438,
-    "spdx": "MIT",
-    "archived": false,
-    "lastCommit": "2026-12-20T19:45:53Z",
-    "homepage": "https://www.instagram.com/aru_code/",
-    "description": "Just say \u201cHey Jiwa.\u201d An open-source ChatGPT Skydive alternative for Windows and Mac. Open apps, click buttons and arrange windows by voice in Hindi, English or Hinglish.",
-    "createdAt": "2026-12-17T15:25:17Z"
-  },
-  {
-    "repo": "https://github.com/xzx34/PaperDraw",
-    "fullName": "xzx34/PaperDraw",
-    "stars": 1097,
+    "repo": "https://github.com/Graphify-Labs/graphify",
+    "stars": 164090,
     "spdx": "Apache-2.0",
     "archived": false,
-    "lastCommit": "2026-12-23T01:32:10Z",
-    "homepage": "",
-    "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
-    "createdAt": "2026-12-16T21:50:17Z"
-  },
-  {
-    "repo": "https://github.com/Kilo-Org/kilocode",
-    "fullName": "Kilo-Org/kilocode",
-    "stars": 28381,
-    "spdx": "MIT",
-    "archived": false,
-    "lastCommit": "2026-12-23T02:34:00Z",
-    "homepage": "https://kilo.ai/",
-    "description": "Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.",
-    "createdAt": "2025-03-10T15:34:26Z"
-  },
-  {
-    "repo": "https://github.com/ItzCrazyKns/Vane",
-    "fullName": "ItzCrazyKns/Vane",
-    "stars": 38640,
-    "spdx": "MIT",
-    "archived": false,
-    "lastCommit": "2026-12-01T18:45:16Z",
-    "homepage": "",
-    "description": "Vane is an AI-powered answering engine.",
-    "createdAt": "2024-04-09T10:51:32Z"
+    "lastCommit": "2026-12-20T21:13:18Z"
   }
 ]

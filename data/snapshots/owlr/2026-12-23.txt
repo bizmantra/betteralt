@@ -1,0 +1,414 @@
+#SNAPSHOT {"url":"https://github.com/JJordan0C/owlr-ai","finalUrl":"https://github.com/JJordan0C/owlr-ai","fetchedAt":"2026-12-23T04:35:05.628Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"ffff2bbcfff686dc47952acf7fdc6c39a04bb1397b9f84e6813aa965d289e670"}
+GitHub - JJordan0C/owlr-ai: Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt. · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ JJordan0C
+ owlr-ai
+ Repository navigation
+ Code
+ Issues
+ 19
+  ( 19 )
+ Pull requests
+ 6
+  ( 6 )
+ Discussions
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ owlr-ai
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 48
+  ( 48
+)
+ Star 1.2k
+  ( 1.2k
+)
+ You must be signed in to star a repository
+ About
+ Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.
+ open-vsx.org/extension/JJordan0C/owlr
+ Topics
+ ai-agents
+ ai-coding
+ claude-code
+ codex
+ coding-agents
+ developer-tools
+ rust
+ vscode
+ vscode-extension
+ Resources
+ Readme
+ MIT license
+ Code of conduct
+ Code of conduct
+ Contributing
+ Contributing
+ Security policy
+ Security policy
+ Accessibility
+ Accessibility
+ Activity
+ Stars
+ 1.2k stars
+ Watchers
+ 3 watching
+ Forks
+ 48 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 82 Commits
+ 82 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .github
+ .github
+ docs
+ docs
+ installer
+ installer
+ plugins/
+ claude-code
+ plugins/
+ claude-code
+ skills
+ skills
+ src
+ src
+ tests
+ tests
+ vscode
+ vscode
+ .gitignore
+ .gitignore
+ ACCESSIBILITY.md
+ ACCESSIBILITY.md
+ AGENTS.md
+ AGENTS.md
+ CLAUDE.md
+ CLAUDE.md
+ CODE_OF_CONDUCT.md
+ CODE_OF_CONDUCT.md
+ CONTRIBUTING.md
+ CONTRIBUTING.md
+ Cargo.lock
+ Cargo.lock
+ Cargo.toml
+ Cargo.toml
+ LICENSE
+ LICENSE
+ README.md
+ README.md
+ SECURITY.md
+ SECURITY.md
+ View all files
+ Repository files navigation
+ README
+ Code of conduct
+ Contributing
+ MIT license
+ Security
+ Accessibility
+ More items
+ owlr
+ Watch your agent use your editor, and see the map of what it builds. 
+ For Claude Code, Codex and Gemini in VS Code, Cursor and Antigravity IDE.
+ Quick start
+ ·
+ Documentation
+ ·
+ Discussions
+ ·
+ Changelog
+ ·
+ Contributing
+ owlr started with one question: what is the agent doing in my editor right
+now? It shows you. The files the agent reads open at the lines it reads, its
+edits are typed out live behind a cursor with its name, and its shell commands
+run in a terminal tab you can see.
+ Agents write most of the code now, and we are told our job is to keep a clear
+map of the project. So where is that map? owlr draws it from your
+repository: components, pages, HTTP routes, the database and the calls that
+connect them. While the agent works, the map lights up what it reads and
+changes, right beside the code it is writing. Every prompt leaves a structural
+diff you can review.
+ What you get
+ Watch the agent use your editor. Set Follow to Auto and each file
+the agent reads or edits opens in your IDE. Edits are replayed as they happen,
+with a cursor tagged with the agent's name: orange for Claude Code, blue for
+Codex. With Claude Code the text appears while the model is still generating
+it. Pause the replay, speed it up or skip to the result.
+ A map of the real project. Project Map builds a local, deterministic view
+of the repository: components and modules, pages and the links between them,
+HTTP routes and the client calls that reach them, tables and relations. A
+one-time AI-Assisted Scan confirms the technologies and conventions. Every scan
+after that runs on your machine.
+ See what the agent touches. Live Impact colours the cards an agent
+reads and changes, one colour per agent, and marks the files that may depend on
+them. With Follow on Auto , each file opens beside the map, so you see
+the structure and the code change together.
+ Review what each prompt did. Every prompt becomes one group in Last AI
+Changes , linked to the commit that contains it. Its Structure node sums
+up what the prompt did to the architecture, for example +1 table, +3 routes, +1 page . Pick the prompt on the map to see additions in green, changes in
+yellow and removals in red.
+ Agent commands you can see. owlr run executes the agent's shell commands
+in a visible terminal tab, in VS Code or in Windows Terminal when the editor is
+closed, and returns the exit code to the agent.
+ Local by default. Agent hooks talk to the editor over 127.0.0.1 ,
+authenticated with HMAC. Scans, snapshots and diffs run locally and never enter
+the agent's context. Only an AI-Assisted Scan that you start sends metadata,
+filtered documentation excerpts and code structure to your agent's provider.
+ Quick start
+ Install Owlr AI from the
+ VS Code Marketplace
+,
+or from Open VSX
+ for
+Cursor, Antigravity IDE, Windsurf and VSCodium:
+ code --
+ install-extension
+ JJordan0C.owlr 
+ Open a trusted project and choose Install & Set Up Agents when the
+extension asks. It installs the owlr CLI and runs owlr init , which adds
+Owlr's hooks and skill to the agents you select. Setup
+covers each platform, Codex hook review, Gemini and Antigravity.
+ Run Owlr AI: Scan Project . Choose Codex , Claude Code or
+ Gemini . The map shows how Owlr will contact each agent
+and explains why an unavailable option is disabled.
+In Antigravity IDE, Owlr can use the Google extension's local backend
+without a separate CLI installation. Choose the Gemini model in Owlr.
+The first scan asks your agent to confirm the repository's technologies
+and conventions. It can use substantial tokens, so check Review input 
+before you start it. Later scans are local.
+ Click Owlr AI (Off) in the status bar and choose Auto . Open the map,
+turn on Live Impact and start a new agent session in the folder.
+ Run owlr status in the project to check the editor connection and agent setup.
+ Works with
+ Agents: Claude Code, Codex (CLI and Desktop) and Gemini CLI, plus Gemini
+edit tracking in Antigravity Desktop.
+ Editors: VS Code, Cursor and Antigravity IDE, plus Windsurf and VSCodium
+through Open VSX.
+ Platforms: macOS (Apple Silicon and Intel), Linux x64, ARM64 and ARMv7,
+Alpine and Windows x64. The standalone terminal needs Windows Terminal.
+ Map scanners: TypeScript and JavaScript (Next.js, NestJS, Express, Koa,
+Hono, Fastify), Python (FastAPI), Dart and Flutter, Go, Spring, Axum, Actix
+Web, Prisma, SQL and CQL. See all sources
+.
+ The CLI at a glance
+ owlr status #
+ watch settings, editor connection, agent setup
+owlr map --
+out before.json #
+ structural snapshot of the repository
+owlr map diff before.json after.json #
+ what a change did to the structure
+owlr map --
+format mermaid >
+ MAP.md #
+ the map as Mermaid diagrams
+owlr run '
+cargo test '
+ #
+ an agent command in a visible terminal
+owlr read src /
+main.rs 10
+ 40
+ #
+ print lines and highlight them in the editor
+owlr selection #
+ the current VS Code selection as JSON
+ The CLI reference
+ lists every command.
+ Documentation
+ Page
+ What it covers
+ Setup
+ Installing the CLI, agent setup and preferences, the Windows installer, Antigravity Desktop.
+ Project Map
+ The first scan, views, Live Impact, change review, scanners and configuration.
+ Follow agents
+ Follow modes, live writing, Codex previews, typing speed, Send to, Collect Open Tabs.
+ Agent terminals
+ owlr run in VS Code and Windows Terminal, RTK output filtering.
+ CLI reference
+ Every command and its options.
+ How owlr works
+ The listener protocol, hook events for other agents, the extension's modules.
+ Development
+ Building from source, tests, Marketplace packages and releases.
+ Community
+ Ask questions and share ideas in
+ Discussions
+. Report bugs
+and request scanners or features in
+ Issues
+. General feedback goes in
+ #1
+. Before you open a pull
+request, read the contribution guide
+.
+ Contributors
+ Thanks to everyone who has made owlr better:
+ Star history
+ If owlr helps you see what your agents do, a ⭐ helps others find it.
+ License
+ MIT
+ About
+ Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.
+ open-vsx.org/extension/JJordan0C/owlr
+ Topics
+ ai-agents
+ ai-coding
+ claude-code
+ codex
+ coding-agents
+ developer-tools
+ rust
+ vscode
+ vscode-extension
+ Resources
+ Readme
+ MIT license
+ Code of conduct
+ Code of conduct
+ Contributing
+ Contributing
+ Security policy
+ Security policy
+ Accessibility
+ Accessibility
+ Activity
+ Stars
+ 1.2k stars
+ Watchers
+ 3 watching
+ Forks
+ 48 
+ forks
+ Report repository
+ Releases
+ Packages
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

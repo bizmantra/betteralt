@@ -1,0 +1,470 @@
+#SNAPSHOT {"url":"https://graphify.com/pricing","finalUrl":"https://graphify.com/pricing","fetchedAt":"2026-12-23T04:35:02.794Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"fc671a6f44df46fbe161189f62c310193536c831b91b1a66f890b5c17adae310"}
+Pricing · Free, Pro, Teams, or Enterprise · Graphify 
+ Skip to content
+ Product
+ Developers
+ Playground
+ Enterprise
+ Pricing
+ Community
+ Resources
+164.1k
+ Log in
+ Get started
+ Pro has the full context.
+ Your agents do better work when they see everything you’ve built.
+ Monthly
+ Quarterly Save 20%
+ Annual Save 30%
+ Save 30% with annual billing
+ Free
+ For trying Graphify
+ $0
+ per month
+for one developer
+ Get started
+ Includes
+3 repositories
+Context up to 25,000 nodes
+10 PR reviews per month
+1 repository wiki
+Code Insights
+ Pro Recommended
+ For individual developers
+ $10
+ $10
+ per month
+billed yearly
+ Try free for 14 days , Pro
+ Everything in Free, plus
+Unlimited repositories
+Unlimited context size
+400 PR reviews per day
+Wikis for every repository
+Context from Google Drive
+ Teams
+ For teams building together
+ $20
+ $20
+ per seat/month
+billed yearly
+ Try free for 14 days , Teams
+ Everything in Pro, plus
+Shared context
+700 PR reviews per day
+Team Digest and Agent Radar
+Multiple branch indexing
+Dedicated Slack channel
+ Enterprise
+ For self-hosting in your cloud
+ Custom
+ Talk to us
+ Enterprise includes
+Self-hosted in your cloud
+Code and business knowledge
+Infrastructure intelligence
+SSO (OIDC) and roles
+Audit log
+ Teams requires at least 2 seats. Launch price for the first 100 teams, then $28 per seat/month. Startups pay half.
+ Used by engineers at ambitious companies.
+ Pro takes the lid off.
+ Free is a good start. Pro sees all of your code.
+ Free
+ Pro
+ Repositories Free: 
+3 Pro: 
+Unlimited 
+ Context size Free: 
+25,000 nodes Pro: 
+Unlimited 
+ PR reviews Free: 
+10 / month Pro: 
+400 / day 
+ Try free for 14 days
+ Compare plans
+ Free
+ Free 
+ Free Pro Teams Enterprise 
+ $0 per month
+ Get started
+ Pro
+ Pro 
+ Free Pro Teams Enterprise 
+ $10 per month
+ Try free for 14 days
+ , Pro
+ Teams
+ $20 per seat /month
+ Try free for 14 days
+ , Teams
+ Enterprise
+ Custom 
+ Talk to us
+ Your code
+ Repositories
+ 3
+ Unlimited
+ Unlimited
+ Unlimited
+ Context size
+ 25k nodes
+ Unlimited
+ Unlimited
+ Unlimited
+ Code Insights
+ Included
+ Included
+ Included
+ Included
+ Repository wikis
+ 1
+ Unlimited
+ Unlimited
+ Unlimited
+ Deep reading of your docs
+ Not included
+ Included
+ Included
+ Custom
+ Early-access connectors
+ Not included
+ Included
+ Included
+ Custom
+ Multiple branch indexing
+ Not included
+ Not included
+ Included
+ Included
+ Pull requests
+ PR reviews
+ 10 / month
+ 400 / day
+ 700 / day
+ Custom
+ Formal verification
+ Included
+ Included
+ Included
+ Included
+ PR review on every commit
+ Not included
+ Not included
+ Not included
+ Included
+ Your team See Teams
+ Members
+ 1
+ 1
+ 2+
+ Custom
+ Shared context
+ Not included
+ Not included
+ Included
+ Included
+ Code and business knowledge
+ Not included
+ Not included
+ Not included
+ Included
+ Infrastructure intelligence
+ Not included
+ Not included
+ Not included
+ Included
+ Team Digest
+ Not included
+ Not included
+ Included
+ Custom
+ Agent Radar
+ Not included
+ Not included
+ Included
+ Custom
+ Dedicated Slack channel
+ Not included
+ Not included
+ Included
+ Included
+ Security and control See Enterprise
+ Self-hosted in your cloud
+ Not included
+ Not included
+ Not included
+ Included
+ GitHub Enterprise Server
+ Not included
+ Not included
+ Not included
+ Included
+ SSO (OIDC) and roles
+ Not included
+ Not included
+ Not included
+ Included
+ Audit log
+ Not included
+ Not included
+ Not included
+ Included
+ Company rules in PR reviews
+ Not included
+ Not included
+ Not included
+ Included
+ Custom agreement and DPA
+ Not included
+ Not included
+ Not included
+ Included
+ Usage limits
+ Daily updates per repository
+ 10
+ 100
+ 100
+ Custom
+ Daily cross-repository updates
+ 1
+ 150
+ 150
+ Custom
+ Daily verification runs
+ 1
+ 400
+ 800
+ Custom
+ Verification runs at once
+ 1
+ 2
+ 2
+ Custom
+ PR reviews at once
+ 2
+ 10
+ 20
+ Custom
+ Show all 28 rows
+ Startups pay half.
+ 50% off Teams for up to 6 months.
+ Pre-seed or seed
+ Funding stage
+ Under $1M
+ Revenue in the past 12 months
+ Apply for startups
+ YC company? Get the deal
+ Questions about plans
+ Still have a question? Talk to us
+ Is Graphify free?
+ Yes. The Free plan is always free and needs no card. It covers one developer and 3 repositories, with up to 25,000 nodes of context each. A node is one piece of your code, such as a file or a function.
+ When you outgrow 3 repositories, 10 PR reviews per month or 25,000 nodes. Past that size, Free answers from an older version of your code. Pro keeps the full context, reads your docs and gives early access to the Jira, Confluence, Sentry, Google Drive and Vercel connectors.
+ Pro is for one developer. Teams gives everyone the same shared context. It adds multiple branch indexing, higher daily limits and a dedicated Slack channel, and requires at least 2 seats.
+ Pro and Teams are free for the first 14 days. You add a card to start, and your plan renews automatically unless you cancel.
+ You pay monthly, quarterly or yearly, in advance. Pro is $15 per month, $36 per quarter or $120 per year. For the first 100 teams, Teams is $29 per seat per month, $72 per seat per quarter or $240 per seat per year.
+ The launch price is for the first 100 teams. After that, Teams is $40 per seat/month, or $28 per seat/month billed yearly.
+ Self-hosting in your own AWS, Google Cloud or Azure, with SSO (OIDC), GitHub Enterprise Server and a custom agreement. Enterprise also brings architecture documents and specifications together with your code. See Enterprise
+.
+ Yes. It can compare the plans, connect to Graphify and guide you through setup. You sign in and enter the card yourself. See the guide for agents
+.
+ Pre-Seed and Seed startups
+ get 50% off Teams for up to 6 months. Non-commercial open source
+ can get Graphify free.
+ When should I upgrade to Pro?
+ Yes. The Free plan is always free and needs no card. It covers one developer and 3 repositories, with up to 25,000 nodes of context each. A node is one piece of your code, such as a file or a function.
+ When you outgrow 3 repositories, 10 PR reviews per month or 25,000 nodes. Past that size, Free answers from an older version of your code. Pro keeps the full context, reads your docs and gives early access to the Jira, Confluence, Sentry, Google Drive and Vercel connectors.
+ Pro is for one developer. Teams gives everyone the same shared context. It adds multiple branch indexing, higher daily limits and a dedicated Slack channel, and requires at least 2 seats.
+ Pro and Teams are free for the first 14 days. You add a card to start, and your plan renews automatically unless you cancel.
+ You pay monthly, quarterly or yearly, in advance. Pro is $15 per month, $36 per quarter or $120 per year. For the first 100 teams, Teams is $29 per seat per month, $72 per seat per quarter or $240 per seat per year.
+ The launch price is for the first 100 teams. After that, Teams is $40 per seat/month, or $28 per seat/month billed yearly.
+ Self-hosting in your own AWS, Google Cloud or Azure, with SSO (OIDC), GitHub Enterprise Server and a custom agreement. Enterprise also brings architecture documents and specifications together with your code. See Enterprise
+.
+ Yes. It can compare the plans, connect to Graphify and guide you through setup. You sign in and enter the card yourself. See the guide for agents
+.
+ Pre-Seed and Seed startups
+ get 50% off Teams for up to 6 months. Non-commercial open source
+ can get Graphify free.
+ What is the difference between Pro and Teams?
+ Yes. The Free plan is always free and needs no card. It covers one developer and 3 repositories, with up to 25,000 nodes of context each. A node is one piece of your code, such as a file or a function.
+ When you outgrow 3 repositories, 10 PR reviews per month or 25,000 nodes. Past that size, Free answers from an older version of your code. Pro keeps the full context, reads your docs and gives early access to the Jira, Confluence, Sentry, Google Drive and Vercel connectors.
+ Pro is for one developer. Teams gives everyone the same shared context. It adds multiple branch indexing, higher daily limits and a dedicated Slack channel, and requires at least 2 seats.
+ Pro and Teams are free for the first 14 days. You add a card to start, and your plan renews automatically unless you cancel.
+ You pay monthly, quarterly or yearly, in advance. Pro is $15 per month, $36 per quarter or $120 per year. For the first 100 teams, Teams is $29 per seat per month, $72 per seat per quarter or $240 per seat per year.
+ The launch price is for the first 100 teams. After that, Teams is $40 per seat/month, or $28 per seat/month billed yearly.
+ Self-hosting in your own AWS, Google Cloud or Azure, with SSO (OIDC), GitHub Enterprise Server and a custom agreement. Enterprise also brings architecture documents and specifications together with your code. See Enterprise
+.
+ Yes. It can compare the plans, connect to Graphify and guide you through setup. You sign in and enter the card yourself. See the guide for agents
+.
+ Pre-Seed and Seed startups
+ get 50% off Teams for up to 6 months. Non-commercial open source
+ can get Graphify free.
+ How does the free trial work?
+ Yes. The Free plan is always free and needs no card. It covers one developer and 3 repositories, with up to 25,000 nodes of context each. A node is one piece of your code, such as a file or a function.
+ When you outgrow 3 repositories, 10 PR reviews per month or 25,000 nodes. Past that size, Free answers from an older version of your code. Pro keeps the full context, reads your docs and gives early access to the Jira, Confluence, Sentry, Google Drive and Vercel connectors.
+ Pro is for one developer. Teams gives everyone the same shared context. It adds multiple branch indexing, higher daily limits and a dedicated Slack channel, and requires at least 2 seats.
+ Pro and Teams are free for the first 14 days. You add a card to start, and your plan renews automatically unless you cancel.
+ You pay monthly, quarterly or yearly, in advance. Pro is $15 per month, $36 per quarter or $120 per year. For the first 100 teams, Teams is $29 per seat per month, $72 per seat per quarter or $240 per seat per year.
+ The launch price is for the first 100 teams. After that, Teams is $40 per seat/month, or $28 per seat/month billed yearly.
+ Self-hosting in your own AWS, Google Cloud or Azure, with SSO (OIDC), GitHub Enterprise Server and a custom agreement. Enterprise also brings architecture documents and specifications together with your code. See Enterprise
+.
+ Yes. It can compare the plans, connect to Graphify and guide you through setup. You sign in and enter the card yourself. See the guide for agents
+.
+ Pre-Seed and Seed startups
+ get 50% off Teams for up to 6 months. Non-commercial open source
+ can get Graphify free.
+ How does billing work?
+ Yes. The Free plan is always free and needs no card. It covers one developer and 3 repositories, with up to 25,000 nodes of context each. A node is one piece of your code, such as a file or a function.
+ When you outgrow 3 repositories, 10 PR reviews per month or 25,000 nodes. Past that size, Free answers from an older version of your code. Pro keeps the full context, reads your docs and gives early access to the Jira, Confluence, Sentry, Google Drive and Vercel connectors.
+ Pro is for one developer. Teams gives everyone the same shared context. It adds multiple branch indexing, higher daily limits and a dedicated Slack channel, and requires at least 2 seats.
+ Pro and Teams are free for the first 14 days. You add a card to start, and your plan renews automatically unless you cancel.
+ You pay monthly, quarterly or yearly, in advance. Pro is $15 per month, $36 per quarter or $120 per year. For the first 100 teams, Teams is $29 per seat per month, $72 per seat per quarter or $240 per seat per year.
+ The launch price is for the first 100 teams. After that, Teams is $40 per seat/month, or $28 per seat/month billed yearly.
+ Self-hosting in your own AWS, Google Cloud or Azure, with SSO (OIDC), GitHub Enterprise Server and a custom agreement. Enterprise also brings architecture documents and specifications together with your code. See Enterprise
+.
+ Yes. It can compare the plans, connect to Graphify and guide you through setup. You sign in and enter the card yourself. See the guide for agents
+.
+ Pre-Seed and Seed startups
+ get 50% off Teams for up to 6 months. Non-commercial open source
+ can get Graphify free.
+ Will the Teams price change?
+ Yes. The Free plan is always free and needs no card. It covers one developer and 3 repositories, with up to 25,000 nodes of context each. A node is one piece of your code, such as a file or a function.
+ When you outgrow 3 repositories, 10 PR reviews per month or 25,000 nodes. Past that size, Free answers from an older version of your code. Pro keeps the full context, reads your docs and gives early access to the Jira, Confluence, Sentry, Google Drive and Vercel connectors.
+ Pro is for one developer. Teams gives everyone the same shared context. It adds multiple branch indexing, higher daily limits and a dedicated Slack channel, and requires at least 2 seats.
+ Pro and Teams are free for the first 14 days. You add a card to start, and your plan renews automatically unless you cancel.
+ You pay monthly, quarterly or yearly, in advance. Pro is $15 per month, $36 per quarter or $120 per year. For the first 100 teams, Teams is $29 per seat per month, $72 per seat per quarter or $240 per seat per year.
+ The launch price is for the first 100 teams. After that, Teams is $40 per seat/month, or $28 per seat/month billed yearly.
+ Self-hosting in your own AWS, Google Cloud or Azure, with SSO (OIDC), GitHub Enterprise Server and a custom agreement. Enterprise also brings architecture documents and specifications together with your code. See Enterprise
+.
+ Yes. It can compare the plans, connect to Graphify and guide you through setup. You sign in and enter the card yourself. See the guide for agents
+.
+ Pre-Seed and Seed startups
+ get 50% off Teams for up to 6 months. Non-commercial open source
+ can get Graphify free.
+ What does Enterprise add?
+ Yes. The Free plan is always free and needs no card. It covers one developer and 3 repositories, with up to 25,000 nodes of context each. A node is one piece of your code, such as a file or a function.
+ When you outgrow 3 repositories, 10 PR reviews per month or 25,000 nodes. Past that size, Free answers from an older version of your code. Pro keeps the full context, reads your docs and gives early access to the Jira, Confluence, Sentry, Google Drive and Vercel connectors.
+ Pro is for one developer. Teams gives everyone the same shared context. It adds multiple branch indexing, higher daily limits and a dedicated Slack channel, and requires at least 2 seats.
+ Pro and Teams are free for the first 14 days. You add a card to start, and your plan renews automatically unless you cancel.
+ You pay monthly, quarterly or yearly, in advance. Pro is $15 per month, $36 per quarter or $120 per year. For the first 100 teams, Teams is $29 per seat per month, $72 per seat per quarter or $240 per seat per year.
+ The launch price is for the first 100 teams. After that, Teams is $40 per seat/month, or $28 per seat/month billed yearly.
+ Self-hosting in your own AWS, Google Cloud or Azure, with SSO (OIDC), GitHub Enterprise Server and a custom agreement. Enterprise also brings architecture documents and specifications together with your code. See Enterprise
+.
+ Yes. It can compare the plans, connect to Graphify and guide you through setup. You sign in and enter the card yourself. See the guide for agents
+.
+ Pre-Seed and Seed startups
+ get 50% off Teams for up to 6 months. Non-commercial open source
+ can get Graphify free.
+ Can my agent set this up?
+ Yes. The Free plan is always free and needs no card. It covers one developer and 3 repositories, with up to 25,000 nodes of context each. A node is one piece of your code, such as a file or a function.
+ When you outgrow 3 repositories, 10 PR reviews per month or 25,000 nodes. Past that size, Free answers from an older version of your code. Pro keeps the full context, reads your docs and gives early access to the Jira, Confluence, Sentry, Google Drive and Vercel connectors.
+ Pro is for one developer. Teams gives everyone the same shared context. It adds multiple branch indexing, higher daily limits and a dedicated Slack channel, and requires at least 2 seats.
+ Pro and Teams are free for the first 14 days. You add a card to start, and your plan renews automatically unless you cancel.
+ You pay monthly, quarterly or yearly, in advance. Pro is $15 per month, $36 per quarter or $120 per year. For the first 100 teams, Teams is $29 per seat per month, $72 per seat per quarter or $240 per seat per year.
+ The launch price is for the first 100 teams. After that, Teams is $40 per seat/month, or $28 per seat/month billed yearly.
+ Self-hosting in your own AWS, Google Cloud or Azure, with SSO (OIDC), GitHub Enterprise Server and a custom agreement. Enterprise also brings architecture documents and specifications together with your code. See Enterprise
+.
+ Yes. It can compare the plans, connect to Graphify and guide you through setup. You sign in and enter the card yourself. See the guide for agents
+.
+ Pre-Seed and Seed startups
+ get 50% off Teams for up to 6 months. Non-commercial open source
+ can get Graphify free.
+ Do you offer discounts?
+ Yes. The Free plan is always free and needs no card. It covers one developer and 3 repositories, with up to 25,000 nodes of context each. A node is one piece of your code, such as a file or a function.
+ When you outgrow 3 repositories, 10 PR reviews per month or 25,000 nodes. Past that size, Free answers from an older version of your code. Pro keeps the full context, reads your docs and gives early access to the Jira, Confluence, Sentry, Google Drive and Vercel connectors.
+ Pro is for one developer. Teams gives everyone the same shared context. It adds multiple branch indexing, higher daily limits and a dedicated Slack channel, and requires at least 2 seats.
+ Pro and Teams are free for the first 14 days. You add a card to start, and your plan renews automatically unless you cancel.
+ You pay monthly, quarterly or yearly, in advance. Pro is $15 per month, $36 per quarter or $120 per year. For the first 100 teams, Teams is $29 per seat per month, $72 per seat per quarter or $240 per seat per year.
+ The launch price is for the first 100 teams. After that, Teams is $40 per seat/month, or $28 per seat/month billed yearly.
+ Self-hosting in your own AWS, Google Cloud or Azure, with SSO (OIDC), GitHub Enterprise Server and a custom agreement. Enterprise also brings architecture documents and specifications together with your code. See Enterprise
+.
+ Yes. It can compare the plans, connect to Graphify and guide you through setup. You sign in and enter the card yourself. See the guide for agents
+.
+ Pre-Seed and Seed startups
+ get 50% off Teams for up to 6 months. Non-commercial open source
+ can get Graphify free.
+ Yes. The Free plan is always free and needs no card. It covers one developer and 3 repositories, with up to 25,000 nodes of context each. A node is one piece of your code, such as a file or a function.
+ When you outgrow 3 repositories, 10 PR reviews per month or 25,000 nodes. Past that size, Free answers from an older version of your code. Pro keeps the full context, reads your docs and gives early access to the Jira, Confluence, Sentry, Google Drive and Vercel connectors.
+ Pro is for one developer. Teams gives everyone the same shared context. It adds multiple branch indexing, higher daily limits and a dedicated Slack channel, and requires at least 2 seats.
+ Pro and Teams are free for the first 14 days. You add a card to start, and your plan renews automatically unless you cancel.
+ You pay monthly, quarterly or yearly, in advance. Pro is $15 per month, $36 per quarter or $120 per year. For the first 100 teams, Teams is $29 per seat per month, $72 per seat per quarter or $240 per seat per year.
+ The launch price is for the first 100 teams. After that, Teams is $40 per seat/month, or $28 per seat/month billed yearly.
+ Self-hosting in your own AWS, Google Cloud or Azure, with SSO (OIDC), GitHub Enterprise Server and a custom agreement. Enterprise also brings architecture documents and specifications together with your code. See Enterprise
+.
+ Yes. It can compare the plans, connect to Graphify and guide you through setup. You sign in and enter the card yourself. See the guide for agents
+.
+ Pre-Seed and Seed startups
+ get 50% off Teams for up to 6 months. Non-commercial open source
+ can get Graphify free.
+ Give your agents the context they need.
+ Get started 
+ Talk to us 
+ Shared context of codebase for agents and developers. Hosted, or open source on your own machine.
+ SOC 2 Type II
+Audit in progress
+ Product
+ Overview
+ Solutions
+ Graph vs RAG
+ vs Vector DBs
+ Comparisons
+ Integrations
+ Formal verification
+ Enterprise
+ Pricing
+ Changelog
+ Developers
+ Docs
+ Install
+ Tutorial
+ CLI reference
+ MCP Server
+ GitHub
+ Contribute
+ GraphGuild
+ RSS
+ Resources
+ What is Graphify
+ Concepts
+ Use Cases
+ Languages
+ Glossary
+ For Startups
+ For YC Companies
+ In the wild
+ The Memory Layer
+ Company
+ About
+ Vision & Values
+ Y Combinator
+ FAQ
+ Blog
+ Brand
+ Careers
+ Contact
+ Report a Bug
+ Trust
+ Security
+ Trust Center
+ Official site check
+ Privacy
+ Terms
+ Plugin Licenses
+ Event Terms
+ Sub-processors
+ Code of Conduct
+ Ask AI about Graphify
+ ChatGPT
+ Claude
+ Perplexity
+ Google AI
+ Grok
+ DeepSeek
+ © 2026 Graphify Labs. All rights reserved.
+ Hosted or on-device · Apache 2.0
+
+#JSONLD (structured data published on the page, verbatim)
+[{"@context":"https://schema.org","@type":"Organization","@id":"https://graphify.com/#organization","name":"Graphify Labs","alternateName":"Graphify","description":"Graphify Labs (YC S26) builds Graphify: one map of your codebase for coding agents and developers, with change impact analysis, PR reviews, team Memory and a Wiki. Available as a hosted product with an MCP server, and as the open-source Graphify CLI.","knowsAbout":["shared codebase context","codebase context","code knowledge graphs","team memory","incident memory","codebase wiki","pull request review","code review","AI code review","change impact analysis","blast radius","formal verification","Model Context Protocol (MCP)","MCP servers","AI coding agents","Claude Code","Cursor","Codex"],"url":"https://graphify.com","logo":"https://graphify.com/icon.png","foundingDate":"2026","founder":{"@type":"Person","name":"Safi Shamsi","sameAs":["https://github.com/safishamsi","https://x.com/safishamsii","https://www.linkedin.com/in/safi-shamsi","https://www.wikidata.org/wiki/Q141604158"]},"funder":{"@type":"Organization","name":"Y Combinator","url":"https://www.ycombinator.com"},"sameAs":["https://github.com/Graphify-Labs","https://github.com/Graphify-Labs/graphify","https://docs.graphify.com","https://pypi.org/project/graphifyy/","https://x.com/graphify","https://www.linkedin.com/company/graphify-labs/","https://discord.gg/graphify","https://www.youtube.com/@graphifylabs","https://www.wikidata.org/wiki/Q141604132","https://www.ycombinator.com/companies/graphify-labs"]},{"@context":"https://schema.org","@type":"WebSite","@id":"https://graphify.com/#website","name":"Graphify","alternateName":["Graphify Labs","graphify.com"],"url":"https://graphify.com","inLanguage":"en","publisher":{"@id":"https://graphify.com/#organization"}},{"@context":"https://schema.org","@type":"SoftwareSourceCode","@id":"https://graphify.com/#source","name":"Graphify CLI","alternateName":"graphifyy","description":"The open-source Graphify CLI, installed from PyPI as graphifyy. It parses code on your own machine, includes `graphify affected` for change impact analysis, and runs a local MCP server (graphify-mcp).","codeRepository":"https://github.com/Graphify-Labs/graphify","programmingLanguage":"Python","runtimePlatform":"Python 3.11.5 or newer","license":"https://opensource.org/license/apache-2-0/","sameAs":["https://pypi.org/project/graphifyy/"],"targetProduct":{"@id":"https://graphify.com/#software"},"publisher":{"@id":"https://graphify.com/#organization"}}]
+{"@context":"https://schema.org","@type":"WebPage","@id":"https://graphify.com/pricing","url":"https://graphify.com/pricing","dateModified":"2026-12-22T17:44:02+01:00"}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://graphify.com"},{"@type":"ListItem","position":2,"name":"Pricing","item":"https://graphify.com/pricing"}]}
+{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://graphify.com/#software","name":"Graphify","alternateName":"graphifyy","url":"https://graphify.com","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Linux, Windows","license":"https://opensource.org/license/apache-2-0/","description":"Graphify maps your codebase so coding agents and developers can see what a change breaks before it merges. Use the hosted product at app.graphify.com with its MCP server, or run the open-source Graphify CLI on your own machine. PyPI: graphifyy.","offers":[{"@type":"Offer","name":"Free","description":"for one developer · no card required","price":"0","priceCurrency":"USD","url":"https://graphify.com/pricing"},{"@type":"Offer","name":"Pro","description":"per month, one developer","price":"15.00","priceCurrency":"USD","url":"https://graphify.com/pricing","priceSpecification":[{"@type":"UnitPriceSpecification","price":"15.00","priceCurrency":"USD","billingDuration":"P1M","unitText":"per month, billed monthly"},{"@type":"UnitPriceSpecification","price":"36.00","priceCurrency":"USD","billingDuration":"P3M","unitText":"per quarter, billed quarterly"},{"@type":"UnitPriceSpecification","price":"120.00","priceCurrency":"USD","billingDuration":"P1Y","unitText":"per year, billed yearly"}]},{"@type":"Offer","name":"Teams","description":"per seat, min 2 · for the first 100 teams, then $40","price":"29.00","priceCurrency":"USD","url":"https://graphify.com/pricing","eligibleQuantity":{"@type":"QuantitativeValue","minValue":2,"unitText":"seats"},"priceSpecification":[{"@type":"UnitPriceSpecification","price":"29.00","priceCurrency":"USD","billingDuration":"P1M","unitText":"per seat per month, billed monthly"},{"@type":"UnitPriceSpecification","price":"72.00","priceCurrency":"USD","billingDuration":"P3M","unitText":"per seat per quarter, billed quarterly"},{"@type":"UnitPriceSpecification","price":"240.00","priceCurrency":"USD","billingDuration":"P1Y","unitText":"per seat per year, billed yearly"}]}],"downloadUrl":"https://pypi.org/project/graphifyy/","installUrl":"https://pypi.org/project/graphifyy/","softwareHelp":{"@type":"CreativeWork","url":"https://docs.graphify.com"},"softwareVersion":"v0.9.132","publisher":{"@id":"https://graphify.com/#organization"},"sameAs":["https://github.com/Graphify-Labs/graphify","https://pypi.org/project/graphifyy/","https://www.wikidata.org/wiki/Q141604074"],"featureList":["Change impact analysis: see what a change breaks before you merge, with graphify affected in the CLI and the affected and get_pr_impact MCP tools","PR reviews checked against the code graph, on connected repositories where review is on, with a Graphify check on GitHub","Hosted MCP server at https://api.graphify.com/mcp with OAuth sign-in for Claude Code, Cursor, Codex, VS Code, Copilot and any other MCP client","Open-source Graphify CLI that parses code on your own machine with tree-sitter across ~40 languages: no uploads, no telemetry, can run fully offline","Local MCP server in the Graphify CLI, over stdio or HTTP, with no account needed","Team Memory of decisions, incidents and lessons, and a Wiki for every repository","Confidence-tagged edges: EXTRACTED, INFERRED, or AMBIGUOUS","Apache 2.0 licensed open-source engine"]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Graphify free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Free plan is always free and needs no card. It covers one developer and 3 repositories, with up to 25,000 nodes of context each. A node is one piece of your code, such as a file or a function."}},{"@type":"Question","name":"When should I upgrade to Pro?","acceptedAnswer":{"@type":"Answer","text":"When you outgrow 3 repositories, 10 PR reviews per month or 25,000 nodes. Past that size, Free answers from an older version of your code. Pro keeps the full context, reads your docs and gives early access to the Jira, Confluence, Sentry, Google Drive and Vercel connectors."}},{"@type":"Question","name":"What is the difference between Pro and Teams?","acceptedAnswer":{"@type":"Answer","text":"Pro is for one developer. Teams gives everyone the same shared context. It adds multiple branch indexing, higher daily limits and a dedicated Slack channel, and requires at least 2 seats."}},{"@type":"Question","name":"How does the free trial work?","acceptedAnswer":{"@type":"Answer","text":"Pro and Teams are free for the first 14 days. You add a card to start, and your plan renews automatically unless you cancel."}},{"@type":"Question","name":"How does billing work?","acceptedAnswer":{"@type":"Answer","text":"You pay monthly, quarterly or yearly, in advance. Pro is $15 per month, $36 per quarter or $120 per year. For the first 100 teams, Teams is $29 per seat per month, $72 per seat per quarter or $240 per seat per year."}},{"@type":"Question","name":"Will the Teams price change?","acceptedAnswer":{"@type":"Answer","text":"The launch price is for the first 100 teams. After that, Teams is $40 per seat/month, or $28 per seat/month billed yearly."}},{"@type":"Question","name":"What does Enterprise add?","acceptedAnswer":{"@type":"Answer","text":"Self-hosting in your own AWS, Google Cloud or Azure, with SSO (OIDC), GitHub Enterprise Server and a custom agreement. Enterprise also brings architecture documents and specifications together with your code. See Enterprise."}},{"@type":"Question","name":"Can my agent set this up?","acceptedAnswer":{"@type":"Answer","text":"Yes. It can compare the plans, connect to Graphify and guide you through setup. You sign in and enter the card yourself. See the guide for agents."}},{"@type":"Question","name":"Do you offer discounts?","acceptedAnswer":{"@type":"Answer","text":"Pre-Seed and Seed startups get 50% off Teams for up to 6 months. Non-commercial open source can get Graphify free."}}]}

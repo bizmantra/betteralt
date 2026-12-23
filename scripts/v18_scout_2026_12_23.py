@@ -1,9 +1,14 @@
 """v18 (23 Dec 2026): weekly new-tool scout. 15 new tools, each with at least 3 real data points.
-Sources scouted (past 7 days, 16-23 Dec 2026): Show HN (HN Algolia API, points > 15), trending GitHub repos (GitHub search API: repos created
-since 1 Dec 2026 with many stars, topic:llm / topic:ai-agents / alternative), Product Hunt & X posts ("open source / free / cheaper alternative to ...").
-Every price/free claim is from the vendor's own page or repo (deterministic snapshot dated 2026-12-23); stars, licence and last commit from
-the GitHub API (repos/{owner}/{repo} and its newest default-branch commit) on 23 Dec 2026 IST; licence evidence from scripts/licenses.ts.
-Benchmarks and speed claims are labelled as the authors' own numbers. No new alternatives page (no anchor gained 5 solid new alternatives)."""
+Sources scouted (past 7 days, 16-23 Dec 2026): Show HN (HN Algolia API, points > 10), trending GitHub repos (GitHub search API: repos created
+since late Nov / mid Dec with high stars, topic:ai-agents, topic:llm, topic:mcp, "alternative" in description), public X posts via connectors/x
+("open source / free / cheaper alternative to ...", "just launched / open sourced / I built ..."), and Product Hunt feed. Reddit JSON
+(r/LocalLLaMA, r/selfhosted) returned HTTP 403 from our network, so no Reddit content is used.
+Every price/free claim is from the vendor's own page or repo (deterministic snapshot taken today, data/snapshots/{slug}/2026-12-23.txt);
+stars, licence and last commit from the GitHub API on 23 Dec 2026 IST; licence evidence from scripts/licenses.ts. Benchmarks and usage numbers
+are labelled as the authors' or vendor's own claims.
+gstack and Graphify are not week-old launches: both surged in X discussions this week and were missing from the catalogue. DeskDive (rejected
+last week as a 1-day-old clone) is now 8 days old with 5,500+ stars, v0.4.0, Show HN coverage and active commits.
+No new alternatives page this week: no unbuilt anchor reached 5 solid alternatives; new tools are placed on existing pages where they fit."""
 import json
 
 D = "2026-12-23"
@@ -80,94 +85,50 @@ def tool(slug, name, url, cat, desc, who, tags, pricing, summary, os_, note=None
 
 
 F = ["free", "open source"]
-FM = ["freemium", "open source"]
+FS = F + ["self-hostable"]
+FM = ["open source", "freemium"]
+
+tool(
+    "gstack",
+    "gstack",
+    "https://github.com/garrytan/gstack",
+    "AI coding agent",
+    "Free, open-source engineering workflow for Claude Code, Codex CLI and other coding agents that adds slash-command roles for planning, code review, real-browser QA and shipping PRs.",
+    "Developers using Claude Code or Codex CLI who want structured review, browser QA and safety guards before shipping agent-written code",
+    F,
+    free("https://github.com/garrytan/gstack"),
+    "Free and open source (MIT); runs inside Claude Code, Codex CLI or compatible coding agents with your own plan",
+    oss("https://github.com/garrytan/gstack", "MIT"),
+    "Built by Y Combinator President & CEO Garry Tan; over 145,000 GitHub stars and widely shared on X this week. Adds slash-command roles including /office-hours (pushes back on specs), /review (catches production bugs in local diffs), /qa (tests in a real browser) and /gstack-ship (runs the review panel, tests and opens the PR). Includes a guard against destructive commands and publishes public evals comparing models with and without gstack (author's evals).",
+)
+
+tool(
+    "graphify",
+    "Graphify",
+    "https://graphify.com",
+    "AI coding assistant",
+    "Open-source codebase knowledge graph for coding agents and developers: maps code, docs and wikis into a queryable graph so Claude, Cursor and other agents trace dependencies without re-reading raw files every turn.",
+    "Developers and engineering teams whose coding agents waste tokens or miss cross-repo dependencies on larger codebases",
+    FM,
+    paid("https://graphify.com/pricing", 10, "annual"),
+    "Free ($0/mo for 1 developer: 3 repos, up to 25,000 nodes, 10 PR reviews/mo); Pro $10/mo billed yearly (unlimited repos and context, 400 PR reviews/day, 14-day free trial); Teams $20/seat/mo billed yearly (shared context, 700 PR reviews/day); Enterprise custom; open-source engine is Apache-2.0",
+    oss("https://github.com/Graphify-Labs/graphify", "Apache-2.0"),
+    "Over 164,000 GitHub stars; vendor reports 14.2M PyPI downloads and 15.2M repositories indexed (vendor claims). Works with Claude, Cursor, ChatGPT, Devin, VS Code and 15+ tools. Every answer links to a traceable path through code, docs and wikis rather than flat vector search. Surfaced in X coding-agent discussions this week.",
+)
 
 tool(
     "deskdive",
     "DeskDive",
     "https://lymvista.github.io/DeskDive/",
     "AI agent",
-    "Open-source Rust alternative to OpenAI Skydive for Linux, macOS and Windows: a single 10-14 MB binary that watches your screen, listens by voice and runs desktop actions with any model or stdio MCP.",
-    "Developers and desktop users on Linux, Mac or Windows who want fast, lightweight Skydive-style voice and screen control with any model",
+    "Lightweight, open-source Rust alternative to OpenAI Skydive for Linux, macOS and Windows: gives any AI model or coding agent low-latency screen observation and mouse/keyboard control in one ~10–14 MB binary.",
+    "Linux, macOS and Windows users who want a tiny native desktop-control agent with instant physical takeover and no Electron overhead",
     F,
     free("https://github.com/lymvista/DeskDive"),
-    "Free and open source (Apache-2.0); bring your own model key (DeepSeek, Gemini Live, OpenAI) or run locally with Ollama",
+    "Free and open source (Apache-2.0); bring your own model API key or local model",
     oss("https://github.com/lymvista/DeskDive", "Apache-2.0"),
-    "Repo created 15 Dec 2026 and past 5,500 GitHub stars; also on Show HN (37 points). The authors report sub-6 ms screen capture in a single 10-14 MB Rust binary with instant physical takeover and local confirmation prompts before actions.",
+    "Passed 5,500 GitHub stars (v0.4.0) with Show HN coverage and viral X threads this week. Runs as a single ~10–14 MB native Rust binary with no Electron shell and no CUDA requirement. Moving the physical mouse or pressing a key pauses execution immediately, and risky actions wait for a local Confirm click that external MCP clients cannot bypass. Authors report <6 ms screen capture and 10.74 ms Stop ack on X11 (authors' measurements).",
     local=True,
-)
-
-tool(
-    "divemakeup",
-    "DiveMakeup",
-    "https://dive.makeup",
-    "AI agent",
-    "Open-source Go alternative to OpenAI Skydive for macOS 14+, Windows and Linux: real-time voice guidance, click-through screen annotation, read-only mode by default, BYOK and MCP support.",
-    "People who want a read-only-by-default desktop tutor and voice agent that annotates their screen without taking over unless allowed",
-    F,
-    free("https://github.com/web-casa/divemakeup"),
-    "Free and open source (Apache-2.0); bring your own API key (Qwen, Gemini Live, OpenAI) or run locally with Ollama",
-    oss("https://github.com/web-casa/divemakeup", "Apache-2.0"),
-    "Repo created 17 Dec 2026 and past 1,350 GitHub stars. Built in Go (~30 MB binary) with click-through screen annotations so you can follow visual pointers while keeping control of your mouse and keyboard.",
-    local=True,
-)
-
-tool(
-    "skyfall",
-    "Skyfall",
-    "https://skyfallmac.github.io/",
-    "AI agent",
-    "Local-first macOS computer-use agent powered by Gemma and Apple Core AI: it reads your screen, plans locally and proposes the next desktop action without sending your screen data to the cloud.",
-    "Mac users on Apple silicon who want on-device screen understanding and action proposals with zero cloud uploads",
-    F,
-    free("https://github.com/PycKamil/skyfall"),
-    "Free and open source (MIT); runs locally on Apple silicon (downloads a 3.2 GB model during setup)",
-    oss("https://github.com/PycKamil/skyfall", "MIT"),
-    "Repo created 19 Dec 2026 and over 400 GitHub stars. Targets Apple silicon Macs on macOS 27 or later; keeps screen reading and planning on-device by downloading a 3.2 GB local model.",
-    local=True,
-)
-
-tool(
-    "jiwa",
-    "Jiwa",
-    "https://github.com/AryaBandhu/jiwa",
-    "AI agent",
-    "Open-source voice desktop agent and Skydive alternative for Windows and macOS that lets you open apps, click buttons and arrange windows by voice in Hindi, English or Hinglish.",
-    "Windows and Mac users who want hands-free desktop control in Hindi, English or Hinglish",
-    F,
-    free("https://github.com/AryaBandhu/jiwa"),
-    "Free and open source (MIT); desktop releases for Windows and macOS",
-    oss("https://github.com/AryaBandhu/jiwa", "MIT"),
-    "Repo created 17 Dec 2026 and over 430 GitHub stars. Triggered with 'Hey Jiwa', supporting scripted commands and real desktop actions across Windows and macOS.",
-    local=True,
-)
-
-tool(
-    "anydive",
-    "AnyDive",
-    "https://github.com/jd-opensource/AnyDive",
-    "AI agent",
-    "Open-source Anything-Use Agent framework from Joy Future Academy for real-time, interruptible voice control of computers, phones and robots.",
-    "Builders and researchers creating real-time voice agents that can be interrupted mid-task across desktops, phones and hardware",
-    F,
-    free("https://github.com/jd-opensource/AnyDive"),
-    "Free and open source (Apache-2.0); self-hosted framework, bring your own model or compute",
-    oss("https://github.com/jd-opensource/AnyDive", "Apache-2.0"),
-    "Repo created 17 Dec 2026 and near 750 GitHub stars. Focuses on full-duplex, interruptible voice interaction across computers, mobile devices and robotics.",
-)
-
-tool(
-    "opentv",
-    "OpenTV",
-    "https://github.com/nexu-io/opentv",
-    "AI video",
-    "Open-source alternative to Higgsfield and LibTV: 200+ short drama and motion comic templates with 1-click remixable workflows built for coding agents like Claude Code, Codex and DeepSeek.",
-    "Creators and agent builders producing short-form video dramas and motion comics without pricey closed-source video subscriptions",
-    F,
-    free("https://github.com/nexu-io/opentv"),
-    "Free and open source (Apache-2.0); works with free local models or pay-as-you-go video model APIs",
-    oss("https://github.com/nexu-io/opentv", "Apache-2.0"),
-    "Repo created 14 Dec 2026 and over 2,200 GitHub stars. Requires Node.js 22.19+ and ships 200+ remixable short-drama and motion-comic templates designed to be driven by 20+ coding agents.",
 )
 
 tool(
@@ -175,133 +136,177 @@ tool(
     "Explainer Video",
     "https://doorlessai.github.io/explainer-video/",
     "AI video",
-    "Open-source agent skill for Claude Code, Codex, Antigravity and Cursor that recreates 100+ 3D and 2D animation styles (such as Vox, Kurzgesagt and 3Blue1Brown) in pure Three.js and Canvas code.",
-    "Creators, educators and developers who want polished explainer animations rendered in code at zero AI video generation cost",
+    "Free, open-source AI video generator that recreates the visual styles of 100+ popular YouTube 3D and animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown) in pure code, outputting 1080p MP4 with voice, captions and sound.",
+    "Creators, educators and marketers who want polished animated explainer videos without paying per-minute AI video generation fees",
     F,
     free("https://github.com/doorlessai/explainer-video"),
-    "Free and open source (MIT); renders Three.js and Canvas code locally at zero AI video cost",
+    "Free and open source (MIT); renders scenes in pure code with no AI video API fees (uses your own coding agent or LLM)",
     oss("https://github.com/doorlessai/explainer-video", "MIT"),
-    "Over 5,400 GitHub stars; repo created 6 Dec 2026. Instead of paying per second for diffusion video, it equips coding agents to write deterministic Three.js and HTML5 Canvas scenes.",
-    local=True,
+    "Over 5,400 GitHub stars. Takes a single prompt, lets you choose from 100+ YouTube explainer visual styles and generates a finished 1080p MP4 with voiceover, captions and sound effects by writing scene code rather than calling pixel-diffusion video APIs.",
 )
 
 tool(
-    "omega",
-    "Omega",
-    "https://github.com/future-agi/omega",
+    "openultron",
+    "OpenUltron",
+    "https://github.com/codeWithNitish01/OpenUltron",
     "AI agent",
-    "Open-source framework from Future AGI for long-running, self-improving autonomous AI agents and coordinated agent teams.",
-    "Engineering teams building multi-agent workflows that need to run long tasks and improve over time without vendor lock-in",
+    "Free, open-source voice AI assistant for Windows and Android: ask questions out loud or turn on Pilot mode so it controls your PC mouse or phone touchscreen for you.",
+    "Windows and Android users who want a $0 voice assistant that can both answer questions and operate apps on their PC or phone",
     F,
-    free("https://github.com/future-agi/omega"),
-    "Free and open source (Apache-2.0); bring your own model API keys or local endpoints",
-    oss("https://github.com/future-agi/omega", "Apache-2.0"),
-    "Over 2,800 GitHub stars; repo created 10 Dec 2026. Built to orchestrate long-horizon autonomous agents and multi-agent teams under an Apache-2.0 licence.",
-)
-
-tool(
-    "all-uncensored-ai",
-    "All Uncensored AI",
-    "https://0xcodila.com/uncensored-ai/",
-    "Local AI",
-    "Free, open-source one-command installer that checks your computer or phone hardware, picks the best ranked uncensored local model, and installs and tunes it in Ollama for offline private chat.",
-    "People who want an offline, private local AI on their own hardware without manually hunting for model quants or tuning Ollama flags",
-    F,
-    free("https://github.com/51bodila/all-uncensored-ai"),
-    "Free and open source (MIT); runs offline on your own hardware via Ollama",
-    oss("https://github.com/51bodila/all-uncensored-ai", "MIT"),
-    "Over 8,400 GitHub stars; repo created 10 Dec 2026. Automatically benchmarks your device memory and GPU, selects a matching model, and configures Ollama in one command.",
+    free("https://github.com/codeWithNitish01/OpenUltron"),
+    "Free and open source (Apache-2.0); bring your own model keys or run locally",
+    oss("https://github.com/codeWithNitish01/OpenUltron", "Apache-2.0"),
+    "Over 3,100 GitHub stars and actively updated through December 2026. Covers both Windows PCs and Android (Android APK v1.0.4-test available on GitHub Releases). Pilot mode lets the voice assistant click, type and navigate native desktop or mobile interfaces.",
     local=True,
 )
 
 tool(
-    "bob",
+    "bob-3d",
     "Bob",
     "https://github.com/Bndrwe/bob",
     "Design",
-    "Single-binary 1.16 MB 3D modeling, lighting and rendering engine built for AI agents, with zero external dependencies.",
-    "Agent builders and developers who want AI agents to generate and render 3D scenes fast without installing heavy tools like Blender",
+    "Free, open-source 3D modeling, lighting and rendering engine built specifically for AI agents in a single 1.16 MB binary with no dependencies.",
+    "Builders and designers who want AI agents to generate editable 3D models, renders and animations that also open cleanly in Blender",
     F,
     free("https://github.com/Bndrwe/bob"),
-    "Free and open source (MIT); single 1.16 MB binary with no dependencies",
+    "Free and open source (MIT); single 1.16 MB standalone binary with no external dependencies",
     oss("https://github.com/Bndrwe/bob", "MIT"),
-    "Repo created 18 Dec 2026 and over 3,100 GitHub stars. The author's own benchmarks report it runs 192x faster than Blender on average and up to 2.5x faster than Sculta, building a 384x192 sphere with 268 crater cuts in about 2 seconds.",
+    "Repo created 18 Dec 2026 and already past 3,100 GitHub stars. Designed for an agent loop: your coding agent writes a short Bob script, reads structured geometry and render checks that Bob sends back, fixes its own mistakes and outputs a 3D model, image or video. Files can be opened in Blender or other 3D tools for hand editing.",
     local=True,
 )
 
 tool(
-    "ontology-anything",
-    "Ontology Anything",
-    "https://goyodrive.com/",
-    "Data analysis",
-    "Open-source stateless Rust CLI, HTTP and gRPC engine that turns text, PDFs, Office docs, tables, images, audio and video into verified, schema-grounded ontologies with provenance for every fact.",
-    "Teams and data engineers turning messy multimodal files into structured knowledge graphs (JSON-LD, Turtle, Neo4j, GraphML) with source citations",
+    "sleepytoken",
+    "sleepytoken",
+    "https://github.com/erkamyaman/sleepytoken",
+    "AI coding agent",
+    "Free, open-source overnight builder that mines your notes, TODOs and past agent sessions and uses your leftover Claude, Codex or Gemini token quota to prototype ideas while you sleep.",
+    "Developers on fixed AI coding subscriptions who leave unused quota on the table before reset and want overnight prototypes",
     F,
-    free("https://github.com/gogoymh/ontology-anything"),
-    "Free and open source (Apache-2.0); stateless Rust CLI, HTTP and gRPC engine (bring your own LLM for extraction)",
-    oss("https://github.com/gogoymh/ontology-anything", "Apache-2.0"),
-    "Over 1,800 GitHub stars; repo created 6 Dec 2026. Extracts what it can deterministically with zero model calls, sends the remainder to an LLM, and ships 17 built-in strategies scored by the authors on 200 annotated documents across 7 languages.",
+    free("https://github.com/erkamyaman/sleepytoken"),
+    "Free and open source (MIT); spends the remaining quota of your existing Claude, Codex or Gemini plans",
+    oss("https://github.com/erkamyaman/sleepytoken", "MIT"),
+    "Over 2,500 GitHub stars. Reads your Claude, Codex and Gemini sessions alongside notes, TODO comments and issues, ranks recurring ideas and dispatches your coding agents overnight before your quota resets. Includes 'sleepytoken replay' to review what was built step by step.",
 )
 
 tool(
-    "rust-blender-mcp",
-    "Rust Blender MCP",
-    "https://github.com/EL4CTEO/rust-blender-mcp",
-    "Design",
-    "Open-source Blender MCP server rewritten in Rust for fast AI-agent 3D scene control.",
-    "3D artists and developers using coding or desktop agents to control Blender via Model Context Protocol without Python bridge lag",
-    F,
-    free("https://github.com/EL4CTEO/rust-blender-mcp"),
-    "Free and open source (Apache-2.0); runs locally alongside Blender",
-    oss("https://github.com/EL4CTEO/rust-blender-mcp", "Apache-2.0"),
-    "Over 1,700 GitHub stars; repo created 3 Dec 2026. The author claims up to 20x-30x faster MCP tool calls into Blender compared with standard Python bridges.",
+    "opentv",
+    "OpenTV",
+    "https://github.com/nexu-io/opentv",
+    "AI video",
+    "Open-source, local-first alternative to Higgsfield and LibTV with 200+ templates and multi-agent workflows for creating short dramas and motion comics.",
+    "Video creators and indie studios making vertical short dramas or motion comics who want local-first templates instead of locked SaaS credits",
+    FS,
+    free("https://github.com/nexu-io/opentv"),
+    "Free and open source (Apache-2.0); local-first workspace using your own model API keys or local video models",
+    oss("https://github.com/nexu-io/opentv", "Apache-2.0"),
+    "Repo created 14 Dec 2026 and past 2,200 GitHub stars. Ships 200+ short drama and motion comic templates aimed at vertical formats (ReelShort, DramaBox, PineDrama, Hongguo), with MCP support and multi-agent story-to-video pipelines. Authors claim up to 10x lower AI video production costs compared to hosted platforms (authors' claim).",
     local=True,
 )
 
 tool(
-    "paperdraw",
-    "PaperDraw",
-    "https://github.com/xzx34/PaperDraw",
-    "Design",
-    "Open-source harness for drawing publication-ready research paper figures and tables, operated directly by coding agents such as Claude Code and Codex.",
-    "Researchers and students using Claude Code or Codex to generate clean academic diagrams and tables",
+    "shift",
+    "Shift",
+    "https://github.com/chen9965/shift",
+    "AI coding agent",
+    "Open-source coding agent harness for Claude Code, Codex and local workspaces that runs competing patches in parallel and verifies them with independent contract tests.",
+    "Engineers who want higher-confidence bug fixes from coding agents by pitting parallel patches against independent tests",
     F,
-    free("https://github.com/xzx34/PaperDraw"),
-    "Free and open source (Apache-2.0); Python 3.10+ harness driven by your existing coding agent",
-    oss("https://github.com/xzx34/PaperDraw", "Apache-2.0"),
-    "Repo created 16 Dec 2026 and over 1,090 GitHub stars. Requires Python 3.10+ and includes native interfaces for Claude Code and Codex.",
+    free("https://github.com/chen9965/shift"),
+    "Free and open source (MIT); works with your existing Claude Code, Codex or local model setup",
+    oss("https://github.com/chen9965/shift", "MIT"),
+    "Over 1,400 GitHub stars (v0.4.0 release with CLI, MCP server and Windows x64 build). Its Fast Arena runs three parallel jobs on the same bug so competing patches are separated by tests written from the specification alone, catching edge-case bugs that pass naive unit tests.",
+)
+
+tool(
+    "owlr",
+    "owlr",
+    "https://open-vsx.org/extension/JJordan0C/owlr",
+    "AI coding assistant",
+    "Free, open-source editor extension for VS Code, Cursor and Antigravity IDE that lets you watch Claude Code, Codex and Gemini read files, type edits live and map what they build.",
+    "Developers running autonomous coding agents who want live visibility into every file read, edit and shell command inside their IDE",
+    F,
+    free("https://github.com/JJordan0C/owlr-ai"),
+    "Free and open source (MIT); installs from Open VSX or source in VS Code, Cursor and Antigravity IDE",
+    oss("https://github.com/JJordan0C/owlr-ai", "MIT"),
+    "Over 1,200 GitHub stars. Opens files at the exact lines your agent reads, replays its edits live behind a named cursor, streams shell commands in a visible terminal tab and maintains a live map of the project as the agent changes it.",
+)
+
+tool(
+    "pdfctx",
+    "pdfctx",
+    "https://stanislavv01.github.io/pdfctx/",
+    "AI agent",
+    "Free, open-source MCP document retrieval server for PDF, Word, PowerPoint, HTML and Markdown that builds a section tree with page numbers and bounding boxes — with no LLM required at indexing time.",
+    "Builders connecting Claude, Cursor or MCP agents to financial filings, slide decks and long documents without vector-DB indexing costs",
+    FS,
+    free("https://github.com/StanislavV01/pdfctx"),
+    "Free and open source (MIT); local document indexing and search require no API key",
+    oss("https://github.com/StanislavV01/pdfctx", "MIT"),
+    "Over 1,100 GitHub stars. Parses PDF, Word, PowerPoint, HTML and Markdown into a structured section tree of paragraphs and tables with page and bounding-box coordinates. Authors report 97% accuracy on held-out FinanceBench questions in ~2 tool calls and 12k tokens per question, and ~50 ms local search finding the evidence page in top 10 for 84% of questions (authors' benchmarks).",
+    local=True,
+)
+
+tool(
+    "lumreels",
+    "LumReels",
+    "https://reels.lumtek.net",
+    "AI video",
+    "Free, open-source text-to-video generator in 160+ styles: AI codes animated HTML/SVG/WebGL scenes for your script and renders 9:16, 16:9, 4:3 or 3:4 MP4s with local voice-over and copyright-free music.",
+    "Short-form video creators who want stylized vertical reels with zero copyright claims and local voice/music synthesis",
+    F,
+    free("https://github.com/lumtekvn/lumreels"),
+    "Free and open source (MIT); voice-over and music synthesize locally on your machine",
+    oss("https://github.com/lumtekvn/lumreels", "MIT"),
+    "Nearly 1,000 GitHub stars. Generates code-driven animated scenes across 160+ visual styles (such as risograph poster, PS1 low-poly and long-exposure light trails) and renders directly to MP4. Synthesizes 8 music styles and ~30 sound effects locally with no licensed audio, plus local Kokoro voice-over for English and Vietnamese.",
+    local=True,
+)
+
+tool(
+    "caramel-2",
+    "Caramel-2",
+    "https://github.com/naklecha/caramel-2",
+    "AI voice",
+    "Free, open-source 1.1B-parameter text-to-speech model that runs completely offline on Apple Silicon Macs, producing natural speech with laughter, hesitation and stutters.",
+    "Mac users and indie builders who want expressive, human-sounding voice generation offline with commercial-use rights and no ElevenLabs bill",
+    F,
+    free("https://github.com/naklecha/caramel-2"),
+    "Free and open source (Apache-2.0, commercial use allowed); runs offline on Apple Silicon Macs",
+    oss("https://github.com/naklecha/caramel-2", "Apache-2.0"),
+    "Released 16 Dec 2026 and already past 840 GitHub stars. 1.1B-parameter TTS model weights are hosted on Hugging Face (naklecha/caramel-2) with two English voices (male and female) and 16 demo clips on cloudy.so/caramel. Designed to run locally on a MacBook with Apple Silicon.",
+    local=True,
 )
 
 tool(
     "chonk-cpp",
-    "Chonk.cpp",
+    "chonk.cpp",
     "https://github.com/V3sr/chonk.cpp",
     "Local AI",
-    "Open-source CUDA extensions for llama.cpp that cache active Mixture-of-Experts (MoE) weights in VRAM and overlap PCIe transfers with inference, letting large MoE models run on a single 12-32 GB GPU.",
-    "Local LLM builders with a single consumer NVIDIA GPU who want fast inference on large MoE models without multi-GPU rigs",
+    "Free, open-source local LLM inference engine for running 95B-parameter MoE models on a single 12–32 GB NVIDIA GPU by keeping hot experts in VRAM and the rest in system RAM.",
+    "Local AI enthusiasts with a single consumer NVIDIA GPU who want fast inference on large Mixture-of-Experts models like Mistral 5 Nano (95B)",
     F,
     free("https://github.com/V3sr/chonk.cpp"),
-    "Free and open source (MIT); runs locally on NVIDIA CUDA GPUs with Python 3.10+",
+    "Free and open source (MIT); runs locally on Windows or Linux with a CUDA-compatible NVIDIA GPU",
     oss("https://github.com/V3sr/chonk.cpp", "MIT"),
-    "Repo created 18 Dec 2026, over 330 GitHub stars and 424 points on Show HN. The author reports 107.9 tok/s on a single RTX 3090 with Mistral 5 Nano (95B) by keeping hot experts in VRAM and streaming cold ones from system RAM.",
+    "Hit Show HN this week (424 points, 122 comments); repo created 18 Dec 2026 with 335+ GitHub stars and v2.1.0 release. Author reports 107.9 tokens/sec on a single RTX 3090 running Mistral 5 Nano / NemoChonk 95B by caching hot MoE experts in VRAM and streaming the rest from system RAM (author's benchmark). Also supports Qwen4-35B-A3B.",
     local=True,
 )
 
 tool(
-    "kilo-code",
-    "Kilo Code",
-    "https://kilo.ai/",
-    "AI coding agent",
-    "Open-source agentic engineering platform for VS Code, JetBrains, the CLI and Kilo Desktop: build and ship with 500+ models, BYOK or local inference, plus optional team governance.",
-    "Developers and engineering teams wanting an open-source alternative to Cursor or Claude Code across VS Code, JetBrains and desktop",
-    FM,
-    paid("https://kilo.ai/pricing", 15, "monthly", has_free=True),
-    "Free ($0/mo, BYOK, local or free models); Teams $15/user/mo (14-day Enterprise trial); Enterprise custom",
-    oss("https://github.com/Kilo-Org/kilocode", "MIT"),
-    "Over 28,300 GitHub stars; Kilo Desktop launched to general availability in Dec 2026. Supports 500+ models across 60+ providers at exact provider rates with no markup on the free plan.",
+    "whiteboard",
+    "Whiteboard",
+    "https://whiteboard.build/",
+    "AI coding assistant",
+    "AI code review for 10,000-line pull requests: turns large PRs into visual, interactive RFCs with architecture diagrams, semantic diffs and auditable coding-agent session traces.",
+    "Engineering teams reviewing large AI-generated pull requests who need architecture maps and agent-prompt evidence instead of raw diffs",
+    ["freemium", "mcp"],
+    paid("https://whiteboard.build/pricing", 20, "monthly"),
+    "Free ($0 for organizations under 5 people: up to 4 seats, 100 Devbot reviews/mo, unlimited MCP reviews with your own agent); Team $20/user/mo (free until Jan 31; unlimited seats, 100 Devbot reviews/mo or bring your own Anthropic/Gemini/OpenAI-compatible key); Open source $0 forever for public open-source repos",
+    None,
+    "YC W26; launched on Show HN this week (69 points, 38 comments). Turns pull requests into clickable architecture diagrams and visual walkthroughs that zoom down to code diffs, links design decisions back to the coding agent's prompts/traces and syncs comments with GitHub via its GitHub App or MCP.",
 )
 
-# ---- placements on existing anchors ----
+# ---- placements ----------------------------------------------------------------------------------------------
 A = {a["slug"]: a for a in db["anchors"]}
 
 
@@ -314,19 +319,20 @@ def add(rec, *slugs):
     rec["contentUpdatedAt"] = D
 
 
-placements = {
-    "claude": ["deskdive", "divemakeup", "skyfall"],
-    "manus": ["deskdive", "divemakeup", "jiwa", "anydive", "omega"],
-    "runway": ["opentv", "explainer-video"],
+for k, v in {
+    "claude-code": ["gstack", "graphify", "sleepytoken", "shift", "owlr"],
+    "cursor": ["graphify", "owlr", "whiteboard"],
+    "github-copilot": ["whiteboard"],
+    "devin": ["shift"],
+    "runway": ["explainer-video", "opentv", "lumreels"],
+    "synthesia": ["explainer-video"],
     "kling": ["opentv"],
-    "chatgpt": ["all-uncensored-ai"],
-    "figma": ["bob", "rust-blender-mcp"],
-    "perplexity": ["ontology-anything"],
-    "claude-code": ["explainer-video", "paperdraw", "kilo-code"],
-    "cursor": ["kilo-code"],
-    "deepseek": ["chonk-cpp"],
-}
-for k, v in placements.items():
+    "pika": ["opentv"],
+    "opus-clip": ["lumreels"],
+    "elevenlabs": ["caramel-2"],
+    "murf": ["caramel-2"],
+    "speechify": ["caramel-2"],
+}.items():
     add(A[k], *v)
 
 json.dump(db, open("src/data/db.json", "w"), indent=1, ensure_ascii=False)

@@ -1,4 +1,4 @@
-#SNAPSHOT {"url":"https://github.com/lymvista/DeskDive","finalUrl":"https://github.com/lymvista/DeskDive","fetchedAt":"2026-12-23T04:33:13.368Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"37f63fe99645e8c38217431117b33f2155be07cadea20f9316a72352820acbea"}
+#SNAPSHOT {"url":"https://github.com/lymvista/DeskDive","finalUrl":"https://github.com/lymvista/DeskDive","fetchedAt":"2026-12-23T04:35:03.869Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"37f63fe99645e8c38217431117b33f2155be07cadea20f9316a72352820acbea"}
 GitHub - lymvista/DeskDive: Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. · GitHub 
  Skip to content
  Navigation Menu

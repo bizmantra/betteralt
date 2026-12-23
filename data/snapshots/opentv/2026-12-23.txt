@@ -1,4 +1,4 @@
-#SNAPSHOT {"url":"https://github.com/nexu-io/opentv","finalUrl":"https://github.com/nexu-io/opentv","fetchedAt":"2026-12-23T04:33:13.999Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"207d9e707c04b66c17cb73308fe139ea0d8e48d43b9c57f89b5dba3b7dfedbd0"}
+#SNAPSHOT {"url":"https://github.com/nexu-io/opentv","finalUrl":"https://github.com/nexu-io/opentv","fetchedAt":"2026-12-23T04:35:04.828Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"207d9e707c04b66c17cb73308fe139ea0d8e48d43b9c57f89b5dba3b7dfedbd0"}
 GitHub - nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok. · GitHub 
  Skip to content
  Navigation Menu

@@ -1,4 +1,4 @@
-#LICENSE {"repo":"https://github.com/V3sr/chonk.cpp","api":"https://api.github.com/repos/V3sr/chonk.cpp/license","spdx":"MIT","name":"MIT License","file":"https://github.com/V3sr/chonk.cpp/blob/main/LICENSE","fetchedAt":"2026-12-23T04:33:20.813Z"}
+#LICENSE {"repo":"https://github.com/V3sr/chonk.cpp","api":"https://api.github.com/repos/V3sr/chonk.cpp/license","spdx":"MIT","name":"MIT License","file":"https://github.com/V3sr/chonk.cpp/blob/main/LICENSE","fetchedAt":"2026-12-23T04:35:26.917Z"}
 MIT License
 
 Copyright (c) 2026 V3sr

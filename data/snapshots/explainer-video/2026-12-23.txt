@@ -1,4 +1,4 @@
-#SNAPSHOT {"url":"https://github.com/doorlessai/explainer-video","finalUrl":"https://github.com/doorlessai/explainer-video","fetchedAt":"2026-12-23T04:33:14.117Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"1a37aa126489c97b46c3f5c2a638c7f02dbbbee8e45cf82adbc257378ce9f3c0"}
+#SNAPSHOT {"url":"https://github.com/doorlessai/explainer-video","finalUrl":"https://github.com/doorlessai/explainer-video","fetchedAt":"2026-12-23T04:35:03.908Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"1a37aa126489c97b46c3f5c2a638c7f02dbbbee8e45cf82adbc257378ce9f3c0"}
 GitHub - doorlessai/explainer-video: Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor. · GitHub 
  Skip to content
  Navigation Menu

@@ -1,0 +1,56 @@
+#SNAPSHOT {"url":"https://whiteboard.build/pricing","finalUrl":"https://whiteboard.build/pricing","fetchedAt":"2026-12-23T04:35:16.822Z","method":"playwright","region":"us","currency":"USD","http":200,"sha256":"770c471b94c8cf809d40c75385ea6ac06159d4ed5366b82f24cb330548453b4f"}
+┌─ 0 · pricing ─┐
+docs
+pricing(1)
+Always free for small teams and open source, transparent pricing for everyone else.
+┌─ 1 · free ─┐
+Free
+$0
+For organizations with fewer than 5 people
+People
+Up to 4
+Devbot reviews
+100 a month
+Reviews over MCP
+Unlimited, with your own agent
+start free
+┌─ 2 · team ─┐
+Team
+$0
+▮ Free until January 31
+Then $20 per user per month
+Everything in Free, plus:
+People
+Any number
+Devbot reviews
+100 a month, or use your own API key
+Your own API key
+Anthropic, Gemini or OpenAI-compatible
+start with your team
+┌─ 3 · open source ─┐
+Open source
+$0
+▮ Free forever
+For public repositories with an open-source license
+People
+Any number of contributors
+Devbot reviews
+Unlimited
+Reviews over MCP
+Unlimited, with your own agent
+start your project
+┌─ 4 · man pricing ─┐
+EVERY PLAN
+Visual walkthroughs, semantic diffs, agent sessions, code navigation and GitHub comment sync.
+DEVBOT
+Devbot is our hosted agent. It writes a pull request’s whiteboard and answers questions in comments. Your own coding agent can write whiteboards over MCP, without using devbot reviews.
+YOUR OWN API KEY
+On Team, owners and admins can save an Anthropic, Gemini or OpenAI-compatible key. Devbot then runs on your key for that provider.
+SELF-HOSTING
+Self-hosting is in alpha. Get in touch
+[whiteboard.build]
+0:whiteboard
+1:features
+2:pricing
+3:docs
+open whiteboard

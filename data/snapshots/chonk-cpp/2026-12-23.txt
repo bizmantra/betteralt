@@ -1,4 +1,4 @@
-#SNAPSHOT {"url":"https://github.com/V3sr/chonk.cpp","finalUrl":"https://github.com/V3sr/chonk.cpp","fetchedAt":"2026-12-23T04:33:15.605Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"ea56082234bb94684446d3d9c4b8166cc7a508e4ce9394d60add32c221c53d44"}
+#SNAPSHOT {"url":"https://github.com/V3sr/chonk.cpp","finalUrl":"https://github.com/V3sr/chonk.cpp","fetchedAt":"2026-12-23T04:35:06.532Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"ea56082234bb94684446d3d9c4b8166cc7a508e4ce9394d60add32c221c53d44"}
 GitHub - V3sr/chonk.cpp: CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference. · GitHub 
  Skip to content
  Navigation Menu

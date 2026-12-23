@@ -1,0 +1,741 @@
+#SNAPSHOT {"url":"https://github.com/StanislavV01/pdfctx","finalUrl":"https://github.com/StanislavV01/pdfctx","fetchedAt":"2026-12-23T04:35:05.723Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"b3cf88064f126410a763382b9f641aa0b6ec0ee252f1a311d5965e610e1f59c9"}
+GitHub - StanislavV01/pdfctx: Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search. · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ StanislavV01
+ pdfctx
+ Repository navigation
+ Code
+ Issues
+ 1
+  ( 1 )
+ Pull requests
+ 2
+  ( 2 )
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ pdfctx
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 11
+  ( 11
+)
+ Star 1.1k
+  ( 1.1k
+)
+ You must be signed in to star a repository
+ About
+ Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.
+ stanislavv01.github.io/pdfctx/
+ Topics
+ agents
+ ai-agents
+ claude
+ document-retrieval
+ fastapi
+ financebench
+ llm
+ mcp
+ mcp-server
+ nextjs
+ pdf
+ python
+ rag
+ retrieval
+ sqlite
+ Resources
+ Readme
+ MIT license
+ Activity
+ Stars
+ 1.1k stars
+ Watchers
+ 4 watching
+ Forks
+ 11 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 111 Commits
+ 111 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .claude-plugin
+ .claude-plugin
+ .github/
+ workflows
+ .github/
+ workflows
+ bench
+ bench
+ deploy
+ deploy
+ docs
+ docs
+ packaging/
+ mcpb
+ packaging/
+ mcpb
+ scripts
+ scripts
+ site
+ site
+ skills/
+ pdfctx
+ skills/
+ pdfctx
+ src/
+ pdfctx
+ src/
+ pdfctx
+ tests
+ tests
+ web
+ web
+ .gitignore
+ .gitignore
+ .seaworthy.json
+ .seaworthy.json
+ Dockerfile
+ Dockerfile
+ LICENSE
+ LICENSE
+ README.md
+ README.md
+ fly.toml
+ fly.toml
+ glama.json
+ glama.json
+ pyproject.toml
+ pyproject.toml
+ ruff.toml
+ ruff.toml
+ server.json
+ server.json
+ View all files
+ Repository files navigation
+ README
+ MIT license
+ More items
+ 📑 pdfctx
+ Document retrieval for AI agents: PDF, Word, PowerPoint, HTML and Markdown. An agent using pdfctx answers 97% of held-out FinanceBench questions, the same as PageIndex, with no model at indexing time, in about 2 tool calls and 12k tokens per question. Search alone finds the evidence page in the top 10 for 84% of questions, or 76% across all 84 filings at once, in about 50 ms, with no API key. 
+ pdfctx turns documents into a section tree of paragraphs and tables with page + bounding box on every block, and
+gives agents (Claude, Cursor, any MCP client) tools to navigate, search, cite and pack context. It reads
+borderless SEC-style tables row by row, and it logs every read.
+ The web demo ( web/ ) on a real 10-K. The question is "purchases of property, plant and equipment 2018". The
+right panel lists the hits and what context_pack hands the agent. Each hit is boxed on the page it came from.
+The image is regenerated by CI. 
+ Results: agents answering FinanceBench
+ The real test of a retrieval tool is an agent using it. bench/agent.py gives a model the question and a
+set of tools, lets it call them for up to 12 turns, and grades the final answer by two standards in one
+grader call: strict (the reference in substance, numbers equal at its precision) and lenient (the
+criteria of the open-sourced Mafin 2.5 / PageIndex FinanceBench evaluation: rounding ignored unless it
+changes the conclusion, supersets accepted). Held-out test split, 67 questions, every system answered
+by gpt-6.2-sol and graded by gpt-6.2-astra , 2026-12-13:
+ told which filing the question is about
+ strict
+ lenient
+ tool calls
+ tokens / question
+ p50
+ indexing
+ agent + pdfctx 
+ 0.776 
+ 0.970 
+ 2.2
+ 11.5k
+ 5.0 s
+ no model, ~5 min for 84 filings
+ PageIndex 0.8.11 (open source)
+ 0.776
+ 0.970
+ n/a
+ not counted*
+ 7.9 s
+ a model reads every page
+ all 84 filings, no hint
+ strict
+ lenient
+ tool calls
+ tokens / question
+ agent + pdfctx 
+ 0.791 
+ 0.955
+ 2.9
+ 13.5k
+ agent + page-level BM25
+ 0.746
+ 0.955
+ 4.3
+ 16.6k
+ agent + pdfctx, file names anonymised 
+ 0.746 
+ 0.940 
+ 3.2
+ 15.2k
+ agent + page-level BM25, file names anonymised
+ 0.716
+ 0.910
+ 4.5
+ 19.2k
+ All 150 questions (83 of them were used to tune pdfctx's retrieval, so read this as a second look, not
+a held-out number): pdfctx answers 0.753 strict / 0.960 lenient with 2.4 tool calls and 12.0k tokens per
+question; page search 0.713 / 0.960 with 3.8 calls and 14.9k tokens. Paired: strict 8 won, 2 lost
+(+0.040, 95% CI [0.000, +0.080]); lenient 1 and 1; 19% fewer tokens.
+ Same accuracy as PageIndex , question for question under lenient grading (both miss the same 2);
+under strict grading each answers 3 that the other misses. pdfctx gets there without an LLM pass over
+the documents and answers about a third faster.
+ Better than page search : 5 questions won and 2 lost under strict grading, with a third fewer tool
+calls and a fifth fewer tokens. FinanceBench's file names ( AMCOR_2020_10K ) tell a page-search agent
+which document to read; with names anonymised pdfctx answers 94.0% (lenient) and page search 91.0%
+(strict: 5 won, 3 lost; lenient: 3 won, 1 lost), with page search using 26% more tokens.
+ Under a 3-call limit (all 67) both answer 0.746 strict; page search answers two more under lenient
+grading (0.970 vs 0.940), and pdfctx uses 2.2 calls to its 3.1.
+ 67 questions is a small set: one question is 1.5 points, and none of these differences is
+statistically significant except the indexing cost.
+ * PageIndex's own chat calls bypassed the token ledger; only its grading was counted. Its indexing of
+the 29 test filings was done once and cached. Every run is capped by a token budget and logged; results
+are in bench/results/agent-*.json and pageindex-test.json , and python -m bench.agent --help repeats
+them.
+ Results: FinanceBench retrieval
+ v0.3–v0.4 (current defaults: v0.4 adds section intent, below)
+ Evidence page in the top 10 (R@10), FinanceBench open set. Held-out is the test split: 67 questions
+on a third of the filings, never used to choose a setting; v0.3 was tuned on the other 83 and run on
+ test once, after the settings were frozen. "All filings" searches the 84 filings at once with no hint
+of which one is meant.
+ page-level BM25
+ pdfctx v0.2.0
+ pdfctx v0.3
+ pdfctx v0.4 
+ held-out, one filing
+ 0.403
+ 0.567
+ 0.672
+ 0.746 †
+ held-out, all filings
+ 0.134
+ 0.373
+ 0.627
+ 0.702 †
+ all 150, one filing
+ 0.507
+ 0.673
+ 0.800
+ 0.840 
+ all 150, all filings
+ 0.187
+ 0.500
+ 0.713
+ 0.760 
+ tokens for the top 5
+ 4,615
+ 419
+ 326
+ 325
+ latency p50, all filings
+ 11 ms
+ 148 ms
+ 53 ms
+ 50 ms
+ † v0.4's section intent (open-ended questions favour the headings that answer them: Legal Proceedings,
+Business Combinations, Risk Factors…) was written after the categories of v0.3's held-out misses had been
+seen, so its held-out gain is less clean than v0.3's; LegalBench-RAG, never tuned on, is unchanged by it.
+For comparison, the best method in a 2026 study of FinanceBench retrieval (a trained page scorer) finds
+the evidence page in the top 5 for 55% of questions across all filings; pdfctx v0.4 does for 65%.
+ Against v0.2.0 on the held-out questions (paired bootstrap, 5,000 resamples): all filings +0.254 ,
+95% CI [+0.164, +0.358], 17 questions won and 0 lost; one filing +0.104 [+0.030, +0.194], 8 won,
+1 lost. What changed, found by logging every stage and sorting every miss into a cause
+( python -m bench.diagnose ):
+ Name-aware routing. Long earnings releases used to win the document vote on generic words
+("operating margin"), so a question about Lockheed Martin could route to Ulta Beauty. The words a
+question capitalises (Lockheed Martin, 3M, JnJ, JPM), weighted by how rare they are across documents,
+now decide; the right filing is the top pick for 86% of tuning questions, up from 54%.
+ Search one document when the question names it. When the top document is named and clearly ahead
+(or the year settles it among one company's filings), search only it; a query that names nothing is
+still spread over every matching document. This also cut corpus latency from 148 ms to 53 ms.
+ Statement pages. Line-item questions (net AR, revenue growth, free cash flow) are answered on the
+balance sheet, income or cash flow statement, which BM25 often ranks below MD&A prose about the same
+items. Pages are tagged by their statement title or row labels, questions by the items they ask about,
+and matching pages are favoured; questions about segments or regions favour segment tables instead.
+ 500 candidates instead of 200, so a statement page deep in a 260-page 10-K still reaches the ranker.
+ Every search can now be traced: pass a Trace to search() or set PDFCTX_LOG=debug for one log line
+per search with stage timings and the routing decision. The miss analysis and the next steps are in
+ docs/PLAN.md 
+.
+ v0.2 and earlier
+ FinanceBench
+ (open set) has 150 questions about 84 SEC filings
+(10-K, 10-Q, 8-K, earnings releases), and each question is labeled with its evidence pages. Below, each system
+retrieves 10 passages from the question's filing, and we measure whether an evidence page is among them. No LLM
+is involved and nothing is graded by a model.
+ system (single-document scope, v0.2)
+ R@1
+ R@3
+ R@5
+ R@10
+ MRR@10
+ tokens for top-5
+ page-level BM25 (what most "chat with PDF" tools do)
+ 0.147
+ 0.233
+ 0.360
+ 0.507
+ 0.230
+ 4,615
+ pdfctx: structure
+ 0.160
+ 0.267
+ 0.333
+ 0.453
+ 0.237
+ 586
+ pdfctx: + section context
+ 0.160
+ 0.267
+ 0.353
+ 0.500
+ 0.242
+ 572
+ pdfctx: + table rows
+ 0.167
+ 0.313
+ 0.393
+ 0.567
+ 0.269
+ 458
+ pdfctx: + finance glossary (default) 
+ 0.200 
+ 0.407 
+ 0.500 
+ 0.673 
+ 0.332 
+ 419 
+ pdfctx: + dense vectors + cross-encoder rerank (no glossary)
+ 0.267
+ 0.447
+ 0.540
+ 0.713
+ 0.389
+ 505
+ jztan/pdf-mcp 
+ pdf_search , mode auto
+ 0.247
+ 0.427
+ 0.553
+ 0.693
+ 0.368
+ 940
+ The default finds the evidence page in the top 10 for 67% of questions, against 51% for page search,
+and hands the agent 11× fewer tokens. The paired bootstrap ( python3 -m bench.compare , 10,000 resamples)
+puts the gain over page search clear of noise at every cutoff from R@3 to R@10:
+ vs page-level BM25
+ R@1
+ R@3
+ R@5
+ R@10
+ difference
+ +0.053
+ +0.173
+ +0.140
+ +0.167
+ 95% CI
+ [−0.007, +0.113]
+ [+0.093, +0.253]
+ [+0.047, +0.233]
+ [+0.087, +0.247]
+ questions won / lost
+ 15 / 7
+ 35 / 9
+ 37 / 16
+ 34 / 9
+ What moved the number is vocabulary. Questions say "FY2018 capital expenditure" or "quick ratio" ;
+the filing says "Purchases of property, plant and equipment" and "Total current assets" . The glossary
+( src/pdfctx/glossary.py 
+, 29 entries) adds a statement's own line-item words to the
+query when a question uses a finance term. Table rows already carry their headers and years, so the
+expanded query lands on the exact row. By FinanceBench question type, R@10 rises from 0.64 to 0.78 on
+metric questions and from 0.40 to 0.56 on domain questions. Novel questions stay flat (0.66 → 0.68).
+ How far to trust this: 
+ No held-out split for these v0.2 numbers (v0.3 above has one). Every change up to v0.2 was kept or
+reverted on the same 150 questions reported here. The glossary entries are textbook definitions, but I wrote them knowing what
+kinds of questions FinanceBench asks. Treat the numbers as optimistic. From v0.2 the runner splits the
+filings into tune and test ( --split , about a third held out, by filing), and new defaults are
+chosen on tune only.
+ Tokens count passage text only (len/4), not the JSON fields around it.
+ Full log. bench/results/CHANGELOG.md 
+ records every choice, including
+what did not work: summed page boosts lost to boilerplate, and document routing hurt corpus search.
+ Compared with pdf-mcp and the reranker, it is a tie. Both score higher than the lexical default,
+but within noise. Against the default, pdf-mcp gets R@10 +0.020 with 95% CI [−0.073, +0.107], and the
+reranker +0.040 [−0.033, +0.113]. Rank-1 leans their way (+0.047 and +0.067), and the CIs still cross
+zero. By question type the rankings differ: on human-written "novel" questions both reach 0.82–0.84
+R@10 against 0.68, while on domain questions the glossary leads (0.56 against 0.52 and 0.46).
+ The difference is cost. Median latency per question was 45 ms for the default, 8.5 s for the
+reranker (CPU) and 20 s for pdf-mcp, which re-reads the filing for each query. pdf-mcp also returns
+2.2× the tokens. The latencies come from different machines (default measured locally, the other two on
+CI runners), so compare orders of magnitude only.
+ Dense vectors alone ( pdfctx-hybrid ) did not finish within the 5-hour CI limit. Embedding every
+block and table row of 84 filings on a 4-core runner is too slow, so dense search stays opt-in
+( pdfctx[embed] ).
+ Corpus scope (search all 84 filings at once) is where v0.2 moved most. Each document gets a card 
+(title, file name, cover page, top-level sections, the years it covers), and a question is first routed to
+the documents its card matches, so "3M's FY2018 capex" lands in 3M's 2018 10-K and not in Boeing's. R@10
+across all 150 questions went from 0.213 to 0.500 (0.433 with file names left out of the cards and
+before the scoring change below). On the held-out test questions it went from 0.104 to 0.373. Agents can call the same ranking directly
+with find_documents 
+( details
+).
+ Single-shot answers (v0.2.0, superseded by the agent results above)
+ One model call with a 4,000-token context from each system, all filings, held-out split: page-level BM25
+0.269, pdfctx v0.2.0 0.313 (strict grading). Kept for the record; an agent with tools is how pdfctx is
+used, and v0.3 more than doubled the retrieval these answers were built on.
+ Results: LegalBench-RAG
+ LegalBench-RAG
+ (contracts, NDAs, M&A agreements,
+privacy policies) scores returned character spans against the marked answer spans, on the authors'
+"mini" sample (up to 194 questions per sub-benchmark, equally weighted). No model is involved:
+ k
+ 1
+ 2
+ 4
+ 8
+ 16
+ 32
+ recall@k (v0.3)
+ 0.479 
+ 0.505 
+ 0.532 
+ 0.581 
+ 0.642 
+ 0.690 
+ recall@k (v0.2.0)
+ 0.423
+ 0.496
+ 0.531
+ 0.578
+ 0.631
+ 0.688
+ precision@k (v0.3)
+ 0.032
+ 0.031
+ 0.034
+ 0.034
+ 0.034
+ 0.032
+ Search latency p50 is 14 ms (35 ms in v0.2.0). Nothing in v0.3 was tuned on LegalBench-RAG, so its gain
+is an independent check that the routing changes carry over from filings to contracts. Precision is low by construction: pdfctx returns whole paragraphs and
+sections, while the answer spans are often a sentence. python -m bench.legalbench repeats the run.
+ Why it works
+ Structure, not chunks. PDFium (via pypdfium2) gives every character a box. pdfctx rebuilds words, lines,
+columns and paragraphs, and drops running headers, footers and page numbers, including the ones HTML-to-PDF
+converters print mid-page. Headings and bookmarks become a section tree.
+ Tables without borders. SEC filings draw tables with whitespace only, and ruling-line detectors find
+nothing in them. pdfctx finds tables from text alignment: a label plus right-aligned numeric cells, with year
+and caption lines above. Each row is indexed with its headers and caption:
+ Consolidated Statement of Cash Flows · (Millions) › Purchases of PP&E | 2018: (1,577) | 2017: (1,373) .
+A table that runs onto the next page without repeating its header keeps the header from the previous page.
+ Page-aware ranking. One result per page, a bounded boost for pages with several matches, and the most
+specific match (a row rather than the whole table). This is how small units beat whole pages on recall while
+staying cheap.
+ Every format, one structure. Word, PowerPoint, HTML and Markdown are read from their own markup
+(Word heading styles and page breaks, one page per slide with shape boxes and speaker notes, <h1> – <h6> 
+and <table> , # headings and pipe tables), so the same tools, table rows and citations work on all of
+them. For scans, charts and unusual PDF layouts, pip install "pdfctx[docling]" and set
+ PDFCTX_PARSER=docling to parse PDFs with Docling
+ instead.
+ Everything local by default. BM25 lives in SQLite FTS5 and the whole index is one file. Dense vectors
+and reranking are optional, either local (fastembed, ONNX on CPU) or through OpenAI / Voyage / Cohere keys.
+ Tools for agents
+ Tool
+ What it returns
+ list_documents 
+ indexed documents with status ( ok , no_text , encrypted , failed )
+ find_documents(query, k) 
+ which documents a question is about, ranked from title, file name, cover page and the years they cover
+ outline(doc_id) 
+ the section tree with ids and pages
+ read_section(section_id, max_tokens) 
+ a whole section, sub-sections included, in reading order
+ search(query, doc_ids, k) 
+ paragraphs, tables or single table rows, with page, bbox and section path
+ get_table(table_id, format) 
+ a full table as markdown or CSV, with its caption
+ extract_metrics(metrics, years, doc_ids) 
+ financial line items by year from the statement tables, each with its citation
+ cite(block_id) 
+ file, page, bounding box and the verbatim text, so the user can verify
+ context_pack(query, budget_tokens) 
+ the best evidence within a token budget, deduplicated and in document order
+ plan_read(doc_id, question, chunk_tokens) 
+ a whole document as section-aligned chunks, with relevance to a question, for "list every…" and "summarise" questions
+ read_chunk(chunk_id) 
+ one chunk, block by block, for the agent or a sub-agent to read
+ ask_document(doc_id, question) 
+ only when ANTHROPIC_API_KEY or OPENAI_API_KEY is set: the server reads every chunk with a model and merges a cited answer
+ Search answers questions about specific facts. Questions about a whole document ("list every risk
+factor", "how did guidance change through the report") need every part read, and one long context loses
+the middle. plan_read splits the document into chunks along its sections; the agent reads each chunk,
+or hands chunks to sub-agents in parallel, keeps facts with their block ids, and merges. This is the
+ Recursive Language Model
+ pattern, run by the agent and needing no
+model key in pdfctx.
+ All tools are read-only ( readOnlyHint ). Errors come back as readable tool errors. Every call is appended to an
+audit log: which client, which tool, which blocks it received.
+ $ pdfctx audit --db 10k/.pdfctx/index.db
+2026-11-27T01:18:23.062+00:00 claude search {"doc_ids": null, "k": 3, "query": "purchases of property plant and equipment 2018"} → 3 block(s)
+2026-11-27T01:18:23.063+00:00 claude get_table {"format": "markdown", "table_id": "d34948841326:b797"} → 1 block(s)
+ Quick start
+ pip install pdfctx #
+ or run without installing: uvx pdfctx …
+pdfctx index ~
+/Documents/contracts
+pdfctx search "
+termination notice period "
+ --db ~
+/Documents/contracts/.pdfctx/index.db 
+ Claude Code 
+ claude mcp add pdfctx -- uvx pdfctx serve ~
+/Documents/contracts 
+ Or install the plugin, which adds the server for the current project plus a skill that teaches Claude
+the outline → search → cite workflow:
+ /plugin marketplace add StanislavV01/pdfctx
+/plugin install pdfctx@pdfctx
+ Claude Desktop, one click : download pdfctx-vX.Y.Z.mcpb from the
+ latest release
+, double-click it and pick your
+documents folder.
+ Claude Desktop (manual) / Cursor 
+ {
+ "mcpServers"
+: {
+ "pdfctx"
+: {
+ "command"
+: "
+uvx "
+,
+ "args"
+: [ "
+pdfctx "
+, "
+serve "
+, "
+/Users/me/Documents/contracts "
+]
+ }
+ }
+} 
+ The folder is indexed on start, and files that are added, changed or deleted are re-indexed on the next tool
+call.
+ Try the web demo locally (Python 3.11+, Node 20+). One command installs everything, indexes a real 10-K
+(or your folder) and opens the UI on http://localhost:3000
+:
+ ./scripts/demo.sh #
+ or: ./scripts/demo.sh ~/Documents/reports
+ ./scripts/cloud-demo.sh runs pdfctx Cloud the same way, with landing, sign-in, metrics table and API keys.
+The sign-in link is printed in the terminal. Plans: Free 1,000 pages, Pro $19/month for 10,000 pages, Team $99/month for
+100,000 pages; searches are unlimited. Releasing and launching are described in docs/LAUNCH.md
+. Deploying it is described in docs/DEPLOY.md
+.
+ HTTP (REST + remote MCP) 
+ pdfctx serve-http ~
+/Documents/contracts --port 8000 --uploads ./uploads
+curl "
+localhost:8000/v1/search?q=termination%20notice "
+curl -X POST localhost:8000/v1/context -H '
+content-type: application/json '
+ \
+ -d '
+{"query": "revenue by region 2024", "budget_tokens": 1500} '
+ #
+ MCP clients connect to http://localhost:8000/mcp
+ Every route checks the Host and Origin headers, which blocks DNS-rebinding and cross-site requests. By
+default only localhost is allowed. Binding to another address ( --host 0.0.0.0 ) refuses to start until
+ PDFCTX_ALLOWED_HOSTS lists the public host names. Set PDFCTX_WEB_ORIGIN to allow a separate web UI.
+ Uploads ( POST /v1/documents , raw PDF body with content-type: application/pdf ) are off unless --uploads is set, and are limited to 20 MB and
+300 pages. GET /v1/documents/{id}/pages/{n}.png renders a page so a UI can draw cited boxes on it.
+ Better recall with local models (first run downloads ~200 MB of ONNX models):
+ pip install "
+pdfctx[embed] "
+pdfctx serve ~
+/Documents/contracts --embed fastembed --rerank fastembed 
+ Limits
+ Scanned pages are read with OCR when the tesseract binary is installed ( PDFCTX_OCR_LANG ,
+default eng ; at most PDFCTX_OCR_MAX_PAGES pages per document, default 300). Without tesseract
+they are reported as no_text .
+ Word, HTML, Markdown and text files have no fixed layout: their blocks carry page numbers (Word: from
+the page breaks Word recorded; the others: page 1) but zero bounding boxes. PowerPoint keeps shape boxes.
+ Uploads over HTTP accept PDFs only; the other formats are indexed from folders.
+ Tables in PDFs are detected from alignment. Unusual layouts can split or merge rows, and get_table always
+returns what was parsed, so it can be checked.
+ Token counts are estimates ( len / 4 ).
+ Some HTML-to-PDF converters letter-space words in the text layer itself ( Busines s ). pdfctx keeps what
+the PDF says.
+ Development
+ pip install -e "
+.[dev] "
+ &&
+ pytest
+python -m bench.financebench --systems baseline,pdfctx-tables --scope doc #
+ downloads FinanceBench (~160 MB)
+ The repository uses its own quality gate,
+ seaworthy
+: ruff and pytest must pass before every commit, and
+test tampering is flagged.
+ License
+ MIT. FinanceBench data (CC BY-NC 4.0) is downloaded at run time and not redistributed.
+ About
+ Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.
+ stanislavv01.github.io/pdfctx/
+ Topics
+ agents
+ ai-agents
+ claude
+ document-retrieval
+ fastapi
+ financebench
+ llm
+ mcp
+ mcp-server
+ nextjs
+ pdf
+ python
+ rag
+ retrieval
+ sqlite
+ Resources
+ Readme
+ MIT license
+ Activity
+ Stars
+ 1.1k stars
+ Watchers
+ 4 watching
+ Forks
+ 11 
+ forks
+ Report repository
+ Releases
+ Packages
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

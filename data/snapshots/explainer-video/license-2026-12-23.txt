@@ -1,4 +1,4 @@
-#LICENSE {"repo":"https://github.com/doorlessai/explainer-video","api":"https://api.github.com/repos/doorlessai/explainer-video/license","spdx":"MIT","name":"MIT License","file":"https://github.com/doorlessai/explainer-video/blob/main/LICENSE","fetchedAt":"2026-12-23T04:33:18.419Z"}
+#LICENSE {"repo":"https://github.com/doorlessai/explainer-video","api":"https://api.github.com/repos/doorlessai/explainer-video/license","spdx":"MIT","name":"MIT License","file":"https://github.com/doorlessai/explainer-video/blob/main/LICENSE","fetchedAt":"2026-12-23T04:35:20.978Z"}
 MIT License
 
 Copyright (c) 2026 Crazy Mei (@CrazyKaomei / github.com/kaomei)

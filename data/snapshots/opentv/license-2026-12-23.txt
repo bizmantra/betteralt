@@ -1,4 +1,4 @@
-#LICENSE {"repo":"https://github.com/nexu-io/opentv","api":"https://api.github.com/repos/nexu-io/opentv/license","spdx":"Apache-2.0","name":"Apache License 2.0","file":"https://github.com/nexu-io/opentv/blob/main/LICENSE","fetchedAt":"2026-12-23T04:33:18.102Z"}
+#LICENSE {"repo":"https://github.com/nexu-io/opentv","api":"https://api.github.com/repos/nexu-io/opentv/license","spdx":"Apache-2.0","name":"Apache License 2.0","file":"https://github.com/nexu-io/opentv/blob/main/LICENSE","fetchedAt":"2026-12-23T04:35:23.364Z"}
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
