@@ -145,14 +145,14 @@
         "paid"
       ],
       "pricing": {
-        "summary": "Free plan; Pro $14.99/mo excl. taxes (includes Vibe for coding); Team $24.99/user/mo excl. taxes",
+        "summary": "Free plan; Pro $14.99/mo excl. taxes (includes Vibe for coding); Max $74.99/mo excl. taxes; Team $24.99/user/mo excl. taxes",
         "fromUsdMonthly": 14.99,
         "hasFreePlan": true,
         "verified": true,
         "sourceUrl": "https://mistral.ai/pricing",
         "lastChecked": "2026-12-24",
         "currency": "USD",
-        "lastChangedAt": "2026-10-17",
+        "lastChangedAt": "2026-12-24",
         "fromBilling": "monthly"
       },
       "openSource": null,
@@ -4961,14 +4961,14 @@
         "paid"
       ],
       "pricing": {
-        "summary": "Pro $16/user/mo, Premium $24/user/mo (billed annually)",
+        "summary": "Pro $16/user/mo, Premium $24/user/mo (billed annually); SSO/SAML and SCIM add-ons $125/mo each for the whole workspace on Pro and Premium",
         "fromUsdMonthly": 16,
         "hasFreePlan": null,
         "verified": true,
         "sourceUrl": "https://www.tella.tv/pricing",
         "lastChecked": "2026-12-24",
         "currency": "USD",
-        "lastChangedAt": "2026-12-10",
+        "lastChangedAt": "2026-12-24",
         "fromBilling": "annual"
       },
       "openSource": null,
@@ -12828,6 +12828,42 @@
         "before": "data/snapshots/quillbot/2026-12-21.txt",
         "after": "data/snapshots/quillbot/2026-12-24.txt",
         "note": "QuillBot Premium (India pricing, billed annually) increased from ₹334/mo to ₹399/mo (+19.5%). Free plan remains ₹0."
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "slug": "mistral-le-chat",
+      "kind": "new plan",
+      "old": "Free plan; Pro $14.99/mo excl. taxes (includes Vibe for coding); Team $24.99/user/mo excl. taxes",
+      "new": "Free plan; Pro $14.99/mo excl. taxes (includes Vibe for coding); Max $74.99/mo excl. taxes; Team $24.99/user/mo excl. taxes",
+      "sourceUrl": "https://mistral.ai/pricing",
+      "id": "2026-12-24-mistral-le-chat",
+      "region": "US",
+      "currency": "USD",
+      "plan": "Max",
+      "type": "vendor_change",
+      "evidence": {
+        "before": "data/snapshots/mistral-le-chat/2026-12-21.txt",
+        "after": "data/snapshots/mistral-le-chat/2026-12-24.txt",
+        "note": "Mistral added a Max plan at $74.99/mo excluding taxes, for heavy all-day use of Vibe, with 5x Pro usage. Free, Pro $14.99/mo and Team $24.99/user/mo are unchanged. Amounts are in USD."
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "slug": "tella",
+      "kind": "new price",
+      "old": "Pro $16/user/mo, Premium $24/user/mo (billed annually)",
+      "new": "Pro $16/user/mo, Premium $24/user/mo (billed annually); SSO/SAML and SCIM add-ons $125/mo each for the whole workspace on Pro and Premium",
+      "sourceUrl": "https://www.tella.tv/pricing",
+      "id": "2026-12-24-tella",
+      "region": "US",
+      "currency": "USD",
+      "plan": "SSO/SAML and SCIM add-ons",
+      "type": "vendor_change",
+      "evidence": {
+        "before": "data/snapshots/tella/2026-12-21.txt",
+        "after": "data/snapshots/tella/2026-12-24.txt",
+        "note": "Tella previously listed SSO/SAML and SCIM as paid add-ons without a price. The pricing page now shows each add-on at $125 per month for the whole workspace on Pro and Premium. Pro $16/user/mo and Premium $24/user/mo, billed annually, are unchanged."
       }
     }
   ],

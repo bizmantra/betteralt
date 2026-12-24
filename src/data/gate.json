@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-24T03:37:52.520Z",
+ "generatedAt": "2026-12-24T03:44:00.769Z",
  "maxAgeDays": 14,
- "linkCheck": "330 links checked, 1 dead",
+ "linkCheck": "330 links checked, 0 dead",
  "tools": {
   "chatgpt": {
    "verified": true,
@@ -366,10 +366,9 @@
    "reason": "never-verified"
   },
   "flowise": {
-   "verified": false,
+   "verified": true,
    "checkedAt": "2026-12-17",
-   "snapshot": "data/snapshots/flowise/2026-12-17.txt",
-   "reason": "dead-link"
+   "snapshot": "data/snapshots/flowise/2026-12-17.txt"
   },
   "canva": {
    "verified": false,
@@ -1608,14 +1607,7 @@
    "snapshot": "data/snapshots/whiteboard/2026-12-23.txt"
   }
  },
- "dead": [
-  {
-   "url": "https://flowiseai.com",
-   "status": "dns ENOTFOUND",
-   "slug": "flowise",
-   "kind": "price-source"
-  }
- ],
+ "dead": [],
  "hard": 0,
  "soft": [
   "[max-age] lovable: newest snapshot 2026-11-30 is older than 14 days → shown as not yet verified",
@@ -1629,7 +1621,6 @@
   "[max-age] soundraw: newest snapshot 2026-10-29 is older than 14 days → shown as not yet verified",
   "[max-age] tidio: newest snapshot 2026-11-19 is older than 14 days → shown as not yet verified",
   "[max-age] cap: newest snapshot 2026-11-26 is older than 14 days → shown as not yet verified",
-  "[max-age] itsaplan: newest snapshot 2026-12-07 is older than 14 days → shown as not yet verified",
-  "[dead-link] flowise: price-source https://flowiseai.com (dns ENOTFOUND) → hidden"
+  "[max-age] itsaplan: newest snapshot 2026-12-07 is older than 14 days → shown as not yet verified"
  ]
 }

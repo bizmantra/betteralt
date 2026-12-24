@@ -1,9 +1,9 @@
-# Gate report 2026-12-24T03:37:52.520Z
+# Gate report 2026-12-24T03:44:00.769Z
 
-- tools: 315, verified after gate: 290
-- links: 330 links checked, 1 dead
+- tools: 315, verified after gate: 291
+- links: 330 links checked, 0 dead
 - hard violations: 0
-- soft findings: 13
+- soft findings: 12
 
 ## Hard
 - none
@@ -21,4 +21,3 @@
 - [max-age] tidio: newest snapshot 2026-11-19 is older than 14 days → shown as not yet verified
 - [max-age] cap: newest snapshot 2026-11-26 is older than 14 days → shown as not yet verified
 - [max-age] itsaplan: newest snapshot 2026-12-07 is older than 14 days → shown as not yet verified
-- [dead-link] flowise: price-source https://flowiseai.com (dns ENOTFOUND) → hidden
