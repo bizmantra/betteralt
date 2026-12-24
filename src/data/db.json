@@ -20,7 +20,7 @@
     "lastChecked": "2026-12-21",
     "india": {
      "summary": "Free plan; Go ₹399/mo, Plus ₹1,999/mo, Pro from ₹10,699/mo (India pricing)",
-     "sourceUrl": "https://openai.com/chatgpt/pricing/",
+     "sourceUrl": "https://chatgpt.com/pricing/",
      "lastChecked": "2026-12-21"
     },
     "currency": "USD",
@@ -1066,7 +1066,7 @@
     "fromUsdMonthly": null,
     "hasFreePlan": true,
     "verified": true,
-    "sourceUrl": "https://openai.com/chatgpt/pricing/",
+    "sourceUrl": "https://chatgpt.com/pricing/",
     "lastChecked": "2026-12-21",
     "currency": null,
     "lastChangedAt": "2026-10-17"
