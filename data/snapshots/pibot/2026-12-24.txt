@@ -1,0 +1,514 @@
+#SNAPSHOT {"url":"https://github.com/w01fb0ss/PiBot","finalUrl":"https://github.com/pibotspace/PiBot","fetchedAt":"2026-12-24T03:34:27.717Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"5bc27d6eaafe52fdfafbd616bd6b976879fe41caf1a7243c158077f84fefd712"}
+GitHub - pibotspace/PiBot: Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry. · GitHub 
+ Skip to content
+ Navigation Menu
+ Sign in
+ Products 
+ Platform
+ GitHub
+ Repository hosting, code review, and collaboration
+ Copilot
+ AI coding agent for tasks, projects, and automated work
+ Build & Ship
+ Actions
+ CI/CD and automation
+ Code Quality
+ Quality analysis, fixes, and enforcement
+ Codespaces
+ Cloud development environments
+ Secure
+ Code Security
+ Vulnerability detection and remediation
+ Secret Protection
+ Secret scanning and leak prevention
+ All Features
+ Developers 
+ Learn
+ Documentation
+ Training
+ Certifications
+ Build
+ Build with Copilot
+ Customize Copilot
+ Integrations
+ Explore
+ Trending repos
+ GitHub Sponsors
+ Developer articles
+ Changelog
+ Changelog
+ Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+ Businesses 
+ By Stage
+ Enterprises
+ Small and medium teams
+ Startups
+ Nonprofits
+ By Industry
+ Healthcare
+ Financial services
+ Manufacturing
+ Government
+ See all industries
+ Evaluate GitHub
+ Why GitHub
+ Customer Stories
+ Business insights
+ Trust Center
+ Add-ons
+ GitHub Advanced Security
+ Enterprise-grade code security
+ Copilot for business
+ Enterprise-grade AI features
+ Premium Support
+ Enterprise-grade 24/7 support
+ Resources 
+ Learn & Connect
+ Documentation
+ Resource center
+ Blog
+ Events & webinars
+ Community Forum
+ Customer Stories
+ Integrations
+ Support
+ Customer support
+ Training
+ GitHub Status
+ Company
+ About
+ Partners
+ Changelog
+ GitHub Universe
+ GitHub Universe
+ The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+ Pricing
+ Search
+ / 
+ Sign in
+ Sign up
+ Appearance settings
+ You signed in with another tab or window. Reload
+ to refresh your session.
+ You signed out in another tab or window. Reload
+ to refresh your session.
+ You switched accounts on another tab or window. Reload
+ to refresh your session.
+ Dismiss alert 
+ pibotspace
+ PiBot
+ Repository navigation
+ Code
+ Issues
+ 9
+  ( 9 )
+ Pull requests
+ 2
+  ( 2 )
+ Discussions
+ Actions
+ Projects
+ Security and quality
+ Insights
+ More items
+ PiBot
+ Public
+ Notifications
+ You must be signed in to change notification settings
+ Fork 153
+  ( 153
+)
+ Star 1k
+  ( 1k
+)
+ You must be signed in to star a repository
+ About
+ Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.
+ pibot.space
+ Topics
+ acp
+ agent-client-protocol
+ ai-agent
+ ai-team
+ antigravity
+ browser-automation
+ claude-code
+ codex
+ coding-agent
+ computer-use
+ cursor
+ desktop-app
+ local-first
+ mcp
+ multi-agent
+ obsidian
+ ollama
+ opencode
+ sandbox
+ self-hosted
+ Resources
+ Readme
+ Apache-2.0 license
+ Code of conduct
+ Code of conduct
+ Contributing
+ Contributing
+ Security policy
+ Security policy
+ Activity
+ Custom properties
+ Stars
+ 1.0k stars
+ Watchers
+ 4 watching
+ Forks
+ 153 
+ forks
+ Report repository
+ main
+ Branches
+ Tags
+ Go to file
+ Code
+ Open more actions menu
+ Latest commit
+ History
+ 1,723 Commits
+ 1,723 Commits
+ Folders and files
+ Name
+ Name
+ Last commit message
+ Last commit date
+ .github
+ .github
+ .vscode
+ .vscode
+ apps
+ apps
+ design/
+ canvas
+ design/
+ canvas
+ docker/
+ resident
+ docker/
+ resident
+ docs
+ docs
+ packages
+ packages
+ patches
+ patches
+ scripts
+ scripts
+ sdk/
+ plugin-sdk
+ sdk/
+ plugin-sdk
+ tests
+ tests
+ tools
+ tools
+ .editorconfig
+ .editorconfig
+ .gitattributes
+ .gitattributes
+ .gitignore
+ .gitignore
+ .npmrc
+ .npmrc
+ .nvmrc
+ .nvmrc
+ AGENTS.md
+ AGENTS.md
+ CLAUDE.md
+ CLAUDE.md
+ CODE_OF_CONDUCT.md
+ CODE_OF_CONDUCT.md
+ CONTRIBUTING.md
+ CONTRIBUTING.md
+ LICENSE
+ LICENSE
+ NOTICE
+ NOTICE
+ README.ja.md
+ README.ja.md
+ README.md
+ README.md
+ README.tr.md
+ README.tr.md
+ README.zh-CN.md
+ README.zh-CN.md
+ SECURITY.md
+ SECURITY.md
+ THIRD_PARTY_NOTICES
+ THIRD_PARTY_NOTICES
+ biome.json
+ biome.json
+ package.json
+ package.json
+ pnpm-lock.yaml
+ pnpm-lock.yaml
+ pnpm-workspace.yaml
+ pnpm-workspace.yaml
+ tsconfig.base.json
+ tsconfig.base.json
+ tsconfig.json
+ tsconfig.json
+ vitest.config.ts
+ vitest.config.ts
+ vitest.workspace.ts
+ vitest.workspace.ts
+ View all files
+ Repository files navigation
+ README
+ Code of conduct
+ Contributing
+ Apache-2.0 license
+ Security
+ More items
+ Pi Bot
+ Tell Pi what you need. A team of AI Bots plans it and does it on your own computer, and every
+risky step waits for your OK, even from your phone. Open source, local-first, on macOS,
+Windows and Linux, with an Android app. Built on the pi
+agent kernel.
+ Safe by default. Commands run in a sandbox, every tool call goes through one policy engine,
+and every change is listed for review; on macOS it rolls back from automatic checkpoints.
+ Approve from anywhere. The Android app links to your computer over an end-to-end
+encrypted connection. Approve a step from your phone and the Bots finish and send the result back.
+ Bring your coding agents. Claude Code, Codex, Cursor, OpenCode and Antigravity join as Bots
+next to your own, in direct and group chats, behind the same approvals.
+ Yours. Apache-2.0, no telemetry, local models through Ollama or your own API keys.
+ ▶ Watch the 60-second video
+ · Download
+ · User guide
+ · Online docs
+ English
+ · 中文
+ · 日本語
+ · Türkçe
+ Pi Bot is a desktop app in which a team of named Bots works on your own computer. You chat with a
+Bot directly or put several in a group chat, give them a working folder, and they plan, run
+commands, edit files and hand work to each other, while every risky step waits for your approval.
+The "brain" runs on your machine too: chats, files, memory and keys stay local, and only the
+model provider you choose sees the prompts you send.
+ Website and downloads: https://pibot.space
+ · User guide: docs/guide
+ · Online docs: https://pibot.space/en/guides/
+ Sponsors
+ One API key, every model.
+ What's new
+ v0.3.0 
+ Fewer cards, same safety: Undoable commands in the sandbox (WSL2 or Windows Sandbox on
+Windows) and read-only checks outside the work folder without network access no longer prompt you
+each time. Outside the sandbox, Pi Bot checks the action and clearer cards explain why it asks
+(#77) — you can always allow installs and tests, but sending, spending and permanent deletion
+still need approval every time.
+ A reworked interface: Folder, model and thinking level sit below the message box, things that need
+you are in one place, Settings has a full page with search, and you can choose avatar colours. Use Quick
+ask in any app with Option + Space (Alt + Space on Windows and Linux), type @ to switch Bots, or
+check progress and pause routines from the menu bar or tray.
+ Chats and groups: Regenerate replies, edit and resend messages or edit queued ones — a receipt
+under each reply shows what the Bot read, did and spent. Groups start with a choice of three
+templates, show one card if a step fails and finish with a summary of steps, members and files.
+ Work in more places: Use GitHub Copilot, Kimi Code, Qwen Code, Cline or agents installed in
+WSL without a model key, and let Bots work on an SSH host or in WSL. The redesigned phone app has
+five tabs and routine switches, and the Android version from the website lets a Bot operate your
+phone (off by default).
+ More: Routine webhooks, fewer false alarms from routines that check first, redesigned To-dos,
+Routines and Records pages, the optional Jev judgment model (off by default) and simpler welcome
+and Connections pages. This release also adds high-risk approvals on the Live Island, a chance to
+restore changes just after undoing them, reliability fixes and security fixes in Electron 44.9.1.
+ Earlier versions: release notes on the website
+ ·
+ all releases on GitHub
+ What it does
+ Bots and roles. Create Bots with a name, a role (developer, researcher, writer, translator,
+…), their own model, skills, permissions and memory.
+ Direct and group chats. A group has a coordinator that plans, hands steps to members and
+collects the results; you confirm the plan before it runs.
+ Working folders and changes. Bots work inside folders you choose. Every change is listed,
+reviewable and, on macOS, restorable from automatic checkpoints.
+ Approvals and permissions. Every tool call goes through one policy engine. Commands run in
+a sandbox ( @anthropic-ai/sandbox-runtime 
+),
+and approvals, commands and anything sent outward are written to an audit log.
+ Routines and to-dos. Scheduled, folder-triggered and connection-triggered tasks.
+ Connections. Apps, MCP servers, skills and knowledge bases.
+ Models. Local models through Ollama, OpenRouter, your own API keys, and supported
+subscription sign-ins.
+ More devices, optional. An Android app, work locations on other computers or servers, a relay you
+can host yourself, and use from editors over ACP.
+ Community client: HarmonyOS NEXT
+ (unofficial, maintained by its author).
+ Pi Bot runs on macOS 13 Ventura or later, Windows 10 / 11 and 64-bit Linux. It has no telemetry,
+and Pi Bot's own servers never receive your chats or files. Besides the model provider you choose,
+it connects only for update checks, the websites and searches your Bots use, and features you turn
+on (phone, work locations, connections), each explained first. See
+ docs/privacy
+ for every outbound connection.
+ Install
+ Download the desktop app from https://pibot.space
+, then follow
+ Getting started
+.
+ macOS: from 0.2.1, the DMG on the website is signed with an Apple Developer ID and notarized.
+An installed 0.2.0 still updates in the app as usual. Your data always stays; the first time it
+runs as the notarized build (after installing the DMG over an older version, or after the later
+in-app update that switches over), choose Always Allow if macOS asks for Keychain access, and
+re-enable Accessibility and Screen Recording in Settings › Computer use; if Pi Bot already shows
+as on in System Settings but Pi Bot still says off, remove it from that list with − and add it
+back with +.
+ Windows: releases are not yet signed with a Windows code-signing certificate; if SmartScreen
+appears, click More info › Run anyway . Windows and Linux (AppImage) update from inside the app.
+ The Android app downloads from the same site. The iOS app is in public beta: install Apple's
+TestFlight on your iPhone, then open https://testflight.apple.com/join/uUHRmfsu
+, or
+ build it yourself
+ with a Mac and Xcode.
+ Every installer is built from this repository by GitHub Actions, with SHA256SUMS to check it.
+ Build from source
+ Requirements: Node from .nvmrc 
+ and pnpm 12.
+ git clone https://github.com/pibotspace/PiBot.git
+ cd
+ PiBot
+nvm use
+pnpm install
+pnpm dev #
+ start the desktop app in development
+ Set PIBOT_DATA_DIR to keep development data apart from an installed Pi Bot. Other commands:
+ Command
+ Purpose
+ pnpm check 
+ Frozen install, typecheck, lint, policy matrix and tests
+ pnpm check:changed [base] 
+ The same checks limited to what changed
+ pnpm verify 
+ check , build, renderer smoke test and the end-to-end acceptance suites
+ pnpm build 
+ electron-vite build (no installer)
+ Repository layout
+ Path
+ Contents
+ apps/desktop 
+ The Electron app (main process, renderer, packaging)
+ apps/mobile 
+ The Android app (React Native + Expo)
+ apps/relay 
+ The relay for phone and work location connections (Cloudflare Worker)
+ apps/runner , apps/cli 
+ The headless work location program (runner) and command-line entry
+ apps/plugins 
+ Bundled plugins (MCP and/or skills)
+ packages/teams/builtin 
+ The roles and groups bundled for offline use; the full role library is pibot-roles
+ packages/* 
+ The brain and its capabilities, in five layers; see AGENTS.md
+ docs/guide , docs/privacy 
+ User guide and outbound-connection notes
+ tests , tools 
+ End-to-end suites, the fake model and development tools
+ The agent kernel is pi
+, pinned as an npm dependency and
+used only in packages/agent . The brain does not depend on Electron, so the same code runs
+headless.
+ Community
+ Join the Pi Bot Telegram group to ask questions, share what your Bots are doing and hear about new releases first: t.me/+zzEe3q-8QflkOTJl
+ Thanks to LINUX DO
+ for supporting open-source projects and giving developers
+a place to share and discuss them.
+ Contributing
+ Issues and pull requests are welcome. Please read CONTRIBUTING.md
+ and the rules
+in AGENTS.md
+ first; report security problems as described in
+ SECURITY.md
+, not in public issues.
+ Contributors
+ Thank you to everyone who has contributed to Pi Bot. See the
+ contribution activity
+ on GitHub.
+ @w01fb0ss 
+ @Pybsama 
+ @agooll 
+ @rajnishmanitiwari 
+ @brainsparker 
+ @yuearc 
+ @juemimgcd 
+ @coolpope 
+ @Burakceliks 
+ @eltociear 
+ @Suyog007 
+ @wshuai190 
+ @peJoJo 
+ @KGKallasmaa 
+ Star History
+ License
+ Apache License 2.0
+. See NOTICE
+ and
+ THIRD_PARTY_NOTICES
+ for attributions.
+ About
+ Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.
+ pibot.space
+ Topics
+ acp
+ agent-client-protocol
+ ai-agent
+ ai-team
+ antigravity
+ browser-automation
+ claude-code
+ codex
+ coding-agent
+ computer-use
+ cursor
+ desktop-app
+ local-first
+ mcp
+ multi-agent
+ obsidian
+ ollama
+ opencode
+ sandbox
+ self-hosted
+ Resources
+ Readme
+ Apache-2.0 license
+ Code of conduct
+ Code of conduct
+ Contributing
+ Contributing
+ Security policy
+ Security policy
+ Activity
+ Custom properties
+ Stars
+ 1.0k stars
+ Watchers
+ 4 watching
+ Forks
+ 153 
+ forks
+ Report repository
+ Releases
+ Packages
+ Used by
+ Contributors
+ Languages
+ Footer
+ &copy; 2026 GitHub, Inc.
+ Footer navigation
+ Terms
+ Privacy
+ Security
+ Status
+ Community
+ Docs
+ Contact
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

@@ -1,0 +1,866 @@
+#SNAPSHOT {"url":"https://writesonic.com/pricing","finalUrl":"https://writesonic.com/pricing","fetchedAt":"2026-12-24T03:31:33.394Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"4df7d90127e0dddc0bcb6fd3e2cd750f55ba71a7ca04e8a3fb1050d78e7fd933"}
+Pricing | Writesonic AI Search Visibility Platform 
+ Platform 
+ Solutions 
+ Resources 
+ Pricing 
+ L
+ o
+ g
+ i
+ n
+ B
+ o
+ o
+ k
+ a
+ d
+ e
+ m
+ o
+ B
+ o
+ o
+ k
+ a
+ d
+ e
+ m
+ o
+ F
+ o
+ r
+ B
+ r
+ a
+ n
+ d
+ s
+ F
+ o
+ r
+ A
+ g
+ e
+ n
+ c
+ i
+ e
+ s
+ Plans & Pricing
+ Find which prompts recommend your competitors instead of you. Fix what matters most first. Prove the ROI. Try it free for 7 days.
+ Monthly
+ Annual
+ Save 20%
+ Swipe 
+ Essentials
+ $ 79
+ Save $240/year
+ per month, billed annually
+ Track your brand in AI search and get your top 10 fixes, ranked.
+ S
+ t
+ a
+ r
+ t
+ f
+ r
+ e
+ e
+ t
+ r
+ i
+ a
+ l
+ AI Search Visibility
+ Choose any 3 AI platforms, checked daily
+ 50 prompts, 4,500 AI answers a month
+ 1 project, 1 country
+ Sentiment, citations and share of voice
+ AI Search Console and AI bot analytics
+ Action Center
+ Every opportunity, unranked
+ Top 10 ranked actions, refreshed every 2 weeks
+ Research
+ 5 Prompt Explorer lookups a month
+ 5 SEO technical audits
+ Shopping, ads and fact-check (on Scale)
+ Team
+ Unlimited team members
+ Email + chat support, weekly group onboarding
+ See all features 
+ Pro
+ $ 199
+ Save $600/year
+ per month, billed annually
+ More prompts, projects and countries, and your top 25 fixes weekly.
+ S
+ t
+ a
+ r
+ t
+ f
+ r
+ e
+ e
+ t
+ r
+ i
+ a
+ l
+ AI Search Visibility
+ Choose any 3 AI platforms, checked daily
+ 150 prompts, 13,500 AI answers a month
+ 2 projects, 3 countries
+ Sentiment, citations and share of voice
+ AI Search Console and AI bot analytics
+ Action Center
+ Every opportunity, unranked
+ Top 25 ranked actions, refreshed weekly
+ Research
+ 10 Prompt Explorer lookups a month
+ 10 SEO technical audits
+ Shopping, ads and fact-check (on Scale)
+ Team
+ Unlimited team members
+ Email + chat support, weekly group onboarding
+ See all features 
+ Most popular
+ Scale
+ $ 399
+ Save $1,200/year
+ per month, billed annually
+ Shopping, ads, fact-check and social, with your top 50 fixes weekly.
+ S
+ t
+ a
+ r
+ t
+ f
+ r
+ e
+ e
+ t
+ r
+ i
+ a
+ l
+ AI Search Visibility
+ Choose any 3 AI platforms, checked daily
+ 350 prompts, 31,500 AI answers a month
+ 5 projects, unlimited countries
+ Prompt targets and hyperlocal tracking
+ Action Center
+ Top 50 ranked actions, refreshed weekly
+ Actions for your own product pages
+ Commerce & brand protection
+ Shopping and ads in AI answers
+ Fact-check (20% of prompts, 500 facts)
+ Social: Facebook, Instagram and review sites
+ Team
+ Unlimited team members
+ Looker Studio, 15 SEO technical audits
+ Email + chat support, 1:1 onboarding call
+ See all features 
+ Enterprise
+ Custom
+ Billed yearly. 90-day pilot available.
+ All 13 AI platforms, every ranked fix, and a named CSM.
+ B
+ o
+ o
+ k
+ a
+ d
+ e
+ m
+ o
+ AI Search Visibility
+ All 13 AI platforms (Claude as an add-on)
+ 350 prompts and up, custom projects
+ Sentiment by competitor, platform and source
+ Prompt volume, 200 Prompt Explorer lookups a month
+ Action Center
+ Every ranked action, with custom priorities
+ Before/after results on fixed pages
+ Retailer listings (Amazon and others)
+ Commerce & brand protection
+ Everything in Scale
+ Competitor gap analysis
+ Impersonation monitoring
+ Team
+ SSO, custom roles and security review
+ Slack support, named CSM + solutions engineer
+ See all features 
+ Essentials
+ $ 79
+ Save $240/year
+ per month, billed annually
+ Track your brand in AI search and get your top 10 fixes, ranked.
+ S
+ t
+ a
+ r
+ t
+ f
+ r
+ e
+ e
+ t
+ r
+ i
+ a
+ l
+ AI Search Visibility
+ Choose any 3 AI platforms, checked daily
+ 50 prompts, 4,500 AI answers a month
+ 1 project, 1 country
+ Sentiment, citations and share of voice
+ AI Search Console and AI bot analytics
+ Action Center
+ Every opportunity, unranked
+ Top 10 ranked actions, refreshed every 2 weeks
+ Research
+ 5 Prompt Explorer lookups a month
+ 5 SEO technical audits
+ Shopping, ads and fact-check (on Scale)
+ Team
+ Unlimited team members
+ Email + chat support, weekly group onboarding
+ See all features 
+ Pro
+ $ 199
+ Save $600/year
+ per month, billed annually
+ More prompts, projects and countries, and your top 25 fixes weekly.
+ S
+ t
+ a
+ r
+ t
+ f
+ r
+ e
+ e
+ t
+ r
+ i
+ a
+ l
+ AI Search Visibility
+ Choose any 3 AI platforms, checked daily
+ 150 prompts, 13,500 AI answers a month
+ 2 projects, 3 countries
+ Sentiment, citations and share of voice
+ AI Search Console and AI bot analytics
+ Action Center
+ Every opportunity, unranked
+ Top 25 ranked actions, refreshed weekly
+ Research
+ 10 Prompt Explorer lookups a month
+ 10 SEO technical audits
+ Shopping, ads and fact-check (on Scale)
+ Team
+ Unlimited team members
+ Email + chat support, weekly group onboarding
+ See all features 
+ Most popular
+ Scale
+ $ 399
+ Save $1,200/year
+ per month, billed annually
+ Shopping, ads, fact-check and social, with your top 50 fixes weekly.
+ S
+ t
+ a
+ r
+ t
+ f
+ r
+ e
+ e
+ t
+ r
+ i
+ a
+ l
+ AI Search Visibility
+ Choose any 3 AI platforms, checked daily
+ 350 prompts, 31,500 AI answers a month
+ 5 projects, unlimited countries
+ Prompt targets and hyperlocal tracking
+ Action Center
+ Top 50 ranked actions, refreshed weekly
+ Actions for your own product pages
+ Commerce & brand protection
+ Shopping and ads in AI answers
+ Fact-check (20% of prompts, 500 facts)
+ Social: Facebook, Instagram and review sites
+ Team
+ Unlimited team members
+ Looker Studio, 15 SEO technical audits
+ Email + chat support, 1:1 onboarding call
+ See all features 
+ Enterprise
+ Custom
+ Billed yearly. 90-day pilot available.
+ All 13 AI platforms, every ranked fix, and a named CSM.
+ B
+ o
+ o
+ k
+ a
+ d
+ e
+ m
+ o
+ AI Search Visibility
+ All 13 AI platforms (Claude as an add-on)
+ 350 prompts and up, custom projects
+ Sentiment by competitor, platform and source
+ Prompt volume, 200 Prompt Explorer lookups a month
+ Action Center
+ Every ranked action, with custom priorities
+ Before/after results on fixed pages
+ Retailer listings (Amazon and others)
+ Commerce & brand protection
+ Everything in Scale
+ Competitor gap analysis
+ Impersonation monitoring
+ Team
+ SSO, custom roles and security review
+ Slack support, named CSM + solutions engineer
+ See all features 
+ Trusted by 10,000+ leading Marketing teams of all sizes
+ RESULTS
+ Real results from marketing teams like yours.
+ Writesonic treats AI search the way good marketers treat any channel. It shows where you&#x27;re losing, ships the fix through content and citations, and proves the lift in pipeline. That&#x27;s why we switched.
+ Nikki Lam
+ SVP of Earned Media , NP Digital
+ We went from zero AI visibility to closing multiple six-figure deals from AI leads in the first 60 days. Our largest was $350K+ ACV, and we doubled our GEO budget for 2026.
+ Simon
+ Head of Marketing , Maestra
+ I could practically hear the wheels turning on how we&#x27;ll use this to scale. You&#x27;re an amazing partner and a huge part of our success.
+ Ellen Tuckett
+ SEO Manager, AI Search , Cyera
+ Writesonic treats AI search the way good marketers treat any channel. It shows where you&#x27;re losing, ships the fix through content and citations, and proves the lift in pipeline. That&#x27;s why we switched.
+ Nikki Lam
+ SVP of Earned Media , NP Digital
+ We went from zero AI visibility to closing multiple six-figure deals from AI leads in the first 60 days. Our largest was $350K+ ACV, and we doubled our GEO budget for 2026.
+ Simon
+ Head of Marketing , Maestra
+ I could practically hear the wheels turning on how we&#x27;ll use this to scale. You&#x27;re an amazing partner and a huge part of our success.
+ Ellen Tuckett
+ SEO Manager, AI Search , Cyera
+ 2,100+ reviews
+ 2,102 reviews
+ Compare plans
+ Every feature, plan by plan.
+ E
+ s
+ s
+ e
+ n
+ t
+ i
+ a
+ l
+ s
+ P
+ r
+ o
+ S
+ c
+ a
+ l
+ e
+ E
+ n
+ t
+ e
+ r
+ p
+ r
+ i
+ s
+ e
+ AI Visibility Tracking
+ Monitor your brand across AI platforms
+ Prompts Tracked
+ One question asked to AI every day
+ 50
+ AI Answers a Month
+ Prompts × 3 platforms × 30 days
+ 4,500
+ AI Platforms
+ Choose any 3
+ Claude
+ Tracking Frequency
+ Daily
+ Projects
+ For product lines or sub-brands
+ 1
+ Countries
+ 1
+ Team Members
+ Unlimited
+ Competitors and Topics
+ Unlimited
+ Action Center
+ Every gap where AI mentions competitors and not you, ranked by impact
+ Opportunities
+ Unlimited
+ Ranked Actions per Cycle
+ Top 10
+ Refresh
+ Every 2 weeks
+ Action Types
+ On-page, content, off-page, technical
+ Custom Priorities
+ Before/After on Fixed Pages
+ Visibility & Sentiment
+ See how AI talks about your brand
+ Visibility, Share of Voice, Citations
+ Query Fanouts
+ The searches AI runs behind each answer
+ AI Search Console
+ Your ChatGPT data inside Writesonic
+ AI Bot Analytics
+ Sentiment Overview and Themes
+ Sentiment by Competitor, Platform, Source
+ Research
+ Find what people ask AI and where you stand
+ Prompt Explorer Lookups a Month
+ 5
+ Prompt Volume on Tracked Prompts
+ Prompt Targets, Hyperlocal
+ Page Tracker + Portfolio
+ SEO Technical Audits
+ 5
+ SEO + AI Combined Analytics
+ Commerce & Brand Protection
+ Products, ads and your brand&#x27;s reputation in AI answers
+ Shopping
+ Your products in AI shopping results
+ Ads
+ Ads shown inside AI answers
+ Fact-Check
+ Social
+ Facebook, Instagram and review sites
+ Competitor Gap Analysis
+ Impersonation
+ Accounts and pages pretending to be you
+ Data & Integrations
+ Take your data anywhere
+ Full Answers, Cited URLs, CSV Export
+ API and MCP
+ Search Console, GA4, WordPress
+ Looker Studio
+ Shareable Report
+ Ask Sonic Credits
+ Our AI assistant for questions and reports
+ Monthly allowance
+ Support & Security
+ Onboarding, support and compliance
+ Support
+ Email + chat
+ Onboarding
+ Weekly group session
+ User Access Control
+ SSO, Custom Roles, Security Review
+ SOC 2 Type II, GDPR
+ Add-ons
+ Always less than moving up a plan
+ Extra Prompts
+ +50 for $85/mo
+ Most Extra Prompts
+ +50
+ Features
+ Essentials
+ $ 79 /mo
+ S
+ t
+ a
+ r
+ t
+ f
+ r
+ e
+ e
+ t
+ r
+ i
+ a
+ l
+ Pro
+ $ 199 /mo
+ S
+ t
+ a
+ r
+ t
+ f
+ r
+ e
+ e
+ t
+ r
+ i
+ a
+ l
+ Scale
+ $ 399 /mo
+ S
+ t
+ a
+ r
+ t
+ f
+ r
+ e
+ e
+ t
+ r
+ i
+ a
+ l
+ Enterprise
+ Custom
+ B
+ o
+ o
+ k
+ a
+ d
+ e
+ m
+ o
+ AI Visibility Tracking
+ Monitor your brand across AI platforms
+ Prompts Tracked
+ One question asked to AI every day
+ 50
+ 150
+ 350
+ 350 and up
+ AI Answers a Month
+ Prompts × 3 platforms × 30 days
+ 4,500
+ 13,500
+ 31,500
+ Custom
+ AI Platforms
+ Choose any 3
+ Choose any 3
+ Choose any 3
+ All 13
+ Claude
+ Add-on
+ Tracking Frequency
+ Daily
+ Daily
+ Daily
+ Daily
+ Projects
+ For product lines or sub-brands
+ 1
+ 2
+ 5
+ Custom
+ Countries
+ 1
+ 3
+ Unlimited
+ Unlimited
+ Team Members
+ Unlimited
+ Unlimited
+ Unlimited
+ Unlimited
+ Competitors and Topics
+ Unlimited
+ Unlimited
+ Unlimited
+ Unlimited
+ Action Center
+ Every gap where AI mentions competitors and not you, ranked by impact
+ Opportunities
+ Unlimited
+ Unlimited
+ Unlimited
+ Unlimited
+ Ranked Actions per Cycle
+ Top 10
+ Top 25
+ Top 50
+ All
+ Refresh
+ Every 2 weeks
+ Weekly
+ Weekly
+ Weekly + on demand
+ Action Types
+ On-page, content, off-page, technical
+ On-page, content, off-page, technical
+ All of the above + your product pages
+ All of the above + retailer listings
+ Custom Priorities
+ Before/After on Fixed Pages
+ Visibility & Sentiment
+ See how AI talks about your brand
+ Visibility, Share of Voice, Citations
+ Query Fanouts
+ The searches AI runs behind each answer
+ AI Search Console
+ Your ChatGPT data inside Writesonic
+ AI Bot Analytics
+ Sentiment Overview and Themes
+ Sentiment by Competitor, Platform, Source
+ Research
+ Find what people ask AI and where you stand
+ Prompt Explorer Lookups a Month
+ 5
+ 10
+ 20
+ 200
+ Prompt Volume on Tracked Prompts
+ Prompt Targets, Hyperlocal
+ Page Tracker + Portfolio
+ $50/mo add-on
+ SEO Technical Audits
+ 5
+ 10
+ 15
+ Custom
+ SEO + AI Combined Analytics
+ Commerce & Brand Protection
+ Products, ads and your brand&#x27;s reputation in AI answers
+ Shopping
+ Your products in AI shopping results
+ Ads
+ Ads shown inside AI answers
+ Fact-Check
+ 20% of prompts, 500 facts
+ 20% of prompts, 500 facts
+ Social
+ Facebook, Instagram and review sites
+ Competitor Gap Analysis
+ Impersonation
+ Accounts and pages pretending to be you
+ Data & Integrations
+ Take your data anywhere
+ Full Answers, Cited URLs, CSV Export
+ API and MCP
+ Search Console, GA4, WordPress
+ Looker Studio
+ Yes (self-setup)
+ Yes (with setup help)
+ Shareable Report
+ Ask Sonic Credits
+ Our AI assistant for questions and reports
+ Monthly allowance
+ Monthly allowance
+ Monthly allowance
+ Pooled
+ Support & Security
+ Onboarding, support and compliance
+ Support
+ Email + chat
+ Email + chat
+ Email + chat
+ Slack + named CSM
+ Onboarding
+ Weekly group session
+ Weekly group session
+ 1:1 call
+ CSM + solutions engineer
+ User Access Control
+ SSO, Custom Roles, Security Review
+ SOC 2 Type II, GDPR
+ Add-ons
+ Always less than moving up a plan
+ Extra Prompts
+ +50 for $85/mo
+ +50 for $85/mo
+ +50 for $85/mo
+ Custom
+ Most Extra Prompts
+ +50
+ +100
+ +150
+ Custom
+ S
+ t
+ a
+ r
+ t
+ f
+ r
+ e
+ e
+ t
+ r
+ i
+ a
+ l
+ S
+ t
+ a
+ r
+ t
+ f
+ r
+ e
+ e
+ t
+ r
+ i
+ a
+ l
+ S
+ t
+ a
+ r
+ t
+ f
+ r
+ e
+ e
+ t
+ r
+ i
+ a
+ l
+ B
+ o
+ o
+ k
+ a
+ d
+ e
+ m
+ o
+ *Fair usage policy applies
+ 2810 N Church St STE 88739,
+Wilmington, DE 19802, USA
+ Platform
+ AI Visibility Monitoring
+ AI Agent Analytics
+ Action Center
+ AI Agents
+ AI Article Writer
+ AI Content Agent
+ AI Search Volume
+ AI Brand Explorer
+ AI Shopping Analytics
+ AI Ads Tracker
+ Solutions
+ Enterprise
+ Agencies
+ Growth Teams
+ E-commerce
+ PR & Brand Teams
+ Startups
+ Resources
+ ChatGPT Ads Library
+ AI Ads Index
+ Blog
+ Customers
+ Compare
+ Integrations
+ MCP
+ GEO/AEO Guide
+ Help Center
+ API Docs
+ Events & webinars
+ Reports
+ Free tools
+ llms.txt Generator
+ AI Crawl Checker
+ AI Search Grader
+ Keyword Generator
+ All free tools
+ Company
+ About
+ Careers
+ Affiliate Program
+ AI Instructions
+ Contact
+ Status 
+ Writesonic
+ Copyright © 2026 Writesonic, Inc.
+ Terms of Use
+ Privacy Policy
+ DPA
+ Security
+ Cookie settings
+ See which AI answers feature your competitors.
+Not you.
+ Talk to our AI search strategists. Get a clear picture of where you stand.
+ See your blind spots. Which AI platforms recommend competitors instead of you? 
+ Get a prioritized action plan. Content gaps, citation opportunities, technical issues. Ranked by impact.
+ Learn how to prove ROI. See how brands attribute $350K+ deals to AI search visibility.
+ Trusted by leading marketing teams and agencies
+ Frequently asked questions
+ Got Questions?
+ Do I need a card to start the trial? 
+ What&#x27;s the difference between monthly and annual? 
+ How is Writesonic different from other AI visibility tools? 
+ How is Writesonic different from Ahrefs or Semrush? 
+ Which AI platforms do you track? 
+ What&#x27;s the Action Center? 
+ Can I add more users? 
+ What if I need more prompts? 
+ Can I switch plans or cancel anytime? 
+ What about enterprise security? 
+ Do I need a card to start the trial? 
+ What&#x27;s the difference between monthly and annual? 
+ How is Writesonic different from other AI visibility tools? 
+ How is Writesonic different from Ahrefs or Semrush? 
+ Which AI platforms do you track? 
+ What&#x27;s the Action Center? 
+ Can I add more users? 
+ What if I need more prompts? 
+ Can I switch plans or cancel anytime? 
+ What about enterprise security? 
+ Still have questions? Talk to sales
+ AI is how your buyers find answers now.
+ Make sure they find you.
+ Book a demo. See exactly where your brand stands across 13 AI search platforms.
+ B
+ o
+ o
+ k
+ a
+ d
+ e
+ m
+ o
+ S
+ t
+ a
+ r
+ t
+ F
+ r
+ e
+ e
+ T
+ r
+ i
+ a
+ l
+ SOC 2
+ (TYPE II)
+ GDPR
+ COMPLIANT
+ HIPAA
+ COMPLIANT
+ SINGLE
+ SIGN ON
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@type":"Organization","@id":"https://writesonic.com#organization","name":"Writesonic","url":"https://writesonic.com","logo":"https://writesonic.com/brand-logos/logo-large-orange-500.svg","sameAs":["https://www.linkedin.com/company/writesonic/","https://x.com/WriteSonic","https://www.youtube.com/@WritesonicAI","https://www.instagram.com/writesonic/","https://en.wikipedia.org/wiki/Writesonic","https://www.wikidata.org/wiki/Q120534390","https://www.crunchbase.com/organization/writesonic","https://www.g2.com/products/writesonic/reviews"],"address":{"@type":"PostalAddress","streetAddress":"2810 N Church St STE 88739","addressLocality":"Wilmington","addressRegion":"DE","postalCode":"19802","addressCountry":"US"},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","url":"https://writesonic.com/get-a-demo"}]}
+{"@context":"https://schema.org","@type":"WebSite","name":"Writesonic","url":"https://writesonic.com","publisher":{"@id":"https://writesonic.com#organization"}}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://writesonic.com"},{"@type":"ListItem","position":2,"name":"Pricing","item":"https://writesonic.com/pricing"}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need a card to start the trial?","acceptedAnswer":{"@type":"Answer","text":"Yes. Add a card to start your 7-day free trial. We don't charge it until the trial ends. Cancel before day 7 and you pay nothing. Your bank may show a temporary $1 hold to check the card. It's released, not charged."}},{"@type":"Question","name":"What's the difference between monthly and annual?","acceptedAnswer":{"@type":"Answer","text":"Annual billing saves 20%. You pay for 12 months upfront. Switch anytime."}},{"@type":"Question","name":"How is Writesonic different from other AI visibility tools?","acceptedAnswer":{"@type":"Answer","text":"What good is AI visibility data if you can't act on it? Other tools show you where competitors outrank you, then leave you to figure out the rest. Writesonic finds every prompt and page where AI mentions competitors and not you, then ranks the fixes by expected impact in the Action Center: on-page, content, off-page and technical. Track it. Fix it. Measure it."}},{"@type":"Question","name":"How is Writesonic different from Ahrefs or Semrush?","acceptedAnswer":{"@type":"Answer","text":"SEO tools ignore AI. AEO tools ignore SEO. Writesonic connects both. SEO gets you into Google. AEO gets you into AI answers. Search Console, GA4 and SEO technical audits sit next to your AI visibility, so you see both channels in one place."}},{"@type":"Question","name":"Which AI platforms do you track?","acceptedAnswer":{"@type":"Answer","text":"Essentials, Pro and Scale each track any 3 of: ChatGPT, Google AI Overviews, Google AI Mode, Gemini, Perplexity, Bing AI Mode and Meta AI. Enterprise tracks all 13, with Claude as an add-on."}},{"@type":"Question","name":"What's the Action Center?","acceptedAnswer":{"@type":"Answer","text":"It lists every prompt and page where AI mentions your competitors and not you, then ranks the fixes by score and expected impact. Every plan has it. Essentials shows your top 10 actions every 2 weeks, Pro your top 25 weekly, Scale your top 50 weekly, and Enterprise every action, with your own priorities."}},{"@type":"Question","name":"Can I add more users?","acceptedAnswer":{"@type":"Answer","text":"You don't need to. Every plan includes unlimited team members."}},{"@type":"Question","name":"What if I need more prompts?","acceptedAnswer":{"@type":"Answer","text":"Add 50 prompts for $85 a month on any self-serve plan. Essentials can add up to 50, Pro up to 100 and Scale up to 150. Past that, the next plan up costs less."}},{"@type":"Question","name":"Can I switch plans or cancel anytime?","acceptedAnswer":{"@type":"Answer","text":"Yes. Upgrade anytime for instant access. Downgrades and cancellations take effect next billing cycle. 7-day, no-questions-asked refund."}},{"@type":"Question","name":"What about enterprise security?","acceptedAnswer":{"@type":"Answer","text":"Every plan is covered by SOC 2 Type II and GDPR. Enterprise adds SSO, custom roles, a security review, and a named CSM on Slack."}}]}

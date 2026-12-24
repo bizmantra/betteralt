@@ -1,0 +1,261 @@
+#SNAPSHOT {"url":"https://www.comfy.org","finalUrl":"https://comfy.org/","fetchedAt":"2026-12-24T03:31:21.741Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"d35fee705ec766f2ec2e13dabd5d9743c0f3cd53c7ee5c6b4ce2be2da104d940"}
+Comfy - Professional Control of Visual AI Run Your Custom Nodes in Comfy Cloud
+ Explore Comfy Cloud 
+ Hub
+ Products
+ Enterprise
+ Pricing
+ Company
+ 153K
+ DOWNLOAD COMFY
+ OPEN COMFY
+ Sign in
+ , which must stay overflow:
+ visible for reka-ui's dialog scroll lock). 's clip does not
+ contain overflow once is visible, because the root propagates
+ body overflow to the viewport; clipping keeps the page from
+ exceeding the viewport width. --> Professional Control of Visual AI
+ Professional Control
+ of Visual AI
+ Get started for free 
+ 3D ANGLE 
+ Horizontal angle Vertical angle Zoom 
+ COLOR 
+ HUE
+ SATURATION
+ OUTPUT
+ Professional Control
+ of Visual AI
+ 3D ANGLE 
+ Horizontal angle Vertical angle Zoom 
+ COLOR 
+ HUE
+ SATURATION
+ OUTPUT
+ Get started for free 
+ CLOUD
+ Run Your ComfyUI Setup From Anywhere. 
+ Create, edit, and run workflows in your browser with your team’s custom nodes and models. Comfy Cloud manages the GPU infrastructure, so you can focus on the work instead of maintaining a separate setup for every artist.
+ Learn more 
+ 00:00
+ 00:00
+ AGENT
+ The First Agent for Craft 
+ Bring characters and imagined worlds into the same creative workflow. The agent helps shape the look, explore a scene, and compare generation results. Made by one artist in 100 hours with Comfy Agent. 
+ Learn more 
+ Try on Cloud 
+ ROUTER
+ One API for Frontier Media Models. 
+ Integrate frontier image, video, 3D and audio models once. Then choose the provider for each job for better availability and prices.
+ Python
+ TypeScript
+ cURL
+ from
+ comfy_sdk 
+ import
+ Comfy
+ client 
+ =
+ Comfy
+ (
+ api_key
+ =
+ "comfyui-..."
+ )
+ result 
+ =
+ client
+ .
+ models
+ .
+ run
+ (
+ "openai/gpt-image-2"
+ ,
+ {
+ "prompt"
+ :
+ "aerial view of a neon coral reef at dusk"
+ },
+ )
+ Learn more 
+ Get API key 
+ Python
+ TypeScript
+ cURL
+ from
+ comfy_sdk 
+ import
+ Comfy
+ client 
+ =
+ Comfy
+ (
+ api_key
+ =
+ "comfyui-..."
+ )
+ result 
+ =
+ client
+ .
+ models
+ .
+ run
+ (
+ "openai/gpt-image-2"
+ ,
+ {
+ "prompt"
+ :
+ "aerial view of a neon coral reef at dusk"
+ },
+ )
+ FEATURED · STAFF PICK 
+ Seedance 2.6 Flash: Text to Video 
+ Partner Nodes
+ Text to Video
+ FEATURED · STAFF PICK 
+ Nano Banana 3: Image Edit 
+ Partner Nodes
+ Image to Image
+ FEATURED · STAFF PICK 
+ Image to Video 
+ Image To Video
+ FEATURED · STAFF PICK 
+ Face Swap 
+ Image to Image
+ FEATURED · STAFF PICK 
+ MiniMax H3: Image to Video 
+ ComfyUI
+ Video
+ Image to Video
+ FEATURED · STAFF PICK 
+ Product Advertisement Video
+ Rob
+ Product
+ Video
+ FEATURED · STAFF PICK 
+ MiniMax H3: Text to Video 
+ ComfyUI
+ Text to Video
+ Video
+ Seedance 2.6 Flash: Text to Video 
+ Partner Nodes
+ Text to Video
+ Industries 
+ Studios across VFX, advertising, gaming, and fashion build their production pipelines on ComfyUI. Scale and deploy your team's workflows from one environment.
+ VFX & Animation
+ Advertising & Creative Studios
+ Gaming
+ eCommerce & Fashion
+ BOOK A DEMO 
+ The AI Creation
+Engine for Complete Control
+ Get started in minutes. Start from ComfyUI Workflows
+ or build your own. Then generate and iterate. 
+ Comfy
+Desktop
+ Runs on your own machine.
+ DOWNLOAD DESKTOP 
+ Comfy
+Cloud
+ No GPU needed. Run workflows from any browser.
+ TRY FOR FREE 
+ Developer
+Platform
+ Deploy and scale ComfyUI workflows.
+ START BUILDING 
+ DEVELOPER PLATFORM
+ Customer Stories 
+ See ComfyUI
+in the Real World
+ Videos & case studies from teams and artists building with ComfyUI
+ WATCH STORY 
+ SEE CUSTOMER STORIES 
+ GitHub (opens in new tab) 
+ Discord (opens in new tab) 
+ X (opens in new tab) 
+ YouTube (opens in new tab) 
+ LinkedIn (opens in new tab) 
+ Instagram (opens in new tab) 
+ TikTok (opens in new tab) 
+ Products
+ Comfy Desktop
+ Comfy Cloud
+ Developer Platform
+ Comfy Router
+ Comfy Enterprise
+ Managed Builds
+ Pricing
+ Features
+ Comfy MCP
+ Comfy Agent
+ Comfy CLI
+ Supported Models
+ ComfyUI Models
+ Video Models
+ FLUX 3.1
+ Gemini Omni 1.2 Flash
+ HappyWan
+ HeyGen Avatar 6
+ Kling 4.5 Preview
+ LTX 2.5
+ MiniMax H3
+ PixVerse V7
+ Seedance 2.6 Flash
+ Wan 3.0
+ Wan Animate 2
+ Audio Models
+ ACE Music V1 Flash
+ Fish Audio Drama 3
+ MiniMax Music 3
+ Seed Audio 1.5
+ Image Models
+ ChatGPT Images 2.6
+ FLUX 3 Image Klein
+ Gemini Nano Banana 3
+ Ideogram 4.6
+ Kling Image 4.0
+ Krea 3
+ MiniMax H3 Image
+ Qwen-Image 2.1
+ Seedream 5.5
+ 3D & VFX
+ Tencent Hy3D 3.6
+ LTX VFX Features
+ Nvidia VFX
+ Comfy Tatami
+ Resources
+ Learning
+ Customer Stories
+ Workflows
+ Forward Deployed Creatives
+ Blog 
+ Router model prices 
+ Docs 
+ Affiliate Program
+ Changelog
+ Company
+ About
+ Careers
+ Brand
+ Terms of Service
+ Enterprise MSA
+ Privacy Policy
+ Trust & Safety 
+ Contact
+ Sales
+ Support 
+ Cloud Status 
+ Press
+ The open standard for visual AI
+ English
+ 简体中文
+ 日本語
+ Cookie settings
+ San Francisco, USA
+ © 2026 Comfy Org
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://comfy.org/#organization","name":"Comfy Org","url":"https://comfy.org","logo":{"@type":"ImageObject","url":"https://comfy.org/web-app-manifest-512x512.png","width":512,"height":512},"description":"Comfy is the AI creation engine for visual professionals who demand control over every model, every parameter, and every output.","contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"support@comfy.org","url":"https://comfy.org/contact/"},"sameAs":["https://github.com/Comfy-Org","https://x.com/ComfyUI","https://www.youtube.com/@ComfyOrg","https://discord.com/invite/comfyorg","https://www.instagram.com/comfyui/","https://www.reddit.com/r/comfyui/","https://www.linkedin.com/company/comfyui","https://www.wikidata.org/wiki/Q130598554"]},{"@type":"WebSite","@id":"https://comfy.org/#website","name":"Comfy","alternateName":["Comfy Org","comfy.org"],"url":"https://comfy.org","publisher":{"@id":"https://comfy.org/#organization"}},{"@type":"WebPage","@id":"https://comfy.org/#webpage","url":"https://comfy.org/","name":"Professional Control of Visual AI","description":"Comfy is the AI creation engine for visual professionals who demand control over every model, every parameter, and every output.","isPartOf":{"@id":"https://comfy.org/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://media.comfy.org/website/comfy.webp"},"mainEntity":{"@id":"https://comfy.org/#software"},"inLanguage":"en"},{"@type":"SoftwareApplication","@id":"https://comfy.org/#software","name":"ComfyUI","url":"https://comfy.org","applicationCategory":"MultimediaApplication","operatingSystem":"Windows, macOS, Linux","author":{"@id":"https://comfy.org/#organization"},"publisher":{"@id":"https://comfy.org/#organization"},"sameAs":["https://www.wikidata.org/wiki/Q127798647","https://en.wikipedia.org/wiki/ComfyUI","https://www.g2.com/products/comfyui"],"mainEntityOfPage":"https://comfy.org/","isBasedOn":{"@id":"https://comfy.org/#sourcecode"},"offers":{"@type":"Offer","price":0,"priceCurrency":"USD","seller":{"@id":"https://comfy.org/#organization"}}},{"@type":"SoftwareSourceCode","@id":"https://comfy.org/#sourcecode","name":"ComfyUI","codeRepository":"https://github.com/Comfy-Org/ComfyUI","programmingLanguage":"Python","targetProduct":{"@id":"https://comfy.org/#software"},"author":{"@id":"https://comfy.org/#organization"}}]}

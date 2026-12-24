@@ -1,0 +1,748 @@
+#SNAPSHOT {"url":"https://mubert.com/render/pricing","finalUrl":"https://mubert.com/render/pricing","fetchedAt":"2026-12-24T03:32:43.313Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"f2af79d59804a371ba25903105e575ccc4a422c8b0d4ee517b6d3c50c4213ab9"}
+Mubert Subscription - Buy Royalty-Free Music | Mubert Render 
+ Christmas Sale
+ December 24 only
+ How to join
+ Products 
+ Pricing
+ Blog
+ FAQ
+ What&#x27;s New
+ Eng
+ Log In
+ Sign Up 
+ Generate
+ Chat to Music
+ Music catalog
+ Genres
+ Moods
+ BPM
+ Playlists
+ Themes
+ Instruments
+ Library
+ Models
+ Mubert
+ MiniMax
+ New
+ Seed Audio
+ New
+ Your audio
+ Christmas
+ New
+ Vocal Remover
+ Stem Splitter
+ Copyright Checker
+ Audio Converter
+ Other products
+ Cast
+ podcast editor
+ Fuse
+ music for video
+ AIR
+ AI radio
+ New
+ API
+ Premium
+ - 29 %
+ Pricing
+ Christmas Sale: December 24 only
+ Sign up, make a track and join the sale. We&#x27;ll email you a reminder when it starts.
+ Sign up
+ Monthly
+ Annual -29%
+ Ambassador
+ Explore & Experiment
+ Free
+ Song creation:
+ Vocal & Lyrics
+ Instrumental music • Mubert Models:
+ 25 tracks/mo
+ Fixed duration
+ Downloads and usage:
+ 5 MP3 downloads/mo
+ Commercial Usage
+ FREE BONUS:
+ Mubert AIR radio · unlimited
+ Track Editor Trial
+ Copyright Check
+ Stem splitter · 20 min/mo
+ Start free
+ Creator
+ Create Music
+ $
+ 11
+. 67
+ /mo
+ $ 14
+ / month
+ Billed $140
+ Song creation:
+ Up to 65 songs/mo
+ Vocal & Lyrics
+ Up to 2 min
+ MiniMax Music 3
+ Instrumental music • Mubert Models:
+ 100 tracks/mo
+ Up to 10 min
+ Downloads and usage:
+ 50 downloads/mo
+ Commercial Usage
+ FREE BONUS:
+ Mubert AIR radio · unlimited
+ Track Editor Trial
+ Copyright Check Extended
+ Stem splitter · 200 min/mo
+ Get Creator
+ Pro
+ Create & monetize
+ $
+ 32
+. 49
+ /mo
+ $ 39
+ / month
+ Billed $390
+ Song creation:
+ Up to 200 songs/mo
+ Vocal & Lyrics
+ Up to 3 min
+ All AI music models
+ Instrumental music • Mubert Models:
+ 500 tracks/mo
+ Up to 25 min
+ Downloads and usage:
+ ∞ downloads
+ Commercial Usage
+ FREE BONUS:
+ Mubert AIR radio · unlimited
+ Track Editor
+ Copyright Check Extended
+ Stem splitter · 600 min/mo
+ Get Pro
+ Ultra
+ For professional projects
+ $
+ 62
+. 50
+ /mo
+ $ 89
+ / month
+ Billed $750
+ Song creation:
+ Up to 500 songs/mo
+ Vocal & Lyrics
+ Up to 4 min
+ All AI music models
+ Instrumental music • Mubert Models:
+ 1,000 tracks/mo
+ Up to 60 min
+ Downloads and usage:
+ ∞ downloads
+ Commercial Usage
+ FREE BONUS:
+ Mubert AIR radio · unlimited
+ Track Editor
+ Copyright Check Extended
+ Stem splitter · 1,400 min/mo
+ Get Ultra
+ Music API
+ For App Developers & Enterprise
+ Explore API
+ All functions included
+ Fast Generation
+ Commercial Licenses
+ Extended Duration
+ Disclaimer
+ All payments are non-refundable
+ Tracks cannot be sold or commercially distributed
+ Tracks cannot be published on music streaming platforms (Spotify, Apple Music, Deezer, YouTube Music, etc.)
+ Tracks cannot be registered in any Content ID systems (e.g., YouTube Content ID)
+ Tracks cannot be uploaded or distributed via music libraries or stock platforms
+ Tracks cannot be redistributed as standalone music content
+ Compare plans
+ Choose your plan according to your monetization and scale
+ Ambassador
+ Explore & Experiment
+ Free
+ Start free
+ Creator
+ Create Music
+ $ 14
+ $
+ 11
+. 67
+ /mo
+ / month
+ Get Creator
+ Pro
+ Create & monetize
+ $ 39
+ $
+ 32
+. 49
+ /mo
+ / month
+ Get Pro
+ Ultra
+ For professional projects
+ $ 89
+ $
+ 62
+. 50
+ /mo
+ / month
+ Get Ultra
+ Song creation
+ Songs with vocals
+ Not included
+ Included
+ Included
+ Included
+ AI-generated lyrics
+ Not included
+ Included
+ Included
+ Included
+ Custom lyrics
+ Not included
+ Included
+ Included
+ Included
+ MiniMax Music 3
+ Not included
+ Included
+ Included
+ Included
+ Seed Audio 1.5
+ Not included
+ Not included
+ Included
+ Included
+ Song allowance / month
+ Not included
+ Up to 65 songs
+ Up to 200 songs
+ Up to 500 songs
+ Max song length
+ Not included
+ Up to 2 min
+ Up to 3 min
+ Up to 4 min
+ Duration control
+ Not included
+ Included
+ Included
+ Included
+ Commercial usage
+ Not included
+ Not included
+ Included
+ Included
+ Mubert background music
+ Tracks gens / month
+ 25
+ 100
+ 500
+ 1,000
+ Max track length
+ Fixed presets
+ Up to 10 min
+ Up to 25 min
+ Up to 60 min
+ Staff Picks Library
+ 12,000 tracks
+ 12,000 tracks
+ 12,000 tracks
+ 12,000 tracks
+ Chat2Music AI v2
+ Limited
+ Included
+ Included
+ Included
+ Text to Music AI v1
+ Included
+ Included
+ Included
+ Included
+ Image to Music AI v1
+ Included
+ Included
+ Included
+ Included
+ Mood, Genre & BPM
+ Included
+ Included
+ Included
+ Included
+ Music export
+ Music downloads / month
+ 5
+ 50
+ Included, unlimited
+ Included, unlimited
+ Simultaneous downloads
+ Not included
+ Included
+ Included
+ Included
+ License certificate
+ Included
+ Included
+ Included
+ Included
+ Audible watermark
+ Included
+ Not included
+ Not included
+ Not included
+ Music download formats
+ MP3
+ WAV (lossless) + MP3
+ WAV (lossless) + MP3
+ WAV (lossless) + MP3
+ Attribution required
+ Included
+ Not included
+ Not included
+ Not included
+ Track editing · Mubert gens only
+ Quick Remix
+ Included
+ Included
+ Included
+ Included
+ Regenerate stems
+ Included
+ Included
+ Included
+ Included
+ Remove stems
+ Included
+ Included
+ Included
+ Included
+ Change track duration
+ Trial only
+ Included
+ Included
+ Included
+ Full Track Editor
+ 3 trial versions / month
+ 10 trial versions / month
+ Included
+ Included
+ Maximum full-editor result length
+ Up to 3 min
+ Up to 10 min
+ Up to 25 min
+ Up to 60 min
+ Edit track structure
+ Trial
+ Trial
+ Included
+ Included
+ Add / remove sections
+ Trial
+ Trial
+ Included
+ Included
+ Regenerate sections
+ Trial
+ Trial
+ Included
+ Included
+ Edit stems within sections
+ Trial
+ Trial
+ Included
+ Included
+ Change BPM
+ Trial
+ Trial
+ Included
+ Included
+ Change key
+ Trial
+ Trial
+ Included
+ Included
+ Licensing for Render music
+ Personal use, non-commercial
+ Included
+ Included
+ Included
+ Included
+ Social media, non-commercial
+ Included
+ Included
+ Included
+ Included
+ Podcasts & streams, non-commercial
+ Included
+ Included
+ Included
+ Included
+ Promoted / boosted posts
+ Not included
+ Included
+ Included
+ Included
+ Monetized content / channels
+ Not included
+ Not included
+ Included
+ Included
+ Digital ads
+ Not included
+ Not included
+ Included
+ Included
+ Client / freelance work
+ Not included
+ Not included
+ Not included
+ Included
+ Agency work
+ Not included
+ Not included
+ Not included
+ Included
+ Music in finished apps, games & services
+ Not included
+ Not included
+ Not included
+ Included
+ Sub-licensing
+ Not included
+ Not included
+ Not included
+ Included
+ Standalone release to streaming services
+ Not included
+ Not included
+ Not included
+ Not included
+ Content ID registration
+ Not included
+ Not included
+ Not included
+ Not included
+ Standalone resale or stock redistribution
+ Not included
+ Not included
+ Not included
+ Not included
+ Vocal Remover & Stem Splitter
+ Audio processing / month
+ 20 min/month
+ 200 min/month
+ 600 min/month
+ 1,400 min/month
+ Max uploaded audio length
+ 10 min
+ 20 min
+ 30 min
+ 60 min
+ Vocal Remover / Acapella
+ Vocals + instrumental
+ Vocals + instrumental
+ Vocals + instrumental
+ Vocals + instrumental
+ Remove or isolate stem
+ Included
+ Included
+ Included
+ Included
+ Split the whole track · 4 stems
+ Vocals, Drums, Bass, Other
+ Vocals, Drums, Bass, Other
+ Vocals, Drums, Bass, Other
+ Vocals, Drums, Bass, Other
+ Split the whole track · 6 stems
+ Not included
+ Not included
+ Vocals, Drums, Bass, Guitar, Piano, Other
+ Vocals, Drums, Bass, Guitar, Piano, Other
+ Download full results
+ Included
+ Included
+ Included
+ Included
+ Splitter export formats
+ MP3
+ MP3, WAV
+ MP3, WAV
+ MP3, WAV
+ Source and results available for
+ 24 hours
+ 7 days
+ 7 days
+ 7 days
+ Audio Converter & Copyright Checker
+ Extract Audio from Video
+ Included
+ Included
+ Included
+ Included
+ Audio Converter
+ Included
+ Included
+ Included
+ Included
+ Quick Check · 22 mln tracks
+ Included
+ Included
+ Included
+ Included
+ Mubert AIR radio
+ Included, unlimited
+ Included, unlimited
+ Included, unlimited
+ Included, unlimited
+ Extended Check · 160 mln tracks
+ 3 trial checks
+ 50 checks / mo
+ 250 checks / mo
+ 1,000 checks / mo
+ Support
+ Email support
+ Not included
+ Included
+ Included
+ Included
+ Priority support
+ Not included
+ Not included
+ Included
+ Included
+ Free
+ Start free
+ $ 14
+ $
+ 11
+. 67
+ /mo
+ / month
+ Get Creator
+ $ 39
+ $
+ 32
+. 49
+ /mo
+ / month
+ Get Pro
+ $ 89
+ $
+ 62
+. 50
+ /mo
+ / month
+ Get Ultra
+ FAQ
+ Choose your plan according to your monetization and scale
+ Which plan should I choose?
+ Choose based on what you want to create and where you plan to use it.
+ • Free lets you generate 25 background tracks a month, download 5 in MP3, try Track Editor and split audio into stems. For personal, non-monetized projects, credit Mubert and link to mubert.com
+.
+ • Creator is the first plan with song generation. Use MiniMax Music 3 to turn lyrics into songs, download background tracks in WAV and boost your own eligible social posts.
+ • Pro adds Seed Audio 1.5, WAV song downloads, unlimited music downloads and the full Track Editor for Mubert background tracks. Choose it for your own monetized videos, podcasts or digital ads.
+ • Ultra covers client and agency work, apps and games. It also gives you the highest monthly allowances and access to your entire song allowance from day one.
+ If you mainly work with uploaded audio, compare monthly processing minutes, maximum file length and the number of stems you need. You still need the rights to publish the recording you upload.
+ What does Ultra add to Pro?
+ Ultra increases monthly allowances to up to 500 songs (compared with 200 on Pro), 1,000 background tracks (vs. 500) and 1,400 audio-processing minutes (vs. 600). Song length increases from 3 to 4 minutes, and both background tracks and uploaded audio can be up to 60 minutes long. Ultra also removes song cooldowns and adds usage rights for client and agency projects, apps and games.
+ What’s the difference between Creator and Pro?
+ • Creator includes up to 65 MiniMax songs (up to 2 minutes), 100 background tracks (up to 10 minutes), 50 music downloads, 10 Track Editor trial versions and 200 audio-processing minutes per month. It covers non-monetized projects and eligible boosted posts.
+ • Pro includes up to 200 songs (up to 3 minutes), access to Seed Audio 1.5, 500 background tracks (up to 25 minutes), unlimited music downloads, WAV song exports, full Track Editor, six-stem separation and 600 processing minutes per month. It also covers your own monetized content and digital ads.
+ Song estimates are based on two-minute MiniMax tracks. Actual counts depend on model and duration.
+ How many songs can I generate each month?
+ Creator includes up to 65 songs, Pro up to 200 and Ultra up to 500 per month, based on two-minute MiniMax songs. Actual counts depend on the selected model and duration. MiniMax and Seed Audio share one song allowance; Mubert background music has a separate generation allowance.
+ Do songs and background tracks share a download limit?
+ Yes. Creator includes 50 music downloads per month across songs and background tracks. Pro and Ultra offer unlimited music downloads. Creator supports MP3 for songs, while Pro and Ultra also offer WAV. WAV downloads of Mubert background music are included on all paid plans.
+ How is AI Music Chat different from Text 2 Music?
+ Text 2 Music generates music from a single prompt. AI Music Chat lets you describe your project, compare two demos and refine the result through conversation. Both use Mubert's background music models. To generate a song with lyrics, choose MiniMax or Seed Audio in the generator.
+ Can I use AI Music Chat for free?
+ Yes, after signing up. Ambassador and paid plans use the same AI Music Chat system. On Ambassador, chat access has a limited allowance and a 5-hour cooldown once it is used up. Your monthly track and download limits still apply.
+ Does AI Music Chat include every editing feature?
+ Available edits depend on your plan. Ambassador includes 3 Full Track Editor trial edits per month, and Creator includes 10. These allowances also apply when you request those edits in Chat. Pro and Ultra include Full Track Editor access within their generation limits.
+ How do Chat demos and track generations count toward my limits?
+ The initial two demos use your chat allowance without consuming background music generations. Creating a complete track or a new edited version uses one background music generation. Chat usage, music downloads and song generation have separate allowances.
+ Does the 5-hour cooldown reset my monthly limits?
+ The cooldown restores free chat usage. Monthly track and download limits reset on their own schedule.
+ Can I try the full Track Editor before paying?
+ Yes. Free includes 3 trial versions per month, and Creator includes 10. You can edit sections, stems, duration, BPM and key. Each generated version uses one background music generation; the original stays unchanged. Track Editor is available for compatible Mubert tracks, not MiniMax or Seed Audio songs yet.
+ Are Vocal Remover and Stem Splitter included in my plan?
+ Yes. Monthly processing allowances are 20 minutes on Free , 200 on Creator , 600 on Pro and 1,400 on Ultra . All plans include four-stem separation; Pro and Ultra also include six stems. Free exports MP3; paid plans also support WAV exports. Processed results remain available for 24 hours on Free and seven days on paid plans. Uploaded source files are removed from active processing storage after processing.
+ Can I use Mubert music commercially?
+ Creator covers non-monetized projects and eligible promoted posts. Pro and Ultra cover your own monetized content and digital ads. Ultra also covers client and agency work, apps and games. Usage rights for songs and background tracks are defined by the license attached to the track.
+ Can I publish generated tracks to Spotify or other music streaming services?
+ No. Songs and background tracks generated in Render cannot be released as standalone music on Spotify, Apple Music or other streaming services, resold through stock libraries or registered in Content ID. You can use them within eligible projects under your track's license.
+ What happens if I cancel my subscription?
+ You cannot use previously generated tracks in new projects after the subscription ends. Projects published while the relevant subscription was active can remain published and continue to be monetized according to their existing license.
+ Do annual Render plans have annual generation limits?
+ No. Song and background music allowances, download limits, Track Editor trials and audio-processing minutes renew monthly, even with an annual subscription.
+ What if I receive a copyright claim?
+ Copyright claims may occur even when you have a valid license. Check your track's license certificate and contact Support
+ with the track ID, project link and claim details. We can help you review the claim, but cannot guarantee its removal.
+ Are payments refundable?
+ Payments are generally non-refundable because access to digital content is provided immediately. If a user selected the wrong plan and wants to upgrade, they can contact Support.
+ Do stem downloads use my music download allowance?
+ No. Music download limits apply to generated songs and background tracks. Vocal Remover and Stem Splitter use audio-processing minutes instead. Downloading a saved result again during its storage period does not consume additional minutes or music downloads.
+ Royalty-free music catalog
+ Genres
+ Disco Music
+ Techno Music
+ Bass
+ Folk Music
+ Trance Music
+ Dubstep
+ Drum&#x27;n&#x27;Bass Music
+ EDM Music
+ Hip-Hop Music
+ Pop Music
+ and more
+ Moods
+ Sensual
+ Energizing
+ Sad Music
+ Celebration
+ Calm Music
+ Heroic
+ Tense
+ Beautiful Music
+ Dreamy Music
+ Joyful
+ and more
+ BPM
+ 174
+ 120
+ 98
+ 70
+ 105
+ 87
+ 125
+ 80
+ 126
+ 90
+ and more
+ Playlists
+ Beauty Vlogs
+ Music for Presentations
+ Twitch Flow
+ Lo-Fi Vibes
+ Work Flow
+ Love is in the Air
+ Commercial Cuts
+ Merry Christmas
+ Emotive Instrumentals
+ Background Music
+ and more
+ Themes
+ Detective
+ Cinematic
+ Documentary
+ Action
+ Corporate
+ Advertising
+ Art
+ Nature
+ Tutorial
+ Podcast
+ and more
+ Artists
+ glowingpalace
+ otres
+ khoza
+ pulsarum
+ 25slap1
+ ntechnique
+ nixtra
+ subcat
+ khozyaskij
+ alexkova
+ and more
+ Instruments
+ Ethnic Percussion
+ Synths
+ Bells
+ Piano
+ Drums
+ Keys
+ Electric Guitar
+ Pads
+ Acoustic Guitar
+ Image to Music
+ Text to Music
+ Mubert Render
+ Render
+ Pricing
+ License
+ Use Cases
+ How it works
+ Track Editor
+ AI Song Generator
+ Lyrics to Song
+ AI Jingle Maker
+ Mubert AIR
+ AI Radio
+ Lo-Fi Radio
+ Meditation Music
+ Sleep Music
+ Study and Focus Music
+ Nature Sounds
+ White Noise
+ Brown Noise
+ Rain Sounds
+ Christmas Music
+ Jazz Radio
+ Rock Radio
+ GTA 6 Style Music
+ Mubert API
+ API
+ Pricing
+ Documentation
+ Use Cases
+ Tools
+ Vocal Remover
+ Acapella Extractor
+ Instrumental Maker
+ Karaoke Maker
+ Stem Splitter
+ Drum Remover
+ Guitar Remover
+ Bass Remover
+ Isolate Drums
+ Isolate Bass
+ Isolate Piano
+ Mubert Fuse
+ Youtube Copyright Checker
+ DMCA Twitch Checker
+ Instagram Reels Checker
+ TikTok Sound Checker
+ Facebook Copyright Checker
+ Other Products
+ Mubert for Streamers
+ Mubert for Business
+ About
+ Blog
+ FAQ
+ About
+ Contacts
+ Generate infinite music streams in 150+ moods and themes. Perfect for IRL, gaming, or creator streams that need non-stop, DMCA-free music.
+ Mubert Inc
+8 The Green Dover
+Delaware US 19901
+ business@mubert.com
+ Eng
+ © 2016– 2026 Mubert Inc. All rights reserved.
+Mubert provides AI-generated music and audio tools powered by proprietary and third-party technologies. Music usage rights are governed by the applicable license agreement. Unauthorized redistribution is prohibited.
+ Terms of Use
+ Privacy Policy
+ DMCA Policy
+ We use cookies.
+ Details
+ OK
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://mubert.com/render","name":"Home"}},{"@type":"ListItem","position":2,"item":{"@id":"https://mubert.com/render/pricing","name":"Pricing"}}]}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Mubert Render","url":"https://mubert.com/render","applicationCategory":"MultimediaApplication","applicationSubCategory":"AI music generator","operatingSystem":"Web","description":"Mubert Render generates royalty-free music with AI from a text prompt, an image, or a genre, mood and length. What each plan allows is listed on the pricing page.","offers":[{"@type":"Offer","name":"Ambassador (monthly)","description":"Explore & Experiment","price":"0.00","priceCurrency":"USD","category":"subscription","url":"https://mubert.com/render/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":"0.00","priceCurrency":"USD","unitText":"month","billingDuration":"P1M"}},{"@type":"Offer","name":"Creator (monthly)","description":"Create Music","price":"14.00","priceCurrency":"USD","category":"subscription","url":"https://mubert.com/render/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":"14.00","priceCurrency":"USD","unitText":"month","billingDuration":"P1M"}},{"@type":"Offer","name":"Creator (yearly)","description":"Create Music","price":"140.00","priceCurrency":"USD","category":"subscription","url":"https://mubert.com/render/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":"140.00","priceCurrency":"USD","unitText":"year","billingDuration":"P1Y"}},{"@type":"Offer","name":"Pro (monthly)","description":"Create & monetize","price":"39.00","priceCurrency":"USD","category":"subscription","url":"https://mubert.com/render/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":"39.00","priceCurrency":"USD","unitText":"month","billingDuration":"P1M"}},{"@type":"Offer","name":"Pro (yearly)","description":"Create & monetize","price":"390.00","priceCurrency":"USD","category":"subscription","url":"https://mubert.com/render/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":"390.00","priceCurrency":"USD","unitText":"year","billingDuration":"P1Y"}},{"@type":"Offer","name":"Ultra (monthly)","description":"For professional projects","price":"89.00","priceCurrency":"USD","category":"subscription","url":"https://mubert.com/render/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":"89.00","priceCurrency":"USD","unitText":"month","billingDuration":"P1M"}},{"@type":"Offer","name":"Ultra (yearly)","description":"For professional projects","price":"750.00","priceCurrency":"USD","category":"subscription","url":"https://mubert.com/render/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":"750.00","priceCurrency":"USD","unitText":"year","billingDuration":"P1Y"}}],"publisher":{"@type":"Organization","@id":"https://mubert.com/#org","name":"Mubert","url":"https://mubert.com"}}

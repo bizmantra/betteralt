@@ -1,0 +1,622 @@
+#SNAPSHOT {"url":"https://nocodb.com/pricing","finalUrl":"https://nocodb.com/pricing","fetchedAt":"2026-12-24T03:33:03.031Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"b556cbbbe8b5ff915327f122bf70317326fcc72540b55d8313364b553e200e87"}
+Pricing · NocoDB 
+ Platform 
+ Solutions 
+ Resources 
+ Pricing
+ Enterprise
+ Talk to Sales
+ Get started
+ Platform
+ AI apps
+ Database
+ Classic apps
+ Docs
+ Extensions
+ Automations
+ Scripts
+ NocoAI
+ MCP server
+ Integrations
+ External databases
+ Self-hosting
+ Security
+ Environments
+ Mobile app
+ Solutions
+ Sales
+ Project management
+ Marketing
+ Operations
+ Human resources
+ Product
+ Customer support
+ Education
+ Training and courses
+ Finance
+ Healthcare
+ Manufacturing
+ Real estate
+ Retail
+ Professional services
+ Construction
+ Nonprofits
+ Events and hospitality
+ Local government
+ Law enforcement
+ Property management
+ Resources
+ Changelog
+ Blog
+ Customers
+ Templates
+ Documentation
+ API reference
+ Developers
+ Glossary
+ Self-hosting
+ GitHub
+ Community forum
+ Pricing
+ Enterprise
+Pricing
+ Fairly Priced
+ Grows With Your Needs
+ Back to billing
+ Cloud
+ Self-hosted
+ Hosted and managed by NocoDB.
+ Yearly −20%
+ Monthly
+ Free
+ For Personal Applications
+ $ 0
+ per user / month
+ Free for up to 3 editors
+ No credit card required.
+ Choose Free
+ Includes
+ 3 editor seats
+ 10 commenter seats
+ 1,000 records
+ 1 GB storage
+ 100 automation runs
+ 1,000 APIs/month
+ 1 extension
+ 1 interface, up to 3 pages
+ Plus
+ For Small Teams
+ $ 12
+ per seat / month
+billed yearly
+ $
+ 108
+ / month
+ For Unlimited Seats
+ Billed annually
+ Choose Plus
+ Everything in Free and
+ Unlimited seats at just $108
+ Free commenter seats
+ 50,000 records
+ 20 GB storage
+ 30,000 automation runs
+ 100,000 APIs/month
+ Unlimited extensions
+ Unlimited interfaces
+ Business
+ Popular
+ For Scaling Businesses
+ $ 24
+ per seat / month
+billed yearly
+ $
+ 216
+ / month
+ For Unlimited Seats
+ Billed annually
+ Choose Business
+ Everything in Plus and
+ Unlimited seats at just $216
+ 300,000 records
+ 100 GB storage
+ 120,000 automation runs
+ 1,000,000 APIs/month
+ 10 external database connections
+ Private bases
+ SAML based single sign-on 🚀
+ Scale
+ For Growing Teams
+ $ 45
+ per seat / month
+billed yearly
+ Fast-moving teams with budget.
+ Choose Scale
+ Everything in Business and
+ 3 minimum seats
+ 1 million records
+ 5 million APIs/month
+ 240,000 automation runs
+ 150 GB storage
+ Row level security
+ Audit logs
+ Prices are per seat per month, billed yearly . All viewer and commenter roles are free.
+ Compare all features 
+ Enterprise
+ Trusted by publicly traded companies. Dedicated CSM. White-glove onboarding.
+ SOC 2 Type II
+Cloud or self-hosted
+ Everything in Scale, tailored with
+ SCIM & SSO
+ * 
+ Audit logs
+ Team hierarchy
+ Priority support
+ Invoice based payments
+ Base sandbox
+ Soon
+ Whitelabeling
+ Soon
+ * Available as an add-on.
+ Talk to Sales 
+ Every feature, plan by plan
+ NocoDB Cloud plans. Switch the toggle at the top of the page to see the other set.
+ Feature
+ Free
+ Plus
+ Business
+ Scale
+ Enterprise
+ General 10
+ Editors
+ 3
+ Unlimited
+ Unlimited
+ Unlimited
+ Unlimited
+ Commenters
+ 10
+ Unlimited
+ Unlimited
+ Unlimited
+ Unlimited
+ Record Revision History
+ 3 Days
+ 30 Days
+ 90 Days
+ 180 Days
+ 365+ Days
+ Base Snapshots
+ 0
+ 2
+ 5
+ 10
+ 50+
+ Attachments
+ 1 GB
+ 20 GB
+ 100 GB
+ 150 GB
+ 1000 GB
+ Record
+ 1,000
+ 50,000
+ 300,000
+ 1,000,000
+ Unlimited
+ Bases
+ Unlimited
+ Unlimited
+ Unlimited
+ Unlimited
+ Unlimited
+ Workspaces
+ 1
+ 1
+ 1
+ 1
+ Unlimited
+ Workspace Logo
+ Not applicable to Free
+ 30+ Field types
+ Views 10
+ Grid
+ Kanban
+ Gallery
+ Form
+ Calendar
+ Map
+ Timeline
+ Not applicable to Free
+ Not applicable to Plus
+ List
+ Not applicable to Free
+ Not applicable to Plus
+ Locked Views
+ Personal Views
+ Not applicable to Free
+ Expanded Record 3
+ Discussion Mode
+ Attachment Mode
+ Field Mode
+ Forms 8
+ Theme
+ Email Responses
+ Pre-filled Forms
+ Custom logo & banner
+ Not applicable to Free
+ Hide NocoDB Branding
+ Not applicable to Free
+ Redirect to URL
+ Not applicable to Free
+ Input Validations
+ Not applicable to Free
+ Conditional field visibility
+ Not applicable to Free
+ Automations 9
+ Automation Runs
+ 100
+ 30,000
+ 120,000
+ 240,000
+ 600,000
+ Automation Logs
+ 1 Day
+ 30 Days
+ 60 Days
+ 90 Days
+ 180+ Days
+ Webhooks
+ Unlimited
+ Unlimited
+ Unlimited
+ Unlimited
+ Unlimited
+ Conditional Webhooks
+ Custom Payload
+ Workflows / base
+ Unlimited
+ Unlimited
+ Unlimited
+ Unlimited
+ Unlimited
+ Standard Integrations
+ Plus Integrations
+ Not applicable to Free
+ Business Integrations
+ Not applicable to Free
+ Not applicable to Plus
+ Advanced 14
+ Dynamic filters for linked records
+ Not applicable to Free
+ Field Aggregations
+ Group Aggregations
+ Extensions
+ 1
+ Unlimited
+ Unlimited
+ Unlimited
+ Unlimited
+ Scripts
+ 1
+ Dashboards
+ 1
+ Row Colouring
+ Not applicable to Free
+ Cell Colouring
+ Not applicable to Free
+ Not applicable to Plus
+ Record Templates
+ Not applicable to Free
+ Pinned Filters
+ Not applicable to Free
+ Toggle Filters
+ Not applicable to Free
+ Conditional Button Field
+ Not applicable to Free
+ Not applicable to Plus
+ Folders
+ Grid Presence
+ Share 2
+ Custom URL
+ Not applicable to Free
+ Password Protected
+ Developer Platform 5
+ API calls/month
+ 1,000
+ 100,000
+ 1,000,000
+ 5,000,000
+ Unlimited
+ Rest API
+ Advanced API
+ Swagger specification
+ API Snippets
+ Collaboration 5
+ Role Based Permissions
+ Notifications
+ Record Comments
+ Teams
+ Not applicable to Free
+ Not applicable to Plus
+ Teams Hierarchy
+ Not applicable to Free
+ Not applicable to Plus
+ Not applicable to Business
+ Not applicable to Scale
+ Access Control 8
+ Table Permissions
+ Not applicable to Free
+ Field Permissions
+ Not applicable to Free
+ Dashboard Permissions
+ Not applicable to Free
+ Private Base
+ Not applicable to Free
+ Not applicable to Plus
+ Row Level Security
+ Not applicable to Free
+ Not applicable to Plus
+ Not applicable to Business
+ SCIM
+ Not applicable to Free
+ Not applicable to Plus
+ Not applicable to Business
+ Not applicable to Scale
+ Table Visibility
+ Not applicable to Free
+ Not applicable to Plus
+ Field Visibility
+ Soon
+ Not applicable to Free
+ Not applicable to Plus
+ Integrations 4
+ Bring your own LLM Key(Open AI / Claude / Ollama / Grok)
+ Not applicable to Free
+ 1
+ Unlimited
+ Unlimited
+ Unlimited
+ Postgres & MySQL
+ 1
+ 1
+ 10
+ 10
+ Unlimited
+ Microsoft SQL Server
+ Not applicable to Free
+ Not applicable to Plus
+ Not applicable to Business
+ Not applicable to Scale
+ Add-on
+ Oracle
+ Not applicable to Free
+ Not applicable to Plus
+ Not applicable to Business
+ Not applicable to Scale
+ Add-on
+ Admin 7
+ Audit Logs
+ Not applicable to Free
+ Not applicable to Plus
+ Not applicable to Business
+ Audit Logs Retention
+ Not applicable to Free
+ Not applicable to Plus
+ Not applicable to Business
+ 30 Days
+ 365+ Days
+ SSO
+ Not applicable to Free
+ Not applicable to Plus
+ Admin Panel
+ Not applicable to Free
+ Not applicable to Plus
+ Not applicable to Business
+ Not applicable to Scale
+ 2FA
+ API Token Permission
+ Payment by invoice
+ Not applicable to Free
+ Not applicable to Plus
+ Not applicable to Business
+ Not applicable to Scale
+ Support 3
+ Help center and community
+ Email Support
+ Not applicable to Free
+ Not applicable to Plus
+ Priority Support
+ Not applicable to Free
+ Not applicable to Plus
+ Not applicable to Business
+ Not applicable to Scale
+ Documents 9
+ Documents / base
+ 3
+ Unlimited
+ Unlimited
+ Unlimited
+ Unlimited
+ Document size limit
+ 250KB
+ 5MB
+ 5MB
+ 5MB
+ 5MB
+ Rich text formatting
+ Embeds
+ Comments & reactions
+ Inline comments & resolve
+ Not applicable to Free
+ Export (Markdown, HTML)
+ Export (PDF)
+ Not applicable to Free
+ Revision History
+ Soon
+ 3 Days
+ 7 Days
+ 90 Days
+ 180 Days
+ 365+ Days
+ Generative AI 7
+ AI Base Generator
+ AI Field Generator
+ AI View Generator
+ AI Filter Generator
+ AI Formula Generator
+ AI Select Options Generator
+ AI Field Agents
+ Soon
+ Not applicable to Free
+ Interfaces 6
+ Interfaces / workspace
+ Not applicable to Free
+ Unlimited
+ Unlimited
+ Unlimited
+ Unlimited
+ Table, dashboard, form & record detail pages
+ Not applicable to Free
+ Drafts & publishing
+ Not applicable to Free
+ Interface only collaborators
+ Not applicable to Free
+ Record review & overview pages
+ Not applicable to Free
+ Not applicable to Plus
+ Page-level access control
+ Not applicable to Free
+ Not applicable to Plus
+ Not applicable to Business
+ Sync 6
+ NocoDB
+ Not applicable to Free
+ Ticketing
+ Not applicable to Free
+ HRIS
+ Not applicable to Free
+ CRM
+ Not applicable to Free
+ File Storage
+ Not applicable to Free
+ Custom
+ Not applicable to Free
+ Not applicable to Plus
+ Hover or tap a feature name for what it means. Limits are per workspace unless stated.
+ You only pay for people who edit
+ Assign Commenter or Viewer to stakeholders who review data but don’t change it.
+ Billed, up to 9 seats
+ Owner, Creator and Editor
+ Anyone who can create, modify or delete data. The tenth editor and everyone after are free.
+ Never billed
+ Commenter and Viewer
+ Read records and dashboards, and leave comments, without taking a paid seat. Free includes 10 commenters; paid plans have no limit.
+AI credits
+ Every plan includes credits
+ Credits cover NocoAI, script execution and AI web search. Plan credits reset monthly and are spent before any you buy. Packs start at $10 for 10,000 credits and roll over for 12 months.
+ Free
+ 500 per workspace
+ Plus
+ 1,000 per billed editor seat
+ Business
+ 2,500 per billed editor seat
+ Scale
+ 5,000 per billed editor seat
+ Enterprise
+ 7,500 per billed editor seat
+FAQ
+ Questions, answered
+ Can I change user roles after setup?
+ Yes. Promote Commenters to Editors or the other way round at any time. Billing adjusts to your current editor count, up to 9 paid seats.
+ What happens if I need more than 9 editors?
+ Nothing changes on your bill. Add as many editors as you need and you still pay for 9 seats.
+ Do I need to commit to 9 seats upfront?
+ No. Start with the editors you have today. You pay for active editor seats until you reach 9.
+ How does annual billing compare with monthly?
+ The prices shown are for annual billing, which saves 20% compared with paying monthly.
+ Can I change or cancel my plan?
+ Any time, from the billing dashboard. Upgrades take effect immediately and are prorated. Downgrades and cancellations apply at the end of the billing cycle, after which the workspace moves to the Free plan.
+ Is self-hosting priced differently?
+ Yes. The Community edition is free to self-host at any size. Self-hosted Business is $24 and Scale is $45 per seat a month, and Enterprise adds SCIM, airgapped installation and white labelling. Switch the toggle at the top to Self-hosted to compare them, or talk to sales
+.
+ Start free. Grow without the seat tax.
+ Start on the free plan, or have NocoDB running on your own machine in a few minutes.
+ Start for free
+ Talk to sales
+ Product news, once a month
+ New releases and what we learned building them. No spam, unsubscribe any time.
+ Email address
+ Subscribe
+ Protected by reCAPTCHA.
+ The no-code platform for databases, apps, automations and AI agents.
+ Platform
+ AI apps
+ Database
+ Classic apps
+ Dashboards
+ Docs
+ Extensions
+ Automations
+ Scripts
+ NocoAI
+ MCP server
+ Integrations
+ External databases
+ Self-hosting
+ Security
+ Environments
+ Mobile app
+ Solutions
+ Sales
+ Project management
+ Marketing
+ Operations
+ Human resources
+ Product
+ Customer support
+ Education
+ Training and courses
+ Finance
+ Healthcare
+ Manufacturing
+ Real estate
+ Retail
+ Professional services
+ Construction
+ Nonprofits
+ Events and hospitality
+ Local government
+ Law enforcement
+ Property management
+ Resources
+ Documentation
+ Templates
+ Blog
+ Glossary
+ Changelog
+ Import from Airtable
+ Import from CSV
+ Import from Excel
+ GitHub
+ Community forum
+ License
+ Company
+ About
+ Customers
+ Careers
+ Media kit
+ Pricing
+ Enterprise
+ Talk to sales
+© 2026 NocoDB. All rights reserved.
+ Privacy
+ Terms
+ Cookies
+ Legal
+ Cookie settings
+
+#JSONLD (structured data published on the page, verbatim)
+[{"@context":"https://schema.org","@type":"Organization","name":"NocoDB","url":"https://nocodb.com","logo":"https://nocodb.com/brand/logo_icon_512.png","description":"Build databases, internal apps, automations and AI agents on one source of truth. Run it on NocoDB Cloud or your own servers.","sameAs":["https://github.com/nocodb/nocodb","https://x.com/nocodb","https://www.reddit.com/r/NocoDB/","https://www.linkedin.com/company/nocodb","https://www.youtube.com/@nocodb"]},{"@context":"https://schema.org","@type":"WebSite","name":"NocoDB","url":"https://nocodb.com"}]
+[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Pricing","item":"https://nocodb.com/pricing"}]},{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NocoDB","applicationCategory":"BusinessApplication","operatingSystem":"Web, Linux, macOS, Windows","description":"Build databases, internal apps, automations and AI agents on one source of truth. Run it on NocoDB Cloud or your own servers.","url":"https://nocodb.com","image":"https://nocodb.com/brand/logo_icon_512.png","offers":[{"@type":"Offer","name":"NocoDB Cloud Free","price":"0","priceCurrency":"USD","url":"https://nocodb.com/pricing"},{"@type":"Offer","name":"NocoDB Cloud Plus","price":"12","priceCurrency":"USD","url":"https://nocodb.com/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":12,"priceCurrency":"USD","unitText":"per editor seat per month, billed yearly"}},{"@type":"Offer","name":"NocoDB Cloud Business","price":"24","priceCurrency":"USD","url":"https://nocodb.com/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":24,"priceCurrency":"USD","unitText":"per editor seat per month, billed yearly"}},{"@type":"Offer","name":"NocoDB Cloud Scale","price":"45","priceCurrency":"USD","url":"https://nocodb.com/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":45,"priceCurrency":"USD","unitText":"per editor seat per month, billed yearly"}},{"@type":"Offer","name":"Self-hosted Community","price":"0","priceCurrency":"USD","url":"https://nocodb.com/pricing"},{"@type":"Offer","name":"Self-hosted Business","price":"24","priceCurrency":"USD","url":"https://nocodb.com/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":24,"priceCurrency":"USD","unitText":"per editor seat per month, billed yearly"}},{"@type":"Offer","name":"Self-hosted Scale","price":"45","priceCurrency":"USD","url":"https://nocodb.com/pricing","priceSpecification":{"@type":"UnitPriceSpecification","price":45,"priceCurrency":"USD","unitText":"per editor seat per month, billed yearly"}}]}]
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I change user roles after setup?","acceptedAnswer":{"@type":"Answer","text":"Yes. Promote Commenters to Editors or the other way round at any time. Billing adjusts to your current editor count, up to 9 paid seats."}},{"@type":"Question","name":"What happens if I need more than 9 editors?","acceptedAnswer":{"@type":"Answer","text":"Nothing changes on your bill. Add as many editors as you need and you still pay for 9 seats."}},{"@type":"Question","name":"Do I need to commit to 9 seats upfront?","acceptedAnswer":{"@type":"Answer","text":"No. Start with the editors you have today. You pay for active editor seats until you reach 9."}},{"@type":"Question","name":"How does annual billing compare with monthly?","acceptedAnswer":{"@type":"Answer","text":"The prices shown are for annual billing, which saves 20% compared with paying monthly."}},{"@type":"Question","name":"Can I change or cancel my plan?","acceptedAnswer":{"@type":"Answer","text":"Any time, from the billing dashboard. Upgrades take effect immediately and are prorated. Downgrades and cancellations apply at the end of the billing cycle, after which the workspace moves to the Free plan."}}]}

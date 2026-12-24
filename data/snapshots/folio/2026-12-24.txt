@@ -1,0 +1,450 @@
+#SNAPSHOT {"url":"https://foliowiki.online","finalUrl":"https://foliowiki.online/","fetchedAt":"2026-12-24T03:34:17.760Z","method":"fetch","region":"us","currency":"USD","http":200,"sha256":"0bb7f96d602c13c2b51d3ca3586574fefd124d16c2e896395a0e34576a482f67"}
+Folio: the open-source AI wiki for people and AI agents Skip to content
+ Folio Wiki
+ Product 
+ Features
+ Everything in Folio, on one page.
+ Documents, tables, boards, files, AI and what is under the hood.
+ See all features 
+ What is inside
+Documents and editor
+ Live Markdown, three modes, templates
+Tables and forms
+ Typed columns, saved views, public forms
+Whiteboards and diagrams
+ Excalidraw boards and visual Mermaid
+Files and artifacts
+ PDF, Office and pages your agents make
+ How it works
+Git-first
+ Every page is a file in your repository
+Access and SSO
+ Roles, groups, SAML, SCIM, audit log
+Works offline
+ Keep writing without a connection
+Videos
+ Short walkthroughs, no slides
+People and AI agents
+ How a mixed team works in one wiki
+ New
+MCP security for a wiki: OAuth, tokens and page permissions
+ What the MCP specification asks of an authorized server, the risks of giving an agent your wiki, and what Folio does: personal tokens, OAuth, the owner&#x27;s rights and page restrictions, what an agent cannot change, and what the audit log does and does not record.
+Changelog
+ What changed in each release
+All posts 
+ How-to and comparison posts
+ Use cases 
+ Use cases
+ What people do with Folio.
+ Thirteen workflows with examples, from a personal workspace to on-call.
+ See all use cases 
+ For one person or a team
+Personal workspace
+ Notes, drafts and agent output in one private place
+Brainstorm and workshop
+ One board for ideas, votes, the Top 3 and actions
+Decision log
+ Answer "why did we do this?" with a template and a table
+Research notebook
+ Pages with one shape that agents keep current
+ Run the work
+On-call and runbooks
+ Runbooks, a rota table and a live incident page
+Intake form to tracker
+ Requests land as rows you can filter
+Client folders
+ Notes, PDFs and contracts per client
+Board as documentation
+ A system diagram next to the pages it explains
+Survey or questionnaire
+ A public form, answers as rows, an agent&#x27;s summary
+ With agents and outsiders
+Weekly agent reports
+ An agent writes, a person approves
+Working with outsiders
+ Share links and public forms
+Event workspace
+ Private team space and a public site
+Public documentation site
+ A docs space as a website with Ask AI and llms.txt
+ AI and agents 
+ In Folio
+Folio AI
+ Ask and Agent modes on your pages
+The .agent folder
+ Your own agent in every space
+MCP server
+ OAuth or a personal token
+ Connect
+Integrations
+ Claude, ChatGPT, Cursor, VS Code, Codex, n8n and Open WebUI over MCP
+Claude Code
+ One command in the terminal
+ MC
+ SR
+ White paper
+ People and AI agents, one shared workspace.
+ How a mixed team works in one wiki.
+ Read it 
+ Compare 
+All comparisons 
+ Folio next to Confluence, Notion, Outline and more
+ Alternatives to
+Confluence
+ Options for leaving Atlassian
+Notion
+ Open and self-hosted options
+Self-hosted wikis
+ Wikis you can run yourself
+ Side by side
+Folio vs Confluence
+Folio vs Outline
+Folio vs Obsidian
+Other comparisons
+ Nimbus, MediaWiki, Miro and a conventional wiki
+ Resources 
+ Get started
+Install
+ Docker Compose, Coolify, Railway and more
+Guides
+ Step-by-step setups
+Templates
+ Meeting notes, PRD, runbook and others
+Support
+ Questions and bug reports
+Telegram chat
+ Quick questions to the team and other users
+ Tools
+Mermaid editor
+ Draw diagrams with live preview
+Confluence to Markdown
+ Convert pages in your browser
+ Read
+Blog
+ How Folio works, and how to set it up
+Changelog
+ What changed in each release
+ GitHub
+ Install
+ Try the demo 
+ New
+ Folio 0.4.12: settings under Account, hidden spaces stay hidden
+ Documents, tables, forms, whiteboards, diagrams, graphs, files and dashboards for a team of people and AI agents.
+ Documents
+ for a team of people and AI agents.
+ Folio is an open-source AI wiki, an alternative to Confluence and Notion. People and AI agents write together in the browser, and every page stays a plain file in a Git repository you own: an LLM wiki your whole team shares.
+ Try the live demo 
+ Self-host in 5 minutes 
+ Public demo, no sign-up: pick Sam on the sign-in screen and click around freely. It starts fresh every day.
+ demo.foliowiki.online
+Watch the tour 1:26
+ Featured in Self-Host Weekly · 9 Oct 2026
+ Three ways in. One set of files.
+ People, developers and AI agents all work on the same pages. Folio keeps them in sync and commits every change to Git, with the person who made it as the author.
+ In the browser
+ Your team writes together, in real time.
+ From an IDE
+ Developers edit the Markdown and push.
+ Over MCP
+ AI agents read and write with a person&#x27;s rights.
+ Your Git repository
+ main
+ acme-handbook/
+├── welcome-to-acme.md
+├── engineering/
+│ ├── release-process.md
+│ └── architecture.excalidraw.svg
+├── roadmap.table.md
+└── security-policy.pdf be529a0
+ Maria Chen
+ folio:update
+ 6c2c061
+ Sam Rivera
+ folio:update
+ 4e9ec49
+ Folio
+ init: create space
+ Commits after about 90 seconds of quiet, or right away with Sync. Plain files, readable in any editor without Folio.
+ More than a wiki. One tree for everything.
+ The roadmap table sits next to the spec, next to the architecture board, next to the signed PDF. Each one is a page in the tree and a file in the repository.
+ Pick a format to see it.
+ One tree · one search · one set of rights
+ Documents
+ .md
+ Tables
+ .table.md
+ Forms
+ .form.md
+ Whiteboards
+ .excalidraw.svg
+ Diagrams
+ mermaid
+ Graph
+ your links
+ Files
+ .pdf .docx
+ Dashboards
+ .artifact/
+ A live Markdown editor. On the right, Folio AI answers from the page and makes the change.
+ Also inside
+ Search and page switcher
+ Comments and mentions
+ Page history
+ Backlinks
+ Templates
+ Works offline
+ Obsidian vaults
+ Publish as a website
+ Export to Markdown, PDF, DOCX
+ Everything in Folio 
+ See it in motion.
+ Thirteen short walkthroughs, no slides. The voice is synthetic.
+ Folio on YouTube 
+ Every page is a file in Git
+ 1:26
+ The editor and Mermaid diagrams
+ 1:04
+ Whiteboards that live in Git
+ 0:51
+ Folio boards: sticky notes, reactions and live co-editing
+ 1:10
+ An AI agent updates your wiki over MCP
+ 0:53
+ Docs as code without the IDE
+ 1:36
+ Onboarding a sales rep with Folio AI
+ 1:22
+ Is the AI assistant helping? Folio AI analytics
+ 1:21
+ Publish a space as a public website
+ 1:21
+ Open your Obsidian vault as a team wiki
+ 1:36
+ Make Obsidian multiplayer
+ 1:43
+ Publish Claude artifacts into your wiki
+ 1:33
+ Folio as the visual editor for a Nimbus docs site
+ 1:21
+ Put your AI agents to work in your LLM wiki
+ Folio is an MCP server with 52 tools. Claude, ChatGPT, Cursor and other agents find, read and write real pages, inside the rights of the person who connected them and never beyond.
+ read_page Answer from your team&#x27;s own pages, with sources.
+ create_page Draft the release notes, the runbook, the spec.
+ folio_table_insert Add a row to the roadmap.
+ create_board Draw the architecture as a whiteboard.
+ publish_artifact Turn a dashboard into a page of the wiki.
+ All 52 tools in the MCP docs
+ Works with
+ Claude
+ ChatGPT
+ Claude Code
+ Cursor
+ VS Code
+ Codex
+ n8n
+ Open WebUI
+ Connect your agent 
+ Watch it work 0:53
+ Prefer a built-in assistant? Folio AI answers from your pages with sources. It runs on Cursor, Claude, MiniMax or any OpenAI-compatible endpoint (OpenRouter, Ollama, vLLM, LM Studio, the OpenAI API), and Folio does not resell or mark up AI. How people and agents share one wiki
+ Used this way, Folio is an AI wiki
+: a shared second brain for people and agents. The same pages work as an LLM wiki
+ in Karpathy&#x27;s pattern, and an Obsidian vault can be given to an agent through Obsidian MCP
+.
+ claude · folio mcp
+ › 
+Read the release process, then add "New onboarding flow" to the roadmap.
+ ● 
+folio.read_page (path: "engineering/release-process.md")
+ ● 
+folio.folio_table_insert (table: "roadmap")
+ + New onboarding flow · In review · @sam
+ ✓ 
+Added 1 row to the roadmap.
+ ↳ Lands in Git as a commit by Maria Chen
+ Connect Claude Code to your Folio
+ Copy
+ claude mcp add folio --transport http https://wiki.example.com/mcp \
+ --header "Authorization: Bearer folio_pat_..." 
+ What teams keep in Folio.
+ Six ways teams use it today. Pick one to open it.
+ All use cases 
+Team handbook
+ Onboarding, policies and how you work, written together. New people ask Folio AI and get answers from your own pages, with sources.
+ docs · checklists · Folio AI
+ Watch, 1:22 →
+Docs as code, without the IDE
+ The docs/ folder of your product repository becomes a space. Writers edit in the browser; developers see ordinary commits with the author’s name.
+ docs/ folder · commits
+ Watch, 1:36 →
+Roadmap and planning
+ A roadmap as a data table with statuses, owners and saved views, next to the specs and architecture boards it points to.
+ tables · saved views
+ Open it in the demo →
+A team vault for Obsidian
+ Open a vault as it is: wikilinks, embeds, canvases and bases. Edited together in the browser; your files are never rewritten.
+ wikilinks · canvas · graph
+ Read the guide →
+A public docs site
+ Switch a space to public and it is a read-only website with search and an optional Ask AI for visitors, on your own domain.
+ public space · Ask AI
+ Watch, 1:21 →
+Reports from your AI agents
+ The dashboard Claude or Cursor built becomes an interactive page everyone can open, with working filters.
+ .artifact/ · MCP
+ Watch, 1:33 →
+ Moving from Confluence?
+ Import a page or a whole tree as Markdown, with images, code and panels. How the import works →
+ Run it on your own server in five minutes
+ You need Docker and Git. Nothing to configure for a first start: the first account you create becomes the administrator.
+ Terminal
+ Copy
+ $ 
+git clone https://github.com/evergreen-it-dev/folio.git
+ $ 
+cd folio
+ $ 
+docker compose up -d
+ ✓ 
+ Open 
+http://localhost:4870
+ Runs on your computer, a Linux server or VPS, Coolify, Railway, Render, Fly.io, DigitalOcean or Dokploy.
+ Install guides 
+ View on GitHub
+ Free · MIT license
+ Everything included
+ Groups, single sign-on and an audit log are part of the open-source version. There is no paid tier.
+Real-time editing, comments and page history
+Roles, groups and page rights that child pages inherit
+Single sign-on with OpenID Connect, SAML 2.0 or Google
+SCIM provisioning from Okta, Entra ID and other providers
+Audit log with filters and CSV export
+An administrator does not see private spaces they are not a member of
+Works offline; export to Markdown, PDF and DOCX
+ Moving from Confluence or Notion?
+ Import a Confluence page or a whole tree as Markdown, with images, code and panels. Cloud whiteboards become Excalidraw boards. How the import works →
+ An open-source alternative to
+Confluence
+ Documentation beside your code, with SAML, SCIM and an audit log included.
+ Compare 
+ An open-source alternative to
+Notion
+ The same kind of workspace, but your pages are readable files in Git.
+ Compare 
+ An open-source alternative to
+Obsidian, for a team
+ Keep the vault. Add a browser, SSO and shared editing.
+ Compare 
+ An open-source alternative to
+Outline and MediaWiki
+ A wiki you run yourself, with Git as the source of truth.
+ Compare 
+ Free under MIT. Every feature included, no paid tier.
+ Other comparisons →
+ From the blog
+ What changed in Folio and how it works inside.
+ All posts
+ Changelog
+ 2 November 2026 
+ MCP security for a wiki: OAuth, tokens and page permissions
+ Read the post 
+ 2 November 2026 
+ LLM wiki: Karpathy&#x27;s pattern, step by step, and a version for a team
+ Read the post 
+ 2 November 2026 
+ Obsidian Bases outside Obsidian: open and edit .base files in a browser
+ Read the post 
+ Guides
+ Obsidian team vault for a small team, with Claude Code
+ Read the guide 
+ Where to read about us
+ Articles about Folio and the AI-friendly wiki approach.
+ HackerNoon
+ Two days without processes: why we left Confluence for our own AI-friendly Git-based wiki 
+ The Confluence to Folio story, published on HackerNoon on 22 October 2026.
+ LinkedIn
+ Two days without processes: why Evergreen stopped renting its own memory and build AI-friendly git-first wiki Folio 
+ The Confluence to Folio story and the AI SDLC.
+ Medium
+ A New Salesperson Ramps Faster with AI-assisted Wiki Folio: When Every Answer Has a Source 
+ Onboarding a salesperson with the Folio AI assistant.
+ DEV Community
+ What your wiki needs before an AI assistant can onboard a new hire 
+ The structure a wiki needs for AI-assisted onboarding, step by step.
+ Also listed on AlternativeTo
+ Questions people ask first
+ Something missing? Ask on the support page
+.
+ Is Folio really free? Folio is open-source software under the MIT license. You run it on your own server, so you pay for that server and for the AI key you choose to connect.
+ Who built it? A human product owner decided what to build and checked every flow in the browser. AI coding agents wrote the code, tests and documentation.
+ Do I need an AI key? No. Without one, everything except the built-in assistant works as usual. The assistant runs on Cursor, on an Anthropic API key billed by usage (a Claude subscription cannot be used), on MiniMax, or on any OpenAI-compatible endpoint such as OpenRouter, Ollama, vLLM, LM Studio or the OpenAI API. Whoever owns the key pays for the usage.
+ Can I try it without installing? Yes. A public demo runs at https://demo.foliowiki.online, no sign-up: pick Sam on the sign-in screen and click around freely. It starts fresh every 24 hours. Tokens, Git and import, share links, invitations and the AI assistant are switched off there. The Folio Handbook is published on it as a website, and its administrator can try Publish as website. Installing your own takes a few minutes with Docker.
+ Can I publish a space as a public website? Yes, since version 0.2.0. A space administrator sets who can read the space to public. Anyone then reads it without an account, as a read-only site with the page tree and search, at a path on your Folio, on a subdomain or on your own domain. Pages with their own restrictions are never published. The subdomain and the domain need DNS, certificate and proxy setup on your side.
+ Can Folio be an AI wiki or an LLM wiki for my team? Yes. Pages are Markdown files in Git, and an agent reads and writes them over MCP with the rights of the person who connected it. That is the shape of an LLM wiki in Andrej Karpathy&#x27;s pattern, shared by a team, and of a second brain that people and agents both use. Folio AI is built in, and Claude, ChatGPT, Cursor and other agents connect from outside.
+ Can I connect ChatGPT, Claude or Cursor? Yes. Folio is an MCP server, with OAuth and with personal access tokens. Claude and ChatGPT add it as a custom connector by its /mcp address; Claude Code, Cursor, VS Code, Codex, n8n and Open WebUI use a token. Step-by-step pages are under Integrations. Claude and ChatGPT need Folio to be reachable over HTTPS from the public internet.
+ What happens to my pages if I stop using Folio? Nothing. They are plain files in a Git repository you control, readable in any editor.
+ Can I move my Confluence space over? Pages, images, callouts, code, checkboxes and whiteboards are converted; other macros may be simplified or lost. Run a test import before moving a whole space.
+ Where do I report a bug or a security issue? Quick questions: the Telegram chat
+, where the team and other users answer. Bug reports and proposals: the Support page
+ (GitHub issues and discussions). Please report vulnerabilities privately, as described in SECURITY.md
+.
+ Try it on one real team space.
+ Open the demo to look around, or clone the repository, run one command and move one space over.
+ Try the live demo 
+ Install guide
+ No sign-up: pick Sam on the sign-in screen.
+ Folio Wiki
+ The open-source, self-hosted team workspace that lives in Git. MIT licensed.
+ Powered by
+ Evergreen
+ Product
+ Features
+ AI and agents
+ People and AI agents
+ Integrations
+ Claude Code
+ Access and SSO
+ Videos
+ Public demo
+ Use cases
+ Use cases
+ Personal workspace
+ On-call and runbooks
+ Weekly agent reports
+ Event workspace
+ Compare
+ Folio vs Confluence
+ Folio vs Outline
+ Folio vs Obsidian
+ Other comparisons
+ Confluence alternatives
+ Notion alternatives
+ Self-hosted wikis
+ Resources
+ Install
+ Guides
+ Templates
+ Mermaid editor
+ Confluence to Markdown
+ Blog
+ Changelog
+ Support
+ Project
+ GitHub repository
+ Telegram chat
+ Changelog
+ Install guide
+ Feature docs
+ MCP docs
+ Security
+ License
+ Contributing
+ Author&#x27;s site
+ Folio is MIT licensed. Made with AI coding agents. Screenshots use fictional demo data. Built by Sergii Kravtsov
+.
+ Privacy policy
+ Terms of use
+ Cookie settings
+
+#JSONLD (structured data published on the page, verbatim)
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Folio","applicationCategory":"BusinessApplication","operatingSystem":"Any (Docker)","license":"https://opensource.org/licenses/MIT","url":"https://github.com/evergreen-it-dev/folio","codeRepository":"https://github.com/evergreen-it-dev/folio","description":"Folio: an open-source, Git-first alternative to Confluence, Notion and other wikis. People and AI agents share docs, tables, forms, boards and diagrams.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Folio really free?","acceptedAnswer":{"@type":"Answer","text":"Folio is open-source software under the MIT license. You run it on your own server, so you pay for that server and for the AI key you choose to connect."}},{"@type":"Question","name":"Who built it?","acceptedAnswer":{"@type":"Answer","text":"A human product owner decided what to build and checked every flow in the browser. AI coding agents wrote the code, tests and documentation."}},{"@type":"Question","name":"Do I need an AI key?","acceptedAnswer":{"@type":"Answer","text":"No. Without one, everything except the built-in assistant works as usual. The assistant runs on Cursor, on an Anthropic API key billed by usage (a Claude subscription cannot be used), on MiniMax, or on any OpenAI-compatible endpoint such as OpenRouter, Ollama, vLLM, LM Studio or the OpenAI API. Whoever owns the key pays for the usage."}},{"@type":"Question","name":"Can I try it without installing?","acceptedAnswer":{"@type":"Answer","text":"Yes. A public demo runs at https://demo.foliowiki.online, no sign-up: pick Sam on the sign-in screen and click around freely. It starts fresh every 24 hours. Tokens, Git and import, share links, invitations and the AI assistant are switched off there. The Folio Handbook is published on it as a website, and its administrator can try Publish as website. Installing your own takes a few minutes with Docker."}},{"@type":"Question","name":"Can I publish a space as a public website?","acceptedAnswer":{"@type":"Answer","text":"Yes, since version 0.2.0. A space administrator sets who can read the space to public. Anyone then reads it without an account, as a read-only site with the page tree and search, at a path on your Folio, on a subdomain or on your own domain. Pages with their own restrictions are never published. The subdomain and the domain need DNS, certificate and proxy setup on your side."}},{"@type":"Question","name":"Can Folio be an AI wiki or an LLM wiki for my team?","acceptedAnswer":{"@type":"Answer","text":"Yes. Pages are Markdown files in Git, and an agent reads and writes them over MCP with the rights of the person who connected it. That is the shape of an LLM wiki in Andrej Karpathy's pattern, shared by a team, and of a second brain that people and agents both use. Folio AI is built in, and Claude, ChatGPT, Cursor and other agents connect from outside."}},{"@type":"Question","name":"Can I connect ChatGPT, Claude or Cursor?","acceptedAnswer":{"@type":"Answer","text":"Yes. Folio is an MCP server, with OAuth and with personal access tokens. Claude and ChatGPT add it as a custom connector by its /mcp address; Claude Code, Cursor, VS Code, Codex, n8n and Open WebUI use a token. Step-by-step pages are under Integrations. Claude and ChatGPT need Folio to be reachable over HTTPS from the public internet."}},{"@type":"Question","name":"What happens to my pages if I stop using Folio?","acceptedAnswer":{"@type":"Answer","text":"Nothing. They are plain files in a Git repository you control, readable in any editor."}},{"@type":"Question","name":"Can I move my Confluence space over?","acceptedAnswer":{"@type":"Answer","text":"Pages, images, callouts, code, checkboxes and whiteboards are converted; other macros may be simplified or lost. Run a test import before moving a whole space."}},{"@type":"Question","name":"Where do I report a bug or a security issue?","acceptedAnswer":{"@type":"Answer","text":"Quick questions: the Telegram chat, where the team and other users answer. Bug reports and proposals: the Support page (GitHub issues and discussions). Please report vulnerabilities privately, as described in SECURITY.md."}}]}
