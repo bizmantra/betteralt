@@ -1931,14 +1931,14 @@
         "paid"
       ],
       "pricing": {
-        "summary": "Free plan; Premium ₹399/mo billed annually (India pricing)",
+        "summary": "Free plan; Premium ₹334/mo billed annually (India pricing)",
         "fromUsdMonthly": null,
         "hasFreePlan": true,
         "verified": true,
         "sourceUrl": "https://quillbot.com/premium",
         "lastChecked": "2026-12-24",
         "currency": "INR",
-        "lastChangedAt": "2026-12-24",
+        "lastChangedAt": "2026-10-18",
         "fromBilling": "annual"
       },
       "openSource": null,
@@ -12826,7 +12826,7 @@
       "type": "vendor_change",
       "evidence": {
         "before": "data/snapshots/quillbot/2026-12-21.txt",
-        "after": "data/snapshots/quillbot/2026-12-24.txt",
+        "after": "data/snapshots/quillbot/2026-12-24.early.txt",
         "note": "QuillBot Premium (India pricing, billed annually) increased from ₹334/mo to ₹399/mo (+19.5%). Free plan remains ₹0."
       }
     },
@@ -12864,6 +12864,24 @@
         "before": "data/snapshots/tella/2026-12-21.txt",
         "after": "data/snapshots/tella/2026-12-24.txt",
         "note": "Tella previously listed SSO/SAML and SCIM as paid add-ons without a price. The pricing page now shows each add-on at $125 per month for the whole workspace on Pro and Premium. Pro $16/user/mo and Premium $24/user/mo, billed annually, are unchanged."
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "slug": "quillbot",
+      "kind": "correction",
+      "old": "Free plan; Premium ₹399/mo billed annually (India pricing)",
+      "new": "Free plan; Premium ₹334/mo billed annually (India pricing)",
+      "sourceUrl": "https://quillbot.com/premium",
+      "id": "2026-12-24-quillbot-correction",
+      "region": "IN",
+      "currency": "INR",
+      "plan": "Premium",
+      "type": "correction",
+      "evidence": {
+        "before": "data/snapshots/quillbot/2026-12-24.early.txt",
+        "after": "data/snapshots/quillbot/2026-12-24.txt",
+        "note": "This corrects the ₹399/mo price published earlier on 24 Dec 2026 (entry 2026-12-24-quillbot). That morning an early snapshot of quillbot.com/premium showed ₹399, but a later snapshot the same morning and repeated fresh loads showed ₹334/mo billed annually, and the page showed ₹334 again on four loads on the evening of 24 Dec. There is no evidence QuillBot changed its price, so this is a correction to our data, not a vendor price change. The earlier entry is kept for the record."
       }
     }
   ],
